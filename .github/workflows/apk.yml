@@ -1,12 +1,15 @@
-name: Build Android APK
+# 1. A change under android/ builds an unsigned APK into dist/ on this branch.
+# 2. It is signed offline with the private Osho Radio key (never stored in this public repo).
+# 3. Pushing the signed dist/OshoRadio.apk publishes it as the "apk-latest" release.
+name: Android APK
 on:
   push:
-    paths: ['android/**', '.github/workflows/apk.yml']
-  workflow_dispatch:
+    paths: ['android/**', '.github/workflows/apk.yml', 'dist/OshoRadio.apk']
 permissions:
-  contents: read
+  contents: write
 jobs:
-  apk:
+  build:
+    if: ${{ !contains(github.event.head_commit.message, '[release]') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,5 +20,22 @@ jobs:
       - name: Build APK (unsigned)
         working-directory: android
         run: gradle --no-daemon assembleRelease
-      - uses: actions/upload-artifact@v4
-        with: { name: OshoRadio-unsigned, path: android/app/build/outputs/apk/release/app-release-unsigned.apk }
+      - name: Put it on the branch for signing
+        run: |
+          mkdir -p dist
+          cp android/app/build/outputs/apk/release/app-release-unsigned.apk dist/OshoRadio-unsigned.apk
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f dist/OshoRadio-unsigned.apk
+          git commit -m "Unsigned APK, build ${{ github.run_number }}"
+          git push
+  release:
+    if: ${{ contains(github.event.head_commit.message, '[release]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish as the "latest" download
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete apk-latest --yes --cleanup-tag || true
+          gh release create apk-latest dist/OshoRadio.apk --target "$GITHUB_SHA" --title "Osho Radio Android app" \
+            --notes "Open OshoRadio.apk on your Android phone to install. Needs Chrome." --latest
