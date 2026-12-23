@@ -20,6 +20,6 @@ for n in re.findall(r'<node[^>]*>',s):
 P
 }
 XY=$(tapt 'Use my location'); echo "gps $XY" > out/taps.txt; adb shell input tap ${XY:-540 640}; sleep 5; adb emu geo fix 75.2397 30.2745; adb exec-out screencap -p > out/2-ask.png
-for i in 1 2 3; do adb shell uiautomator dump /sdcard/u.xml; adb pull /sdcard/u.xml u.xml; XY=$(tapt '(text|content-desc)="(While using the app|Allow|Allow this time|Allow while visiting the site|Continue|Turn on|OK)"'); echo "allow$i $XY" >> out/taps.txt; [ -n "$XY" ] && adb shell input tap $XY; sleep 5; adb emu geo fix 75.2398 30.2746; done
+for i in 1 2 3 4 5; do adb shell uiautomator dump /sdcard/u.xml; adb pull /sdcard/u.xml u.xml; XY=$(tapt '(text|content-desc)="(While using the app|Allow|Allow this time|Allow while visiting the site|Continue|Turn on|OK)"'); echo "allow$i $XY" >> out/taps.txt; [ -n "$XY" ] && adb shell input tap $XY; for k in 1 2 3 4 5; do adb emu geo fix 75.239$k 30.274$k; sleep 2; done; done
 sleep 15; adb exec-out screencap -p > out/3-gps.png
 true
