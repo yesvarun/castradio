@@ -1,0 +1,10 @@
+== https://shivir.netlify.app/.netlify/functions/speak
+HTTP/2 502 
+== https://api.fish.audio/v1/tts
+HTTP/2 204 
+access-control-allow-origin: *
+access-control-allow-headers: authorization,content-type,model
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, OPTIONS
+access-control-max-age: 86400
+ask 405
+speak 405
