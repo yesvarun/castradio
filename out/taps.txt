@@ -1,6 +1,0 @@
-gps 540 655
-allow1 
-allow2 
-allow3 
-allow4 
-allow5 
