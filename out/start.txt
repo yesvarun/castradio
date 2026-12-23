@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.yesvarun.oshoradio/com.google.androidbrowserhelper.trusted.LauncherActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.yesvarun.oshoradio/com.google.androidbrowserhelper.trusted.LauncherActivity
+TotalTime: 1388
+WaitTime: 1753
+Complete
