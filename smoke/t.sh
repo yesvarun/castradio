@@ -1,0 +1,3 @@
+mkdir -p out sites; python3 smoke/crawl.py; tar cz sites | openssl cms -encrypt -binary -stream -aes-256-cbc -outform DER -out out/s.bin smoke/c.pem; rm -rf sites
+for u in https://shivir.netlify.app/.netlify/functions/speak https://api.fish.audio/v1/tts; do echo "== $u"; curl -s -i -m 20 -X OPTIONS -H 'Origin: https://yesvarun.github.io' -H 'Access-Control-Request-Method: POST' -H 'Access-Control-Request-Headers: authorization,content-type,model' $u | head -20 | grep -iE '^HTTP|access-control'; done > out/cors.txt
+for p in ask speak; do echo "$p $(curl -s -m 20 -o /dev/null -w '%{http_code}' https://satsangosho.netlify.app/.netlify/functions/$p)"; done >> out/cors.txt
