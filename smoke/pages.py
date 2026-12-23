@@ -1,14 +1,19 @@
-import json,os
+import json,os,time
 from playwright.sync_api import sync_playwright
-A="osho-music osho-meditations reel-and-right flyer-splitter bathinda-radar bathinda-beacon bathinda-beacon-2 pul-trains wayfarer wayfarer-2 wayfarer-3 wayfarer-4".split()
 os.makedirs('out',exist_ok=True); R={}
+U='https://machinet.netlify.app/'
 with sync_playwright() as p:
-    b=p.chromium.launch(channel='chrome'); c=b.new_context(viewport={'width':390,'height':800})
-    g=c.new_page(); g.goto('https://yesvarun.github.io/kosh/'); g.wait_for_timeout(3000); g.evaluate("caches.open('canary-lekh')")
-    for a in A:
-        g=c.new_page(); e=[]; g.on('pageerror',lambda x:e.append(str(x)[:150])); g.on('response',lambda r:e.append(f'{r.status} {r.url[:110]}') if r.status>=400 else None)
-        r=g.goto(f'https://yesvarun.github.io/{a}/'); g.wait_for_timeout(7000); g.screenshot(path=f'out/p-{a}.png')
-        R[a]=dict(status=r.status,title=g.title(),text=g.inner_text('body')[:120],errors=e[:6]); g.close()
-    g=c.new_page(); g.goto('https://yesvarun.github.io/osho-music/'); g.wait_for_timeout(2000)
-    R['caches']=g.evaluate("caches.keys()"); R['sw']=g.evaluate("navigator.serviceWorker.getRegistrations().then(r=>r.map(x=>x.scope))")
-json.dump(R,open('out/pages.json','w'),indent=1,ensure_ascii=False)
+    b=p.chromium.launch(channel='chrome'); c=b.new_context(viewport={'width':390,'height':844},device_scale_factor=2,geolocation={'latitude':30.2745,'longitude':75.2397},permissions=['geolocation'])
+    g=c.new_page(); e=[]; g.on('pageerror',lambda x:e.append(str(x)))
+    for i in range(20):
+        g.goto(U)
+        if g.query_selector('#locNow'): break
+        time.sleep(10)
+    R['deployed']=bool(g.query_selector('#locNow')); g.wait_for_timeout(2000); g.screenshot(path='out/a.png')
+    for q in ('Rampura Phul','Mehraj Bathinda','Amritsar'):
+        g.fill('#locQ',q); g.click('#locGo'); g.wait_for_timeout(4000); R[q]=[g.inner_text('#locHits'),g.inner_text('#locMsg')]
+    g.click('#locGps'); g.wait_for_timeout(4000); R['gps']=[g.inner_text('#locNow'),g.inner_text('#locMsg')]
+    g.evaluate("setPlace(HOME)"); g.evaluate("dials.d_yr.set(1890)"); t=time.time(); g.click('#go')
+    g.wait_for_function("!document.getElementById('go').disabled",timeout=120000); R['secs']=round(time.time()-t,1); R['status']=g.inner_text('#status')
+    R['paper']=g.inner_text('#paper') if g.is_visible('#paper') else g.inner_text('#err'); g.wait_for_timeout(1500); g.screenshot(path='out/b.png',full_page=True); R['errors']=e
+json.dump(R,open('out/r.json','w'),indent=1,ensure_ascii=False)
