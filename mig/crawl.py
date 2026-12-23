@@ -1,5 +1,5 @@
 import re,os,json,urllib.request,urllib.parse,posixpath,time
-S="rollerr machinet shivir sukoonmeditate malwa-news watvch satsangosho splitter123 hammu noost khabaro khbari gaddip townd sheh ponsa konsa osho-harman 20-minute-osho".split()
+S="hammu osho-harman shivir satsangosho machinet watvch splitter123 noost khabaro khbari gaddip townd sheh ponsa konsa".split()
 EXT=r'html?|js|mjs|css|json|webmanifest|png|jpe?g|svg|webp|gif|ico|mp3|m4a|ogg|wav|woff2?|ttf|otf|wasm|txt|xml|pdf|csv|webm|mp4|geojson'
 EX="manifest.json manifest.webmanifest site.webmanifest sw.js service-worker.js icon-192.png icon-512.png icon.svg favicon.ico apple-touch-icon.png robots.txt _redirects _headers netlify.toml".split()
 def get(u):
@@ -25,7 +25,7 @@ for s in S:
         fp=f'sites/{s}/'+(p or 'index.html'); os.makedirs(os.path.dirname(fp),exist_ok=True); open(fp,'wb').write(b)
         if re.search(r'html|javascript|json|css|manifest|xml',ct):
             t=b.decode('utf8','replace'); d=posixpath.dirname(p)
-            for m in re.findall(r'''["'`(=]\s*((?!https?:|//|data:|blob:|#)[\w./%@ -]+?\.(?:%s))(?:\?[^"'`)]*)?["'`)\s>]'''%EXT,t):
+            for m in re.findall(r'''["'`(=]\s*((?!https?:|//|data:|blob:|#)[\w./%@ -]+?\.(?:EXTS))(?:\?[^"'`)]*)?["'`)\s>]'''.replace('EXTS',EXT),t):
                 n=posixpath.normpath(m.lstrip('/') if m.startswith('/') else posixpath.join(d,m))
                 if not n.startswith('..') and len(n)<150 and n not in seen: q.append(n)
     rep[s]=out
