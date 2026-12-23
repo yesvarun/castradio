@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">Osho Radio</string>
+    <string name="launchUrl" translatable="false">https://yesvarun.github.io/castradio/index.html</string>
+    <string name="providerAuthority" translatable="false">com.yesvarun.oshoradio.fileprovider</string>
+    <string name="assetStatements" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://yesvarun.github.io\"}}]</string>
+</resources>
