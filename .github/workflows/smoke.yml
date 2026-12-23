@@ -1,15 +1,20 @@
-name: Copy
-on: { push: { branches: [apk-smoke], paths: ['mig/**'] } }
+name: Smoke
+on: { push: { branches: [apk-smoke], paths: ['smoke/**'] } }
 permissions: { contents: write }
 jobs:
-  copy:
+  smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: |
-          mkdir sites; python3 mig/crawl.py
-          tar cz sites | openssl cms -encrypt -binary -stream -aes-256-cbc -outform DER -out mig-out.bin mig/c.pem
-          rm -rf sites; ls -la mig-out.bin
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+      - run: pip install -q playwright && python3 smoke/pages.py
+        continue-on-error: true
+      - uses: reactivecircus/android-emulator-runner@v2
+        with: { api-level: 34, target: google_apis_playstore, arch: x86_64, profile: pixel_6, script: bash smoke/run.sh }
+      - if: always()
+        run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add -f mig-out.bin; git commit -qm "encrypted copy"; git push
+          git add -f out; git commit -m "smoke out"; git push
