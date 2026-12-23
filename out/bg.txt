@@ -1,0 +1,50 @@
+== playing 15:21:17
+      package=com.android.chrome
+      launchIntent=null
+      mediaButtonReceiver=null
+      active=true
+      flags=3
+      rating type=0
+      controllers: 8
+      state=PlaybackState {state=PLAYING(3), position=2905739, buffered position=0, speed=1.0, updated=136752, actions=294, custom actions=[], active item id=-1, error=null}
+      audioAttrs=AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800 tags= bundle=null
+      volumeType=LOCAL, controlType=ABSOLUTE, max=0, current=0, volumeControlId=null
+      metadata: size=5, description=प्रवचन · 79, ओशो, ताओ उपनिषद
+      queueTitle=null, size=0
+    BluetoothMediaBrowserService com.google.android.bluetooth/BluetoothMediaBrowserService (userId=0)
+  AudioPlaybackConfiguration piid:111 deviceId:2 type:AAudio u/pid:10143/3400 state:started attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN source=DEFAULT flags=0x0 tags= bundle=null sessionId:-1 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=22050}
+  mWakefulness=Awake
+== home 15:21:48
+      package=com.android.chrome
+      launchIntent=null
+      mediaButtonReceiver=null
+      active=true
+      flags=3
+      rating type=0
+      controllers: 8
+      state=PlaybackState {state=PLAYING(3), position=2912051, buffered position=0, speed=1.0, updated=143177, actions=294, custom actions=[], active item id=-1, error=null}
+      audioAttrs=AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800 tags= bundle=null
+      volumeType=LOCAL, controlType=ABSOLUTE, max=0, current=0, volumeControlId=null
+      metadata: size=5, description=प्रवचन · 79, ओशो, ताओ उपनिषद
+      queueTitle=null, size=0
+    BluetoothMediaBrowserService com.google.android.bluetooth/BluetoothMediaBrowserService (userId=0)
+  AudioPlaybackConfiguration piid:111 deviceId:2 type:AAudio u/pid:10143/3400 state:started attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN source=DEFAULT flags=0x0 tags= bundle=null sessionId:-1 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=22050}
+  mWakefulness=Awake
+== screen-off 15:23:32
+      package=com.android.chrome
+      launchIntent=null
+      mediaButtonReceiver=null
+      active=true
+      flags=3
+      rating type=0
+      controllers: 8
+      state=PlaybackState {state=PLAYING(3), position=2946451, buffered position=0, speed=1.0, updated=177741, actions=294, custom actions=[], active item id=-1, error=null}
+      audioAttrs=AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800 tags= bundle=null
+      volumeType=LOCAL, controlType=ABSOLUTE, max=0, current=0, volumeControlId=null
+      metadata: size=5, description=प्रवचन · 79, ओशो, ताओ उपनिषद
+      queueTitle=null, size=0
+    BluetoothMediaBrowserService com.google.android.bluetooth/BluetoothMediaBrowserService (userId=0)
+  AudioPlaybackConfiguration piid:111 deviceId:2 type:AAudio u/pid:10143/3400 state:started attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN source=DEFAULT flags=0x0 tags= bundle=null sessionId:-1 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=22050}
+  mWakefulness=Asleep
+== back 15:23:44
+  mWakefulness=Awake
