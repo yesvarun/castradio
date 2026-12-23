@@ -1,0 +1,88 @@
+{
+ "osho-music": {
+  "status": 200,
+  "title": "From the World of Osho",
+  "text": "FROM THE WORLD OF\nOsho\na random current of meditation music\nTAP THE CENTRE TO BEGIN\nSilence, before the first note\nbreat",
+  "errors": []
+ },
+ "osho-meditations": {
+  "status": 200,
+  "title": "Osho Meditations",
+  "text": "ॐ\nOSHO\nMEDITATIONS\n01\nDynamic Meditation\n60m\n02\nOsho's Voice — Dynamic\n60m\n03\nKundalini Meditation\n60m\n04\nNataraj Medita",
+  "errors": []
+ },
+ "reel-and-right": {
+  "status": 200,
+  "title": "Reel & Right — what to watch, tuned to you",
+  "text": "TUNED TO YOUR TASTE\nReel & Right\n⚙\n72%\nMATCH\nTONIGHT'S PICK\nThe Social Network\nENGLISH\nFILM\n2010\n★ 9.0\nNetflix\nHow Faceb",
+  "errors": []
+ },
+ "flyer-splitter": {
+  "status": 200,
+  "title": "Flyer Splitter — Sannyas Gatherings",
+  "text": "☸️\nFlyer Splitter\nFOR SANNYAS GATHERINGS · OSHOCAMPS.COM\n🖼️\nTap to upload a multi-event flyer\n\nCalendar poster, WhatsApp",
+  "errors": []
+ },
+ "bathinda-radar": {
+  "status": 200,
+  "title": "Bathinda District News Radar - TV Edition",
+  "text": "🚨 BATHINDA DISTRICT DEEP-RADAR\nSTRICT DISTRICT FILTER • AUTOMATIC HANDS-FREE ROTATION\nSCANNING...\nConnecting to regional",
+  "errors": []
+ },
+ "bathinda-beacon": {
+  "status": 200,
+  "title": "Bathinda Beacon · The daily reader",
+  "text": "23 DEC 2026\n↻\nREFRESH\nBathinda Beacon\nA daily reader from the Malwa belt\nSOURCE\nALL PAPERS\nDAINIK BHASKAR\nPUNJABI JAGRAN",
+  "errors": []
+ },
+ "bathinda-beacon-2": {
+  "status": 200,
+  "title": "Bathinda Beacon · The daily reader",
+  "text": "23 DEC 2026\n↻\nREFRESH\nBathinda Beacon\nA daily reader from the Malwa belt\nSOURCE\nALL PAPERS\nDAINIK BHASKAR\nPUNJABI JAGRAN",
+  "errors": []
+ },
+ "pul-trains": {
+  "status": 200,
+  "title": "PUL · Rampura Phul Trains",
+  "text": "PUL · PLATFORM 1\nRampura Phul\n16:12:49\nLIVE · 60S\nALL TRAINS\n←\nTOWARDS BATHINDA\n→\nTOWARDS BARNALA\nNEXT ARRIVAL · TODAY\n1",
+  "errors": []
+ },
+ "wayfarer": {
+  "status": 200,
+  "title": "Wayfarer · Travel Announcer",
+  "text": "· TRAVEL COMPANION ·\nWayfarer\n\nI'll watch your location and announce each village, town, and city you pass through — and",
+  "errors": []
+ },
+ "wayfarer-2": {
+  "status": 200,
+  "title": "Wayfarer · Travel Announcer",
+  "text": "· TRAVEL COMPANION ·\nWayfarer\n\nI'll watch your location and announce each village, town, and city you pass through. Addr",
+  "errors": []
+ },
+ "wayfarer-3": {
+  "status": 200,
+  "title": "Wayfarer · Travel Announcer",
+  "text": "· TRAVEL COMPANION ·\nWayfarer\n\nI'll watch your location and announce each village, town, and city you pass through. Addr",
+  "errors": []
+ },
+ "wayfarer-4": {
+  "status": 200,
+  "title": "Wayfarer",
+  "text": "Wayfarer\n\nEach village, town, and city — announced as you pass through.\n\nBEGIN →\nSTANDING BY\n16:13\n———\nVOICE · ON\nTAP TO",
+  "errors": []
+ },
+ "caches": [
+  "kosh-dict-v1",
+  "kosh-shell-v4",
+  "canary-lekh",
+  "osho-music-v1",
+  "osho-meditations-v4",
+  "rr-v1"
+ ],
+ "sw": [
+  "https://yesvarun.github.io/kosh/",
+  "https://yesvarun.github.io/osho-music/",
+  "https://yesvarun.github.io/osho-meditations/",
+  "https://yesvarun.github.io/reel-and-right/"
+ ]
+}
