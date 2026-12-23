@@ -1,0 +1,19 @@
+{
+ "shivir": [
+  "Dhyan Shivir · Osho Meditation Camp",
+  "☀\nध्यान शिविर\nDHYAN SHIVIR\n\nएक ओशो ध्यान शिविर, जिसे एक ही आवाज़ शुरू से अंत तक ले चलती है। एक मार्ग चुनो और सूत्रधार को समय थामने दो।\n\nएक शिविर चुनो\nएक-दिवसीय शिविर\nबुद्धक्षेत्र में एक दिन\n\nपूरे दिन का स्वचालित शिविर — भोर के डायनैमिक से रात के प्रवचन तक। हर ध्यान से पहले पूरा मार्गदर्शन, बीच में व"
+ ],
+ "voice": [
+  "नमस्ते, ध्यान शुरू करते हैं।|"
+ ],
+ "caches": [
+  "osho-music-v1",
+  "canary-lekh",
+  "shivir-shell-v17"
+ ],
+ "e1": [],
+ "ver": "v4",
+ "raj": "named route)\nMDR59\n(unnamed route)\nMDR60\n(unnamed route)\nMDR61\n(unnamed route)\nMDR62\n(unnamed route)\nMDR63\n(unnamed route)\nMDR64\n(unnamed route)\nMDR65\n(unnamed route)\nMDR66\n(unnamed route)\nMDR71\n(unnamed route)\nMDR101\nHaryana Major District Road 101\nMDR101A\nHaryana Major District Road 101A\nMDR123\nMajor District Road 123\nSH8\n(unnamed route)\nSH9\n(unnamed route)\nSH10\n(unnamed route)\nSH11\nHaryana State Highway 11\nSH12A\nState Highway 12A\nSH13\n(unnamed route)\nSH14\n(unnamed route)\nSH15\n(unnamed route)\nSH16\n(unnamed route)\nSH16A\n(unnamed route)\nSH17\n(unnamed route)\nSH20\n(unnamed route)\nSH24\n(unnamed route)\nSH25\nHimachal Pradesh State Highway 25 North\nSH27\n(unnamed route)\n+\n−\n Leaflet | © OSM © CARTO",
+ "dbg": "18:52:09  → trying overpass-api.de\n18:52:10    status 200 from overpass-api.de\n18:52:10    ✓ 1 elements\n18:52:10  state IN-PB → rel 1942686 → area 3601942686\n18:52:10  → trying overpass-api.de\n18:52:10  → trying overpass-api.de\n18:52:10    status 200 from overpass-api.de\n18:52:10    status 200 from overpass-api.de\n18:52:10    ✓ 112 elements\n18:52:10    ✓ 114 elements",
+ "e2": []
+}
