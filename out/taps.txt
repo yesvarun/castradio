@@ -1,0 +1,6 @@
+gps 540 793
+allow1 915 1334
+allow2 
+allow3 
+allow4 
+allow5 
