@@ -1,0 +1,23 @@
+{
+ "deployed": true,
+ "Rampura Phul": [
+  "Rampura Phul\nBathinda, Punjab, India",
+  ""
+ ],
+ "Mehraj Bathinda": [
+  "Mehraj\nBathinda, Punjab, India",
+  ""
+ ],
+ "Amritsar": [
+  "Amritsar\nPunjab, India",
+  ""
+ ],
+ "gps": [
+  "Rampura Pind, Bathinda, Punjab, India",
+  ""
+ ],
+ "secs": 1.1,
+ "status": "FAULT · RETRY",
+ "paper": "TEMPORAL FAULT. Anthropic account has no credit — add credit at console.anthropic.com → Billing.\n\nPull TRAVEL again.",
+ "errors": []
+}
