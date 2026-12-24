@@ -2,7 +2,7 @@ import json,os,time,urllib.request,urllib.error,urllib.parse
 from playwright.sync_api import sync_playwright
 os.makedirs('out',exist_ok=True); R={}; U='https://machinet.netlify.app/'
 for i in range(20):
-    if 'cine pic' in urllib.request.urlopen(U).read().decode() or 'im.onerror' in urllib.request.urlopen(U).read().decode(): break
+    if '(upload|thumb)' in urllib.request.urlopen(U).read().decode(): break
     time.sleep(8)
 time.sleep(8)
 def more(d,m,y,part='more',v=1,**k):
@@ -11,7 +11,7 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((15,8,1975),(1,11,1955),(5,3,1938),(15,8,1995),(20,6,1927),(10,12,2026),(4,4,1905)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
+for a in ((15,8,1975),(1,11,1955),(5,3,1938),(15,8,1995),(20,6,1927),(10,12,2026),(7,7,1965),(9,9,1987),(3,3,2004),(2,2,2016)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
 R['London 1936']=more(5,5,1936,n='London',t='',s='England',c='United Kingdom',cc='gb',ll='51.5,-0.1'); time.sleep(5)
 R['Kolkata 1970']=more(5,5,1970,n='Kolkata',t='',s='West Bengal',c='India',cc='in',ll='22.6,88.4')
 with sync_playwright() as p:
