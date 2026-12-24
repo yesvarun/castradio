@@ -1,0 +1,904 @@
+{
+ "15-8-1975": [
+  5.4,
+  200,
+  "gemini-3.5-flash-lite 4242ms",
+  "2",
+  {
+   "hits": [
+    {
+     "label": "Popular Punjabi song",
+     "title": "Chann Kithan Gujari Raat Ve",
+     "by": "Surinder Kaur",
+     "note": "Classic Punjabi folk melody broadcast frequently on All India Radio."
+    },
+    {
+     "label": "Popular TV series",
+     "title": "Chhaya Geet",
+     "by": "Doordarshan",
+     "note": "Watched on communal TV sets brought by affluent neighbors from Amritsar signals."
+    },
+    {
+     "label": "Radio ad everyone knew",
+     "title": "Gala Soap Ad",
+     "by": "Vividh Bharati",
+     "note": "Catchy commercial jingles broadcast daily across the nation."
+    }
+   ],
+   "cinema": {
+    "film": "Sholay",
+    "lang": "Hindi",
+    "stars": "Dharmendra, Amitabh Bachchan, Sanjeev Kumar",
+    "maker": "Ramesh Sippy",
+    "strip": "Now Showing Today",
+    "hall": "Raj Mahal Cinema",
+    "town": "Rampura Phul",
+    "shows": [
+     "12:00 PM",
+     "3:30 PM",
+     "6:30 PM",
+     "9:30 PM"
+    ],
+    "tickets": [
+     {
+      "seat": "Third Class",
+      "price": "₹1.25"
+     },
+     {
+      "seat": "Second Class",
+      "price": "₹2.50"
+     },
+     {
+      "seat": "First Class",
+      "price": "₹4.00"
+     },
+     {
+      "seat": "Balcony",
+      "price": "₹6.00"
+     }
+    ]
+   },
+   "dark": {
+    "title": "State of Emergency Declared Across the Nation",
+    "iso": "1975-06-25",
+    "date": "25 June 1975",
+    "where": "New Delhi and Punjab",
+    "story": "Following the proclamation of the Emergency by Prime Minister Indira Gandhi on the night of 25 June 1975 under Article 352, sweeping powers were granted to the central government. Civil liberties were suspended, press censorship was strictly enforced, and more than 100,000 political opponents, journalists, and dissenters were imprisoned nationwide, including arrests across Punjab under strict security laws.",
+    "why": "Citizens whispered about sudden midnight arrests and strict press censorship taking over the country."
+   },
+   "life": {
+    "name": "Des Raj",
+    "age": 51,
+    "work": "Bicycle repairman",
+    "home": "Brick house near railway station",
+    "earns": "₹15 per day",
+    "title": "A Peaceful Independence Day in Rampura Phul",
+    "intro": "Des Raj woke up before dawn to the sound of patriotic songs playing from a neighbor's transistor radio. As a seasoned bicycle mechanic, he looked forward to a busy holiday with local markets bustling.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Woke up, washed face with well water, and drank hot spiced tea brewed with fresh buffalo milk from the local dairy.",
+      "buy": "Milk",
+      "price": "₹1.50",
+      "amt": 1.5
+     },
+     {
+      "time": "7:00 AM",
+      "text": "Walked down to the local halwai shop to buy a warm, crispy aloo paratha and fresh butter for breakfast.",
+      "buy": "Paratha",
+      "price": "₹0.80",
+      "amt": 0.8
+     },
+     {
+      "time": "9:00 AM",
+      "text": "Opened his small roadside repair stall under the shade of a neem tree, laying out wrenches, tire patches, and his reliable hand pump.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "11:30 AM",
+      "text": "Repaired a punctured tube for a local school teacher commuting on her Avon bicycle, chatting briefly about the strict new rules under the Emergency.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "1:30 PM",
+      "text": "Had a simple lunch of dal and chapati brought from home in a steel tiffin carrier, accompanied by a raw green mango.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "4:00 PM",
+      "text": "Bought a fresh, cold bottle of Gold Spot soda from a nearby kiosk to beat the humid August afternoon heat.",
+      "buy": "Gold Spot",
+      "price": "₹1.20",
+      "amt": 1.2
+     },
+     {
+      "time": "7:00 PM",
+      "text": "Packed up his tools, locked his wooden chest, and walked home through the crowded market streets observing Independence Day celebrations.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "9:30 PM",
+      "text": "Listened to the evening news bulletin on All India Radio before going to sleep on his charpoy under the courtyard stars.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     }
+    ],
+    "close": "Des Raj drifted off to sleep, hoping tomorrow would bring steady work and peace to the country."
+   },
+   "refs": [
+    {
+     "title": "The Emergency (India)",
+     "uri": "https://en.wikipedia.org/wiki/The_Emergency_(India)"
+    },
+    {
+     "title": "1975 in India",
+     "uri": "https://en.wikipedia.org/wiki/1975_in_India"
+    },
+    {
+     "title": "Sholay",
+     "uri": "https://en.wikipedia.org/wiki/Sholay"
+    }
+   ]
+  }
+ ],
+ "1-11-1955": [
+  4.4,
+  200,
+  "gemini-3.5-flash-lite 3741ms",
+  "3",
+  {
+   "hits": [
+    {
+     "label": "Popular Punjabi song",
+     "title": "Chan Kithan Guzaari Raat Ve",
+     "by": "Asa Singh Mastana",
+     "note": "Popular folk song broadcast frequently on All India Radio Jalandhar."
+    },
+    {
+     "label": "Popular radio programme",
+     "title": "Jalandhar Radio Station Broadcasts",
+     "by": "All India Radio",
+     "note": "Listened on community valve radios since home television did not exist yet."
+    },
+    {
+     "label": "Newspaper or wall ad of the time",
+     "title": "Dalda Vanaspati",
+     "by": "Hindustan Lever",
+     "note": "Ubiquitous cooking medium advertisements found in newspapers and local shops."
+    }
+   ],
+   "cinema": {
+    "film": "Jagriti",
+    "lang": "Hindi",
+    "stars": "Rajkumar Gupta, Abhi Bhattacharya, Ratan Kumar",
+    "maker": "Satyen Bose",
+    "strip": "Now Showing By Popular Demand",
+    "hall": "Imperial Talkies",
+    "town": "Rampura Phul",
+    "shows": [
+     "3:00 PM",
+     "6:00 PM",
+     "9:00 PM"
+    ],
+    "tickets": [
+     {
+      "seat": "Third Class",
+      "price": "4 Annas"
+     },
+     {
+      "seat": "Second Class",
+      "price": "8 Annas"
+     },
+     {
+      "seat": "First Class",
+      "price": "1 Rupee 4 Annas"
+     }
+    ]
+   },
+   "dark": {
+    "title": "The Great Floods of 1955 Across Punjab",
+    "iso": "1955-09-01",
+    "date": "September 1955",
+    "where": "Punjab region",
+    "story": "Earlier this autumn, relentless monsoon rains caused catastrophic flooding across vast stretches of Punjab, inundating villages and destroying late-season crops. Communities were displaced as swollen rivers breached their banks, causing widespread property damage and leaving a trail of misery. Months later, people in Rampura Phul still gather at the tea stalls to discuss the heavy losses and the arduous task of rebuilding.",
+    "why": "Unprecedented monsoon rains devastated crops and displaced families across the state."
+   },
+   "life": {
+    "name": "Sukhdev Singh",
+    "age": 18,
+    "work": "Postman",
+    "home": "A modest brick house near the railway station in Rampura Phul.",
+    "earns": "65 rupees per month",
+    "title": "A Day in the Life of Young Sukhdev",
+    "intro": "Sukhdev Singh wakes up before dawn to begin his rounds delivering mail across the bustling town of Rampura Phul. As an 18-year-old postman in PEPSU, he enjoys steady employment and a comfortable routine.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Waking up in the crisp November air, Sukhdev wraps a traditional phulkari shawl around his shoulders and steps out to warm his hands by a small wood fire.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "7:00 AM",
+      "text": "He sits at a roadside stall for breakfast, enjoying a steaming cup of spiced milk tea and a freshly baked kulcha.",
+      "buy": "Chai and Kulcha",
+      "price": "2 Annas",
+      "amt": 0.125
+     },
+     {
+      "time": "9:00 AM",
+      "text": "Arriving at the local post office, he sorts through letters and official dispatches before setting out on his bicycle to cover his postal beat.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "12:30 PM",
+      "text": "During his midday break, he purchases a paper bag of roasted gram to snack on while resting under the shade of a peepal tree.",
+      "buy": "Roasted gram",
+      "price": "1 Anna",
+      "amt": 0.0625
+     },
+     {
+      "time": "3:30 PM",
+      "text": "He delivers mail to the merchants near the grain market, pausing to listen to villagers discussing the recent government formation in PEPSU.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "6:00 PM",
+      "text": "Finishing his shift, he stops at the local bazaar to buy fresh vegetables for his mother to cook for dinner.",
+      "buy": "Seasonal vegetables",
+      "price": "4 Annas",
+      "amt": 0.25
+     },
+     {
+      "time": "8:00 PM",
+      "text": "At home, the family gathers around a heavy brass-rimmed valve radio to listen to evening broadcasts from All India Radio Jalandhar.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "10:00 PM",
+      "text": "Sukhdev winds his sturdy pocket watch, sets it on the wooden stool by his cot, and prepares for another day of service.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     }
+    ],
+    "close": "As the town quiets down, Sukhdev rests peacefully, knowing tomorrow brings another steady day of duty in a changing Punjab."
+   },
+   "refs": [
+    {
+     "title": "Phulkari",
+     "uri": "https://en.wikipedia.org/wiki/Phulkari"
+    },
+    {
+     "title": "1955 in India",
+     "uri": "https://en.wikipedia.org/wiki/1955_in_India"
+    },
+    {
+     "title": "Jagriti",
+     "uri": "https://en.wikipedia.org/wiki/Jagriti"
+    }
+   ]
+  }
+ ],
+ "5-3-1938": [
+  4.3,
+  200,
+  "gemini-3.5-flash-lite 3679ms",
+  "4",
+  {
+   "hits": [
+    {
+     "label": "Popular Punjabi song",
+     "title": "Heer",
+     "by": "Traditional folk",
+     "note": "Sung across Punjab at village gatherings."
+    },
+    {
+     "label": "Popular radio programme",
+     "title": "BBC Empire Service News",
+     "by": "BBC",
+     "note": "Heard on community wireless sets."
+    },
+    {
+     "label": "Newspaper or wall ad of the time",
+     "title": "Dalda Vanaspati",
+     "by": "Hindustan Lever",
+     "note": "Cooking medium advertised in papers."
+    }
+   ],
+   "cinema": {
+    "film": "Meetha Zahar",
+    "lang": "Hindi/Urdu",
+    "stars": "Naseem Banu, Sohrab Modi, Jagirdar",
+    "maker": "Sohrab Modi",
+    "strip": "Now Showing Today",
+    "hall": "Rampura Talkies",
+    "town": "Rampura Phul",
+    "shows": [
+     "3:00 PM",
+     "6:30 PM",
+     "9:30 PM"
+    ],
+    "tickets": [
+     {
+      "seat": "Third Class",
+      "price": "2 annas"
+     },
+     {
+      "seat": "Second Class",
+      "price": "4 annas"
+     },
+     {
+      "seat": "First Class",
+      "price": "8 annas"
+     }
+    ]
+   },
+   "dark": {
+    "title": "The Martyrs of Lahore Jail",
+    "iso": "1931-03-23",
+    "date": "23 March 1931",
+    "where": "Lahore",
+    "story": "Seven years ago, Bhagat Singh, Rajguru, and Sukhdev were executed in Lahore jail. People across Punjab still speak in hushed tones about their incredible bravery and defiance against the British Crown, turning them into legendary martyrs of the freedom movement.",
+    "why": "Their supreme sacrifice for India's independence touched every Punjabi heart forever."
+   },
+   "life": {
+    "name": "Kartar Singh",
+    "age": 20,
+    "work": "Bullock-cart driver hauling grain and fodder in Rampura Phul.",
+    "home": "Mud-brick room near the grain market.",
+    "earns": "4 annas per day",
+    "title": "A Day in the Life of Kartar Singh",
+    "intro": "Kartar Singh wakes before dawn to prepare his bullocks for another arduous day of carting loads. Operating within the princely state of Nabha, his life is bound to the steady rhythm of rural toil.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:00 AM",
+      "text": "Waking up in the chilly March dawn, Kartar checks on his two bullocks tied in the courtyard, brushing their coats before hitching them to the heavy wooden cart.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "7:30 AM",
+      "text": "He stops at a roadside stall for a simple breakfast of leftover flatbread with a dash of raw sugar, washing it down with warm buffalo milk.",
+      "buy": "Morning tea and bread",
+      "price": "1 paisa",
+      "amt": 0.0156
+     },
+     {
+      "time": "10:00 AM",
+      "text": "Kartar loads sacks of wheat grain from a local merchant's godown, carefully securing them with thick hemp ropes for transport to the railway yard.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "1:00 PM",
+      "text": "Resting under the shade of a large neem tree at noon, he shares a simple meal of roasted chickpeas brought from home in a cloth bundle.",
+      "buy": "Roasted chickpeas",
+      "price": "6 pies",
+      "amt": 0.0312
+     },
+     {
+      "time": "3:30 PM",
+      "text": "He completes the delivery at the grain depot, unloading the heavy sacks while trading news of the Nabha state administration with fellow carters.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "6:00 PM",
+      "text": "Kartar receives his daily wage of four annas from the grain merchant, slipping the small silver and copper coins carefully into his cloth pocket.",
+      "buy": "Daily wages earned",
+      "price": "4 annas",
+      "amt": -0.25
+     },
+     {
+      "time": "8:00 PM",
+      "text": "Returning home, he buys a small measure of mustard oil for his lamp and fresh fodder for his tired bullocks from the village bania.",
+      "buy": "Mustard oil",
+      "price": "1 anna",
+      "amt": 0.0625
+     },
+     {
+      "time": "9:30 PM",
+      "text": "After eating a light supper of lentil soup and coarse wheat rotis by the dim oil lamp, Kartar falls fast asleep on his woven jute cot.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     }
+    ],
+    "close": "As the stars shine over Rampura Phul, Kartar rests his weary limbs, ready to face another dawn of honest labour."
+   },
+   "refs": [
+    {
+     "title": "Bhagat Singh",
+     "uri": "https://en.wikipedia.org/wiki/Bhagat_Singh"
+    },
+    {
+     "title": "1938 in India",
+     "uri": "https://en.wikipedia.org/wiki/1938_in_India"
+    },
+    {
+     "title": "Meetha Zahar",
+     "uri": "https://en.wikipedia.org/wiki/Meetha_Zahar"
+    }
+   ]
+  }
+ ],
+ "15-8-1995": [
+  7.5,
+  200,
+  "gemini-3.5-flash-lite 6868ms",
+  "8",
+  {
+   "hits": [
+    {
+     "label": "Popular Punjabi song",
+     "title": "Chhalla",
+     "by": "Gurdas Maan",
+     "note": "A timeless folk anthem heard across Punjab."
+    },
+    {
+     "label": "Popular TV series",
+     "title": "Hum Paanch",
+     "by": "Zee TV",
+     "note": "A hit comedy serial capturing family life."
+    },
+    {
+     "label": "TV ad everyone knew",
+     "title": "Dhara Jalebi Ad",
+     "by": "Dhara",
+     "note": "The emotional little boy refusing jalebis."
+    }
+   ],
+   "cinema": {
+    "film": "Bandit Queen",
+    "lang": "Hindi",
+    "stars": "Seema Biswas",
+    "maker": "Shekhar Kapur",
+    "strip": "Acclaimed National Award Winner",
+    "hall": "Raj Hans Cinema",
+    "town": "Rampura Phul",
+    "shows": [
+     "12:00 PM",
+     "3:30 PM",
+     "6:30 PM"
+    ],
+    "tickets": [
+     {
+      "seat": "Third Class",
+      "price": "₹5"
+     },
+     {
+      "seat": "Second Class",
+      "price": "₹10"
+     },
+     {
+      "seat": "First Class",
+      "price": "₹15"
+     },
+     {
+      "seat": "Dress Circle",
+      "price": "₹25"
+     }
+    ]
+   },
+   "dark": {
+    "title": "The Tragic Train Massacres of Ludhiana District",
+    "iso": "1991-06-15",
+    "date": "15 June 1991",
+    "where": "Ludhiana district, Punjab",
+    "story": "Four years ago, a dark shadow fell over Punjab when militants targeted passenger trains in Ludhiana district. A total of 125 Punjabi Hindu passengers lost their lives in these brutal attacks. Even today, travelers on the rail routes whisper about the sudden halts and the fear that gripped families commuting across the state during those turbulent years.",
+    "why": "It shattered a sense of safety on public rail transport across Punjab."
+   },
+   "life": {
+    "name": "Gurmail Singh",
+    "age": 60,
+    "work": "Tractor mechanic",
+    "home": "A modest brick-walled house near the old grain market.",
+    "earns": "₹150 per day",
+    "title": "A Mechanic's Independence Day in Rampura Phul",
+    "intro": "Gurmail wakes up before dawn to the sound of distant patriotic songs playing from the local gurudwara. At sixty years old, his hands are permanently stained with grease, yet he labors on through the humid August heat.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Gurmail wakes up on his charpoy in the courtyard, stretching his stiff back. He listens to the morning news broadcast on his old Philips transistor radio.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "6:30 AM",
+      "text": "He walks down the dusty lane to the local tea stall for a hot cup of chai and a rusks biscuit to start his morning.",
+      "buy": "Tea and Rusks",
+      "price": "₹3",
+      "amt": 3
+     },
+     {
+      "time": "8:00 AM",
+      "text": "Arriving at his small repair shed near the tractor market, he sweeps the floor and readies his heavy iron spanners and wrenches for the day's work.",
+      "buy": "Kerosene oil for cleaning tools",
+      "price": "₹5",
+      "amt": 5
+     },
+     {
+      "time": "11:30 AM",
+      "text": "He spends hours flat on his back beneath an old HMT tractor, replacing a worn-out clutch plate for a local farmer from a nearby village.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "1:30 PM",
+      "text": "Lunchtime arrives. He eats simple home-cooked roti and daal brought in a steel tiffin box by his grandson, washed down with cool water from the earthen pitcher.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "4:00 PM",
+      "text": "The afternoon heat is oppressive. He pauses to buy a fresh lemon soda from a roadside cart to beat the humidity and soothe his dry throat.",
+      "buy": "Lemon soda",
+      "price": "₹2",
+      "amt": 2
+     },
+     {
+      "time": "7:30 PM",
+      "text": "Closing the shutter of his shed, he cycles back home, stopping briefly at the vegetable vendor to pick up some fresh potatoes and onions for dinner.",
+      "buy": "Potatoes and onions",
+      "price": "₹12",
+      "amt": 12
+     },
+     {
+      "time": "9:30 PM",
+      "text": "After a light dinner and listening to the evening news bulletin, he lies down on his charpoy under the starlit sky, hoping for a peaceful tomorrow.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     }
+    ],
+    "close": "As the night deepens, the distant hum of traffic fades away in Rampura Phul. Gurmail drifts to sleep, anchored by the familiar rhythms of his hard-earned life."
+   },
+   "refs": [
+    {
+     "title": "1991 Punjab killings",
+     "uri": "https://en.wikipedia.org/wiki/1991_Punjab_killings"
+    },
+    {
+     "title": "1995 in India",
+     "uri": "https://en.wikipedia.org/wiki/1995_in_India"
+    },
+    {
+     "title": "Hum Paanch (TV series)",
+     "uri": "https://en.wikipedia.org/wiki/Hum_Paanch_(TV_series)"
+    },
+    {
+     "title": "Bandit Queen",
+     "uri": "https://en.wikipedia.org/wiki/Bandit_Queen"
+    }
+   ]
+  }
+ ],
+ "20-6-1927": [
+  4.4,
+  200,
+  "gemini-3.5-flash-lite 3787ms",
+  "4",
+  {
+   "hits": [
+    {
+     "label": "Popular Punjabi song",
+     "title": "Heer",
+     "by": "Inayat Ali Khan",
+     "note": "Popular folk ballad recording on 78 RPM gramophone record."
+    },
+    {
+     "label": "Popular live show",
+     "title": "Nautanki theatrical performance",
+     "by": "Local travelling folk theatre troupes",
+     "note": "Traditional musical drama staged during village fairs and seasonal festivals."
+    },
+    {
+     "label": "Newspaper or wall ad of the time",
+     "title": "Sher-e-Punjab Balm",
+     "by": "Dev Datt & Sons",
+     "note": "Popular medicinal balm advertisement found in regional papers."
+    }
+   ],
+   "cinema": {
+    "film": "Bilwamangal",
+    "lang": "silent",
+    "stars": "Dhirendra Nath Ganguly, Patience Cooper, Miss Manju",
+    "maker": "Madan Theatres",
+    "strip": "A Grand Masterpiece of Cinema",
+    "hall": "Town Hall Screening",
+    "town": "Bathinda",
+    "shows": [
+     "6:00 PM",
+     "9:00 PM"
+    ],
+    "tickets": [
+     {
+      "seat": "Third Class",
+      "price": "2 annas"
+     },
+     {
+      "seat": "Second Class",
+      "price": "4 annas"
+     },
+     {
+      "seat": "First Class",
+      "price": "8 annas"
+     }
+    ]
+   },
+   "dark": {
+    "title": "The Firing on the Shahidi Jatha at Jaito",
+    "iso": "1924-02-21",
+    "date": "21 February 1924",
+    "where": "Jaito, Nabha State",
+    "story": "People in the princely state of Nabha still speak in hushed tones about the tragic events of February 1924 at Jaito. A peaceful Akali jatha, marching to perform an Akhand Path for the deposed Maharaja, faced open firing. Casualties were reported among the marchers, leaving a deep impression on the local peasantry and villagers across the region who remember the victims of the Gurdwara Reform movement.",
+    "why": "It remains a solemn reminder of the struggle for religious shrine reforms."
+   },
+   "life": {
+    "name": "Jagir Singh",
+    "age": 67,
+    "work": "Smallholder farmer cultivating four acres of land with a pair of bullocks.",
+    "home": "A mud-brick house with a thatched roof in Rampura Phul.",
+    "earns": "Earns about 15 rupees after selling surplus wheat grain at the local grain market.",
+    "title": "A June Day in the Life of a Nabha Farmer",
+    "intro": "Jagir Singh wakes up before dawn in the searing June heat of Nabha state. He spends his long day tending his fields and cattle.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:00 AM",
+      "text": "Jagir wakes up on his string cot in the courtyard. He drinks a brass tumbler of fresh buttermilk churned by his daughter-in-law to beat the approaching heat.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "6:30 AM",
+      "text": "He walks to his small four-acre plot with his two bullocks to plough the soil before the sun climbs too high in the sky.",
+      "buy": "Fodder for bullocks",
+      "price": "2 annas",
+      "amt": 0.125
+     },
+     {
+      "time": "9:30 AM",
+      "text": "Returning home for a simple breakfast of leftover wheat flatbread with raw onion and salt, eaten in the shade of the neem tree.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "12:00 PM",
+      "text": "Resting indoors during the peak afternoon heat while listening to the dry summer winds rustling through the village lanes.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "4:00 PM",
+      "text": "Walking down to the village bazaar to buy a small quantity of unrefined cane sugar and coarse tea leaves from the local grocer.",
+      "buy": "Jaggery and tea leaves",
+      "price": "4 annas",
+      "amt": 0.25
+     },
+     {
+      "time": "5:30 PM",
+      "text": "Sitting on a wooden bench outside the village shop, discussing crop yields and the high land revenue rates levied by the Nabha state administration with fellow farmers.",
+      "buy": "Clay cup of tea",
+      "price": "1 paisa",
+      "amt": 0.005
+     },
+     {
+      "time": "7:30 PM",
+      "text": "Returning home as dusk falls, helping tether the bullocks in the courtyard and washing up with cool well water.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "9:00 PM",
+      "text": "Eating a light dinner of lentil soup and flatbread by the faint light of an oil lamp before falling asleep on his cot.",
+      "buy": "Mustard oil for lamp",
+      "price": "1 anna",
+      "amt": 0.0625
+     }
+    ],
+    "close": "Jagir drifts off to sleep under the starlit Punjabi sky, hoping the monsoon rains will arrive soon to nourish his thirsty fields."
+   },
+   "refs": [
+    {
+     "title": "Akali movement",
+     "uri": "https://en.wikipedia.org/wiki/Akali_movement"
+    },
+    {
+     "title": "1927 in India",
+     "uri": "https://en.wikipedia.org/wiki/1927_in_India"
+    }
+   ]
+  }
+ ],
+ "10-12-2026": [
+  4.5,
+  200,
+  "gemini-3.5-flash-lite 3752ms",
+  "8",
+  {
+   "hits": [
+    {
+     "label": "Popular Punjabi song",
+     "title": "Glassian",
+     "by": "Karan Aujla",
+     "note": "Popular upbeat track heard everywhere in Punjab."
+    },
+    {
+     "label": "Popular TV series",
+     "title": "Hello Bachhon",
+     "by": "Netflix",
+     "note": "Biographical drama series trending across India."
+    },
+    {
+     "label": "TV ad everyone knew",
+     "title": "Dalda",
+     "by": "Dalda",
+     "note": "Classic household cooking medium advertisement."
+    }
+   ],
+   "cinema": {
+    "film": "Akaal: The Unconquered",
+    "lang": "Punjabi, Hindi",
+    "stars": "Gippy Grewal, Nimrat Khaira, Gurpreet Ghuggi",
+    "maker": "Gippy Grewal",
+    "strip": "Now Showing In Town",
+    "hall": "Raj Cinema",
+    "town": "Rampura Phul",
+    "shows": [
+     "12:00 PM",
+     "3:30 PM",
+     "7:00 PM"
+    ],
+    "tickets": [
+     {
+      "seat": "Third Class",
+      "price": "₹60"
+     },
+     {
+      "seat": "First Class",
+      "price": "₹120"
+     },
+     {
+      "seat": "Balcony",
+      "price": "₹200"
+     }
+    ]
+   },
+   "dark": {
+    "title": "Memories of the Devastating 2025 Punjab Floods",
+    "iso": "2025-08-15",
+    "date": "August and September 2025",
+    "where": "Punjab, India and Pakistan",
+    "story": "Heavy monsoon rains in Himachal Pradesh and Jammu and Kashmir forced authorities to open dams on several rivers. This resulted in widespread flooding across downstream areas. In the Indian state of Punjab, 1,400 villages were affected and 300,000 people were displaced, marking the worst floods since 1988.",
+    "why": "Massive displacement and agricultural destruction left lasting scars across the region."
+   },
+   "life": {
+    "name": "Ashok Kumar",
+    "age": 66,
+    "work": "Sweet-maker",
+    "home": "Old Bazaar, Rampura Phul",
+    "earns": "₹500 daily",
+    "title": "A Sweet Maker's Quiet Morning in Rampura Phul",
+    "intro": "Ashok Kumar wakes up before dawn to prepare his fires for the day's batches of jalebis and gulab jamuns. At sixty-six, his hands still move with the practiced speed of decades spent in the local market.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Ashok rises and lights a small incense stick in his room, wrapping a warm woolen shawl around his shoulders against the chilly December air before heading down to his shop.",
+      "buy": "Chai",
+      "price": "₹10",
+      "amt": 10
+     },
+     {
+      "time": "7:00 AM",
+      "text": "He prepares the sugar syrup and kneads fresh mawa, greeting early morning vegetable vendors setting up their carts on the bustling street outside.",
+      "buy": "Milk",
+      "price": "₹60",
+      "amt": 60
+     },
+     {
+      "time": "9:30 AM",
+      "text": "The first customers arrive for breakfast, buying hot jalebis wrapped in old newspapers while discussing local market prices and the approaching winter.",
+      "buy": "Jalebis for breakfast",
+      "price": "₹40",
+      "amt": 40
+     },
+     {
+      "time": "12:30 PM",
+      "text": "Ashok takes a short break for a simple lunch of dal and phulkas brought from home in a steel tiffin carrier, sharing a quiet moment on his wooden stool.",
+      "buy": "None",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "3:00 PM",
+      "text": "Afternoon brings a lull in customer traffic, allowing him to clean his copper vessels and rest his aching knees for a brief half-hour.",
+      "buy": "Newspaper",
+      "price": "₹5",
+      "amt": 5
+     },
+     {
+      "time": "5:30 PM",
+      "text": "Evening crowds gather in the market as shop lights flicker on. Ashok fries fresh batches of samosas and pakoras to meet the high evening demand.",
+      "buy": "Snacks",
+      "price": "₹30",
+      "amt": 30
+     },
+     {
+      "time": "8:00 PM",
+      "text": "He counts the day's earnings, carefully locking his cash box before sweeping the shop floor and packing away the remaining unsold sweets.",
+      "buy": "None",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "9:30 PM",
+      "text": "Ashok walks back to his modest home through the quiet lanes of Rampura Phul, listening to distant radio music before drifting off to sleep.",
+      "buy": "None",
+      "price": "",
+      "amt": 0
+     }
+    ],
+    "close": "Another day ends in the heart of Punjab, built on quiet perseverance and honest work. Ashok rests ready for tomorrow."
+   },
+   "refs": [
+    {
+     "title": "2025 India–Pakistan floods",
+     "uri": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_floods"
+    },
+    {
+     "title": "Economy of India",
+     "uri": "https://en.wikipedia.org/wiki/Economy_of_India"
+    },
+    {
+     "title": "2026 in India",
+     "uri": "https://en.wikipedia.org/wiki/2026_in_India"
+    },
+    {
+     "title": "Akaal: The Unconquered",
+     "uri": "https://en.wikipedia.org/wiki/Akaal%3A_The_Unconquered"
+    }
+   ]
+  }
+ ],
+ "browser 1981": [
+  6.5,
+  6.5,
+  "ARRIVED · 15 AUG 1981",
+  "",
+  "A Day in the Life of a Young Merchant\nHarbans Singh, 21, Cloth merchant in the main grain market\nPucca brick house near the railway station\nEarns: ₹1,500 per month\n\nHarbans Singh wakes up before dawn ",
+  []
+ ]
+}
