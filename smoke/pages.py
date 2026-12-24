@@ -11,7 +11,7 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((15,8,1975),(1,11,1955),(5,3,1938),(15,8,1995),(20,6,1927),(10,12,2026),(9,9,1987),(2,2,2016),(6,6,1992),(8,10,1968)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
+for a in ((6,6,1992),(12,3,1999),(3,11,1984),(14,2,1972),(5,5,2009),(1,1,2023))): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
 R['London 1936']=more(5,5,1936,n='London',t='',s='England',c='United Kingdom',cc='gb',ll='51.5,-0.1'); time.sleep(5)
 R['Kolkata 1970']=more(5,5,1970,n='Kolkata',t='',s='West Bengal',c='India',cc='in',ll='22.6,88.4')
 with sync_playwright() as p:
