@@ -2,7 +2,7 @@ import json,os,time,urllib.request,urllib.error,urllib.parse
 from playwright.sync_api import sync_playwright
 os.makedirs('out',exist_ok=True); R={}; U='https://machinet.netlify.app/'
 for i in range(20):
-    if '(upload|thumb)' in urllib.request.urlopen(U).read().decode(): break
+    if 'placeNote' in urllib.request.urlopen(U).read().decode(): break
     time.sleep(8)
 time.sleep(8)
 def more(d,m,y,part='more',v=1,**k):
@@ -11,7 +11,9 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((6,6,1992),(12,3,1999),(3,11,1984),(14,2,1972),(5,5,2009),(1,1,2023)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
+for a in ((15,8,1955),(15,8,1981),(9,9,1999),(12,12,2024))): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
+R['life v2 1981']=more(15,8,1981,part='life',v=2,ll='30.3,75.2'); time.sleep(5)
+R['Chandigarh 2023']=more(5,5,2023,n='Chandigarh',t='',s='Chandigarh',c='India',cc='in',ll='30.7,76.8',part='life'); time.sleep(5)
 R['London 1936']=more(5,5,1936,n='London',t='',s='England',c='United Kingdom',cc='gb',ll='51.5,-0.1'); time.sleep(5)
 R['Kolkata 1970']=more(5,5,1970,n='Kolkata',t='',s='West Bengal',c='India',cc='in',ll='22.6,88.4')
 with sync_playwright() as p:
@@ -19,6 +21,6 @@ with sync_playwright() as p:
     g.goto(U); g.wait_for_timeout(1500); g.evaluate("dials.d_yr.set(1981)"); t=time.time(); g.click('#go'); g.wait_for_function("!document.getElementById('go').disabled",timeout=90000); a=round(time.time()-t,1)
     try: g.wait_for_function("!document.getElementById('moreBox').hidden",timeout=80000)
     except Exception: pass
-    g.wait_for_timeout(4000); R['browser 1981']=[a,round(time.time()-t,1),g.inner_text('#status'),g.inner_text('#moreWait'),g.inner_text('#cineBox'),g.evaluate("(document.querySelector('.poster')||{}).naturalWidth||0"),e]; g.wait_for_timeout(1000); (g.locator('.cine').screenshot(path='out/c.png') if g.query_selector('.cine') else 0, g.locator('#paper').screenshot(path='out/p.png')) if g.is_visible('#paper') else g.screenshot(path='out/p.png')
+    g.wait_for_timeout(4000); g.locator('#lifeBox').screenshot(path='out/l.png'); R['pins']=g.eval_on_selector_all('.pin','l=>l.map(x=>x.innerText+" => "+x.href)'); R['browser 1981']=[a,round(time.time()-t,1),g.inner_text('#status'),g.inner_text('#moreWait'),g.inner_text('#cineBox'),g.evaluate("(document.querySelector('.poster')||{}).naturalWidth||0"),e]; g.wait_for_timeout(1000); (g.locator('.cine').screenshot(path='out/c.png') if g.query_selector('.cine') else 0, g.locator('#paper').screenshot(path='out/p.png')) if g.is_visible('#paper') else g.screenshot(path='out/p.png')
 json.dump(R,open('out/r.json','w'),indent=1,ensure_ascii=False)
 # run 3
