@@ -1,246 +1,28 @@
 {
- "15-8-1955": [
-  6.6,
-  200,
-  "gemini-3.5-flash-lite 5482ms",
-  "4 film",
-  {
-   "hits": [
-    {
-     "label": "Popular Punjabi song",
-     "title": "Kala Daria",
-     "by": "Prakash Kaur",
-     "note": "Classic Punjabi folk wedding song broadcast often."
-    },
-    {
-     "label": "Popular radio programme",
-     "title": "Jalandhar De Geet",
-     "by": "All India Radio Jalandhar",
-     "note": "Daily regional music broadcast popular in homes."
-    },
-    {
-     "label": "Newspaper or wall ad of the time",
-     "title": "Dalda Vanaspati",
-     "by": "Hindustan Lever",
-     "note": "Cooking medium advertised widely in local newspapers."
-    }
-   ],
-   "cinema": {
-    "film": "Boot Polish",
-    "lang": "Hindi",
-    "stars": "Ratan Kumar, Naaz, David",
-    "maker": "Prakash Arora",
-    "shows": [
-     "3:00 PM",
-     "6:00 PM",
-     "9:00 PM"
-    ],
-    "tickets": [
-     {
-      "seat": "Dress Circle",
-      "price": "4 annas"
-     },
-     {
-      "seat": "Balcony",
-      "price": "8 annas"
-     },
-     {
-      "seat": "Box",
-      "price": "1 Rupiah"
-     }
-    ],
-    "strip": "",
-    "hall": "Raja Talkies (Dhani Ram Theatre)",
-    "town": "Ferozepur",
-    "hallNote": "No cinema record was found for Rampura Phul itself in 1955. This is one of the nearest documented halls, about 90 km away. Raja Talkies (Dhani Ram Theatre) is a real hall, on record as running in 1955.",
-    "hallSrc": {
-     "title": "The Tribune, Dec 2008",
-     "uri": "https://www.tribuneindia.com/2008/20081221/bathinda.htm"
-    },
-    "poster": {
-     "src": "https://upload.wikimedia.org/wikipedia/en/6/65/Boot_Polish_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "w": 220,
-     "h": 302
-    },
-    "filmUri": "https://en.wikipedia.org/wiki/Boot_Polish_(film)"
-   },
-   "dark": {
-    "title": "The Great Partition and Migration of Punjab",
-    "iso": "1947-08-15",
-    "date": "August 1947",
-    "where": "Punjab",
-    "story": "The partition of British India in August 1947 divided Punjab along religious lines, displacing millions of people across the newly created borders. Families fled their ancestral homes amid widespread violence and severe refugee crises, leaving behind properties and communities they had known for generations. People in Rampura Phul still spoke quietly of those difficult months of migration and loss, remembering relatives lost and the massive shifts in population that reshaped the region forever.",
-    "why": "Displaced millions and reshaped borders forever."
-   },
-   "life": {
-    "name": "Jagir Singh",
-    "age": 34,
-    "work": "Small shopkeeper selling sundry items",
-    "home": "Rampura Phul mud-brick quarter",
-    "earns": "2 rupees daily",
-    "title": "A Poor Shopkeeper's Long Day in Rampura Phul",
-    "intro": "Jagir Singh wakes before dawn to prepare for another grueling day of meager earnings in PEPSU. As a struggling shopkeeper, every single anna counts for his family's survival.",
-    "cur": "₹",
-    "day": [
-     {
-      "time": "5:00 AM",
-      "text": "Jagir wakes up on his coarse cotton bedding in Rampura Phul, drinking a warm glass of buffalo milk bought nearby.",
-      "buy": "Buffalo milk",
-      "price": "1 anna",
-      "amt": 0.0625
-     },
-     {
-      "time": "7:30 AM",
-      "text": "He walks to Kachery Bazar, off Main Chowk, Rampura Phul to open his tiny wooden stall, sweeping the dusty floor before customers arrive.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Kachery Bazar",
-        "addr": "off Main Chowk, Rampura Phul",
-        "sure": false,
-        "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Kachery%20Bazar%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "10:00 AM",
-      "text": "Jagir walks over to Bank Bazaar, Bank Bazaar Street, Rampura Phul to purchase cheap loose tea leaves and sugar for his small shop stock.",
-      "buy": "Tea leaves",
-      "price": "2 annas",
-      "amt": 0.125,
-      "places": [
-       {
-        "name": "Bank Bazaar",
-        "addr": "Bank Bazaar Street, Rampura Phul",
-        "sure": false,
-        "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Bank%20Bazaar%2C%20Bank%20Bazaar%20Street%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "1:00 PM",
-      "text": "For lunch, he eats simple chapati with lentil dal at Phul Bazaar Road, north of Main Chowk, Rampura Phul, paying a few small coins.",
-      "buy": "Dal and chapati",
-      "price": "2 annas",
-      "amt": 0.125,
-      "places": [
-       {
-        "name": "Phul Bazaar Road",
-        "addr": "north of Main Chowk, Rampura Phul",
-        "sure": false,
-        "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Phul%20Bazaar%20Road%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "3:30 PM",
-      "text": "Jagir visits Main Chowk, Rampura Phul to meet fellow traders and discuss the rising wholesale prices of kerosene and coarse grain.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Main Chowk",
-        "addr": "Rampura Phul",
-        "sure": false,
-        "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "5:30 PM",
-      "text": "He walks to Rampura Phul railway station, Railway Road, Rampura Phul to check if a small parcel of goods arrived from Bhatinda.",
-      "buy": "Platform ticket",
-      "price": "1 paisa",
-      "amt": 0.0052,
-      "places": [
-       {
-        "name": "Rampura Phul railway station",
-        "addr": "Railway Road, Rampura Phul",
-        "sure": true,
-        "src": {
-         "title": "FIBIS, Rajpura-Bhatinda Railway",
-         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "7:00 PM",
-      "text": "Closing his stall, he counts his day's meager earnings by the faint light of a small kerosene lamp, worrying about next week's rent.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     },
-     {
-      "time": "9:00 PM",
-      "text": "Jagir walks home through the quiet dusty lanes of Rampura Phul, eating a plain evening meal before sleeping.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     }
-    ],
-    "close": "Jagir rests his tired limbs, hoping tomorrow brings slightly better trade to feed his young children."
-   },
-   "refs": [
-    {
-     "title": "Partition of India",
-     "uri": "https://en.wikipedia.org/wiki/Partition_of_India"
-    },
-    {
-     "title": "1955 in India",
-     "uri": "https://en.wikipedia.org/wiki/1955_in_India"
-    },
-    {
-     "title": "Boot Polish (film)",
-     "uri": "https://en.wikipedia.org/wiki/Boot_Polish_(film)"
-    }
-   ]
-  }
- ],
  "15-8-1981": [
-  10.1,
+  11.0,
   200,
-  "gemini-3.1-flash-lite 9335ms",
+  "gemini-3.1-flash-lite 9973ms",
   "4 film",
   {
    "hits": [
     {
      "label": "Popular Punjabi song",
-     "title": "Chhalla",
+     "title": "Dil Da Mamla Hai",
      "by": "Gurdas Maan",
-     "note": "A soulful melody heard on transistors everywhere."
+     "note": "A chart-topping hit that everyone is humming on the streets today."
     },
     {
      "label": "Popular TV series",
-     "title": "Chitrahaar",
+     "title": "Chhaya Geet",
      "by": "Doordarshan",
-     "note": "Families crowd around rare TV sets to watch this film song show."
+     "note": "Most villagers gather around the few available television sets to watch this program."
     },
     {
      "label": "TV ad everyone knew",
-     "title": "Nirma Washing Powder",
-     "by": "Nirma",
-     "note": "The catchy jingle plays constantly during limited television broadcasts."
+     "title": "Dalda",
+     "by": "Hindustan Lever",
+     "note": "A household name for cooking oil, seen frequently during commercial breaks."
     }
    ],
    "cinema": {
@@ -249,22 +31,21 @@
     "stars": "Kamal Haasan, Rati Agnihotri, Madhavi",
     "maker": "K. Balachander",
     "shows": [
-     "12:00 PM",
-     "3:30 PM",
+     "3:00 PM",
      "6:30 PM"
     ],
     "tickets": [
      {
       "seat": "Dress Circle",
-      "price": "₹1.50"
+      "price": "1.50 rupees"
      },
      {
       "seat": "Balcony",
-      "price": "₹2.50"
+      "price": "3.00 rupees"
      },
      {
       "seat": "Box",
-      "price": "₹5.00"
+      "price": "5.00 rupees"
      }
     ],
     "strip": "",
@@ -283,36 +64,36 @@
     "filmUri": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye"
    },
    "dark": {
-    "title": "The 1978 Amritsar Clash",
+    "title": "Reflection on the 1978 Amritsar Tragedy",
     "iso": "1978-04-13",
     "date": "13 April 1978",
     "where": "Amritsar",
-    "story": "On Baisakhi, a violent confrontation occurred in Amritsar between the Sant Nirankari Mission and members of the Damdami Taksal and Akhand Kirtani Jatha. The clash resulted in the tragic deaths of sixteen people—thirteen Sikhs and three Nirankari followers. This event remains a somber topic of discussion across Punjab, remembered as a turning point that deeply impacted the social climate and communal relations in the region.",
-    "why": "It marked the beginning of severe religious and political tensions in the state."
+    "story": "On Baisakhi, 13 April 1978, a violent confrontation occurred in Amritsar between the Sant Nirankari Mission and groups including the Damdami Taksal and Akhand Kirtani Jatha. The clash resulted in the loss of sixteen lives, including thirteen traditional Sikhs and three Nirankari followers. The incident remains a deeply painful subject of conversation in Punjab, widely remembered as a destabilizing moment that cast a long shadow over the region's communal harmony and political climate.",
+    "why": "It is widely regarded as the starting point of the insurgency in Punjab."
    },
    "life": {
     "name": "Harbans Singh",
     "age": 21,
-    "work": "Shopkeeper in textiles",
-    "home": "Small joint family house near the railway station area.",
-    "earns": "Approximately 800 rupees per month.",
-    "title": "Independence Day in a Busy Life",
-    "intro": "Harbans Singh starts his day early, balancing his family textile shop demands with a vital procurement trip to the city. Today, amidst the Independence Day festivities, he navigates the bustle of the region.",
-    "cur": "rupees",
+    "work": "Shopkeeper",
+    "home": "Ancestral house near the main square, Rampura Phul.",
+    "earns": "Approximately 600 rupees per month.",
+    "title": "A Day in the Life of a Local Merchant",
+    "intro": "Harbans starts his day with the humid heat of August already settling over the Phul plains. He manages his small family shop with a keen eye on the changing economy.",
+    "cur": "₹",
     "day": [
      {
-      "time": "6:00 AM",
-      "text": "Waking to the sound of local radio, Harbans enjoys a glass of buffalo milk and a simple paratha at home before getting ready to open his shop.",
-      "buy": "",
-      "price": "",
+      "time": "5:30 AM",
+      "text": "Harbans wakes up early to the sound of distant temple bells, sipping a hot cup of tea prepared by his mother before starting his chores.",
+      "buy": "Milk",
+      "price": "1.50 rupees",
       "amt": 0
      },
      {
-      "time": "9:30 AM",
-      "text": "Harbans is at Phul Bazaar Road, unlocking his textile stall. He buys a copy of the Tribune to check the headlines and sip a morning chai.",
-      "buy": "Morning newspaper",
-      "price": "40 paise",
-      "amt": 0.4,
+      "time": "9:00 AM",
+      "text": "He arrives at his shop on Phul Bazaar Road, sweeping the front step and organizing the sacks of grain. He buys the local newspaper to check the latest government headlines.",
+      "buy": "Daily Newspaper",
+      "price": "30 paise",
+      "amt": 0,
       "places": [
        {
         "name": "Phul Bazaar Road",
@@ -327,84 +108,8 @@
       ]
      },
      {
-      "time": "11:00 AM",
-      "text": "He arrives at the Rampura Phul Bus Stand, catching the bus for a business trip to Bathinda to source new fabric patterns.",
-      "buy": "Bus ticket",
-      "price": "3.50",
-      "amt": 3.5,
-      "places": [
-       {
-        "name": "Rampura Phul Bus Stand",
-        "addr": "Bus Stand Road, Rampura Phul",
-        "sure": false,
-        "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20Bus%20Stand%2C%20Bus%20Stand%20Road%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "12:30 PM",
-      "text": "He is navigating Sirki Bazar in the Old City of Bathinda, meeting wholesale suppliers and checking the quality of new summer cotton stocks.",
-      "buy": "Sample fabrics",
-      "price": "200.00",
-      "amt": 200,
-      "places": [
-       {
-        "name": "Sirki Bazar",
-        "addr": "Old City, Bathinda",
-        "sure": false,
-        "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Sirki%20Bazar%2C%20Old%20City%2C%20Bathinda"
-       }
-      ]
-     },
-     {
-      "time": "1:30 PM",
-      "text": "Harbans stops at Amrik Dhaba for a quick lunch of dal makhani, rotis, and onions. It is crowded, celebrating the holiday.",
-      "buy": "Lunch meal",
-      "price": "5.00",
-      "amt": 5,
-      "places": [
-       {
-        "name": "Amrik Dhaba",
-        "addr": "Main Road, near Shiv Mandir, Mehna Chowk, Bathinda",
-        "sure": true,
-        "src": {
-         "title": "Zomato, listed as Since 1978",
-         "uri": "https://www.zomato.com/bathinda/amrik-dhaba-since-1978-mehna-chowk"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Amrik%20Dhaba%2C%20Main%20Road%2C%20near%20Shiv%20Mandir%2C%20Mehna%20Chowk%2C%20Bathinda"
-       }
-      ]
-     },
-     {
-      "time": "3:00 PM",
-      "text": "Before leaving, he waits near the Bathinda Junction railway station, having a tea while watching the heavy holiday rush of passengers.",
-      "buy": "Tea",
-      "price": "50 paise",
-      "amt": 0.5,
-      "places": [
-       {
-        "name": "Bathinda Junction railway station",
-        "addr": "Railway Road, Bathinda",
-        "sure": true,
-        "src": {
-         "title": "Wikipedia",
-         "uri": "https://en.wikipedia.org/wiki/Bathinda_Junction_railway_station"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Bathinda%20Junction%20railway%20station%2C%20Railway%20Road%2C%20Bathinda"
-       }
-      ]
-     },
-     {
-      "time": "6:00 PM",
-      "text": "Back in Rampura Phul, he visits the Public Library to read local community notices and catch up on trade news before heading home.",
+      "time": "11:30 AM",
+      "text": "Business is steady. He steps out for a quick break at the Public Library, checking the local bulletin boards for news on regional crop prices and state administration changes.",
       "buy": "",
       "price": "",
       "amt": 0,
@@ -422,35 +127,95 @@
       ]
      },
      {
-      "time": "8:30 PM",
-      "text": "He finishes his day with a short, cooling walk through Grain Market Park, watching neighbors celebrate the day, before retiring to bed.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
+      "time": "1:00 PM",
+      "text": "He rushes to the Rampura Phul Bus Stand to catch the bus to Bathinda for some inventory sourcing, paying the conductor for the short transit ride.",
+      "buy": "Bus Fare",
+      "price": "2.50 rupees",
+      "amt": 2,
       "places": [
        {
-        "name": "Grain Market Park",
-        "addr": "Grain Market, Rampura Phul",
+        "name": "Rampura Phul Bus Stand",
+        "addr": "Bus Stand Road, Rampura Phul",
         "sure": false,
         "src": {
          "title": "OpenStreetMap",
          "uri": "https://www.openstreetmap.org/"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=Grain%20Market%20Park%2C%20Grain%20Market%2C%20Rampura%20Phul"
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20Bus%20Stand%2C%20Bus%20Stand%20Road%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "2:30 PM",
+      "text": "After completing his business in Bathinda, he stops for a hearty lunch at Amrik Dhaba, enjoying dal and freshly made rotis away from the mid-day sun.",
+      "buy": "Lunch",
+      "price": "4.50 rupees",
+      "amt": 4,
+      "places": [
+       {
+        "name": "Amrik Dhaba",
+        "addr": "Main Road, near Shiv Mandir, Mehna Chowk, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Zomato, listed as Since 1978",
+         "uri": "https://www.zomato.com/bathinda/amrik-dhaba-since-1978-mehna-chowk"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Amrik%20Dhaba%2C%20Main%20Road%2C%20near%20Shiv%20Mandir%2C%20Mehna%20Chowk%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "4:00 PM",
+      "text": "Feeling the heat, he spends an hour walking through the Rose Garden, enjoying the greenery and the slight breeze near the thermal plant outskirts before heading back.",
+      "buy": "Cold drink",
+      "price": "1.00 rupee",
+      "amt": 1,
+      "places": [
+       {
+        "name": "Rose Garden",
+        "addr": "near the thermal plant, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Bathinda Online",
+         "uri": "https://www.bathindaonline.in/guide/the-nightingale-rose-garden-in-bathinda"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rose%20Garden%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "6:30 PM",
+      "text": "He returns to Rampura Phul by bus, closing the shop for the evening and walking home while chatting with neighbors about the upcoming harvest season.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "8:30 PM",
+      "text": "The day ends with a peaceful stroll at Guru Nanak Park near the railway station, watching the night trains pass by before retreating home for dinner.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Guru Nanak Park",
+        "addr": "near the railway station, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Guru%20Nanak%20Park%2C%20Rampura%20Phul"
        }
       ]
      }
     ],
-    "close": "Harbans reflects on the bustling day and the promise of a productive season. He sleeps soundly, ready for the shop's demands tomorrow."
+    "close": "He sleeps early, content with a day of honest work and standard business routines."
    },
    "refs": [
     {
      "title": "1978 Sikh–Nirankari clash",
      "uri": "https://en.wikipedia.org/wiki/1978_Sikh%E2%80%93Nirankari_clash"
-    },
-    {
-     "title": "Zulfikar Ali Bhutto",
-     "uri": "https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto"
     },
     {
      "title": "1981 in India",
@@ -463,304 +228,93 @@
    ]
   }
  ],
- "20-3-1930": [
-  4.6,
+ "6-6-1992": [
+  7.4,
   200,
-  "gemini-3.5-flash-lite 3927ms",
-  "4 film",
+  "gemini-3.5-flash-lite 6868ms",
+  "8 film",
   {
    "hits": [
     {
      "label": "Popular Punjabi song",
-     "title": "Heer",
-     "by": "Inayat Ali Khan",
-     "note": "Traditional folk romance sung at village gatherings."
-    },
-    {
-     "label": "Popular radio programme",
-     "title": "",
-     "by": "",
-     "note": "Radio broadcasts had not yet reached our rural state."
-    },
-    {
-     "label": "Newspaper or wall ad of the time",
-     "title": "Sunlight Soap",
-     "by": "Lever Brothers",
-     "note": "Imported washing soap found in local merchant shops."
-    }
-   ],
-   "cinema": {
-    "film": "Shiraz",
-    "lang": "silent",
-    "stars": "Himansu Rai, Enakshi Rama Rau",
-    "maker": "Franz Osten",
-    "shows": [
-     "4:00 PM",
-     "8:30 PM"
-    ],
-    "tickets": [
-     {
-      "seat": "Dress Circle",
-      "price": "2 annas"
-     },
-     {
-      "seat": "Balcony",
-      "price": "4 annas"
-     },
-     {
-      "seat": "Box",
-      "price": "8 annas"
-     }
-    ],
-    "strip": "",
-    "hall": "Crown Cinema",
-    "town": "Amritsar",
-    "hallNote": "No cinema record was found for Rampura Phul itself in 1930. This is one of the nearest documented halls, about 151 km away. Crown Cinema is a real hall. The source does not give all its dates, so 1930 is not confirmed.",
-    "hallSrc": {
-     "title": "The Tribune, Amritsar",
-     "uri": "https://www.tribuneindia.com/news/amritsar/bleak-picture-414666/"
-    },
-    "poster": {
-     "src": "https://upload.wikimedia.org/wikipedia/en/e/e1/Das_Grabmal_einer_gro%C3%9Fen_Liebe_%281928%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "w": 586,
-     "h": 848
-    },
-    "filmUri": "https://en.wikipedia.org/wiki/Shiraz_(film)"
-   },
-   "dark": {
-    "title": "The Firing on the Shahidi Jatha at Jaito",
-    "iso": "1924-02-21",
-    "date": "21 February 1924",
-    "where": "Jaito, Nabha State",
-    "story": "People still speak in hushed tones of the tragic day when the Shahidi Jatha marched into Jaito in Nabha State. Security forces opened fire on the peaceful Akali reformers who were participating in the Gurdwara Reform Movement. Many lives were lost in the firing, leaving deep sorrow and enduring political tension across the princely states.",
-    "why": "It remains a deeply painful memory of state repression against peaceful religious reform."
-   },
-   "life": {
-    "name": "Kartar Singh",
-    "age": 56,
-    "work": "sweet-maker",
-    "home": "a mud-brick room near the bazaar",
-    "earns": "1 rupee per day",
-    "title": "A Sweet-Maker's Long Hard Day in Rampura Phul",
-    "intro": "Kartar Singh wakes before dawn to prepare his sweets for the morning market. At fifty-six, his bones ache, but he must earn enough to buy flour and lentils.",
-    "cur": "₹",
-    "day": [
-     {
-      "time": "5:00 AM",
-      "text": "Kartar wakes up on a coarse jute bed inside his small room, wraps a faded cotton chadar around his shoulders against the March chill, and drinks a warm cup of spiced milk.",
-      "buy": "milk",
-      "price": "1 paisa",
-      "amt": 0.005
-     },
-     {
-      "time": "7:30 AM",
-      "text": "He walks to Rampura Phul railway station, Railway Road, Rampura Phul, carrying a heavy basket of fresh jalebis to sell to early passengers waiting on the platform.",
-      "buy": "platform ticket",
-      "price": "1 paisa",
-      "amt": 0.005,
-      "places": [
-       {
-        "name": "Rampura Phul railway station",
-        "addr": "Railway Road, Rampura Phul",
-        "sure": true,
-        "src": {
-         "title": "FIBIS, Rajpura-Bhatinda Railway",
-         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "10:00 AM",
-      "text": "He purchases raw sugar and ghee from a wholesale merchant in the grain market to replenish his stock for the afternoon rush.",
-      "buy": "sugar and ghee",
-      "price": "4 annas",
-      "amt": 0.25
-     },
-     {
-      "time": "1:00 PM",
-      "text": "He eats a simple meal of roasted gram and a piece of jaggery while sitting on a wooden bench outside his tiny kitchen.",
-      "buy": "jaggery",
-      "price": "1 paisa",
-      "amt": 0.005
-     },
-     {
-      "time": "3:30 PM",
-      "text": "Kartar boards the afternoon steam train at Rampura Phul railway station, Railway Road, Rampura Phul, paying for a third-class ticket to travel to Bathinda for supplies.",
-      "buy": "train ticket",
-      "price": "2 annas",
-      "amt": 0.125
-     },
-     {
-      "time": "4:30 PM",
-      "text": "Arriving after the short journey, he visits Bathinda Junction railway station, Railway Road, Bathinda, to collect a parcel of dried fruits sent from a relative in Lahore.",
-      "buy": "parcel fee",
-      "price": "1 anna",
-      "amt": 0.0625,
-      "places": [
-       {
-        "name": "Bathinda Junction railway station",
-        "addr": "Railway Road, Bathinda",
-        "sure": true,
-        "src": {
-         "title": "Wikipedia",
-         "uri": "https://en.wikipedia.org/wiki/Bathinda_Junction_railway_station"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Bathinda%20Junction%20railway%20station%2C%20Railway%20Road%2C%20Bathinda"
-       }
-      ]
-     },
-     {
-      "time": "6:00 PM",
-      "text": "He walks past the historic ramparts of Qila Mubarak, Old City, Bathinda, watching the evening shadows lengthen over the ancient brick walls.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Qila Mubarak",
-        "addr": "Old City, Bathinda",
-        "sure": true,
-        "src": {
-         "title": "Wikipedia",
-         "uri": "https://en.wikipedia.org/wiki/Qila_Mubarak,_Bathinda"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Qila%20Mubarak%2C%20Old%20City%2C%20Bathinda"
-       }
-      ]
-     },
-     {
-      "time": "9:00 PM",
-      "text": "Returning home by the night train, he counts his remaining copper coins by the flickering light of an oil lamp before falling fast asleep.",
-      "buy": "mustard oil",
-      "price": "1 paisa",
-      "amt": 0.005
-     }
-    ],
-    "close": "He blows out the small oil lamp and rests his tired hands, ready to begin the same hard routine before the next sunrise."
-   },
-   "refs": [
-    {
-     "title": "Akali movement",
-     "uri": "https://en.wikipedia.org/wiki/Akali_movement"
-    },
-    {
-     "title": "1930 in India",
-     "uri": "https://en.wikipedia.org/wiki/1930_in_India"
-    },
-    {
-     "title": "Shiraz (film)",
-     "uri": "https://en.wikipedia.org/wiki/Shiraz_(film)"
-    }
-   ]
-  }
- ],
- "7-2-2010": [
-  10.1,
-  200,
-  "gemini-3.5-flash-lite 9664ms",
-  "7 film",
-  {
-   "hits": [
-    {
-     "label": "Popular Punjabi song",
-     "title": "Gulabi Pagg",
-     "by": "Diljit Dosanjh",
-     "note": "A massive Punjabi hit played frequently on regional radio."
+     "title": "Dil Da Mamla Hai",
+     "by": "Gurdas Maan",
+     "note": "A massive Punjabi hit heard across the state."
     },
     {
      "label": "Popular TV series",
-     "title": "Uttaran",
-     "by": "Colors TV",
-     "note": "A popular daily soap opera running on Indian television."
+     "title": "Hum Log",
+     "by": "Doordarshan",
+     "note": "India's first major soap opera watched on TV."
     },
     {
      "label": "TV ad everyone knew",
      "title": "Dhara",
      "by": "Dhara Cooking Oil",
-     "note": "The famous jingle was well known across Indian households."
+     "note": "Famous taste me hi farak hai campaign."
     }
    ],
    "cinema": {
-    "film": "Tera Mera Ki Rishta",
-    "lang": "Punjabi",
-    "stars": "Jimmy Sheirgill, Kulraj Randhawa, Anupam Kher",
-    "maker": "Navaniat Singh",
+    "film": "Jo Jeeta Wohi Sikandar",
+    "lang": "Hindi",
+    "stars": "Aamir Khan, Ayesha Jhulka, Deepak Tijori",
+    "maker": "Mansoor Khan",
     "shows": [
      "12:00 PM",
      "3:30 PM",
-     "7:00 PM"
+     "6:30 PM",
+     "9:30 PM"
     ],
     "tickets": [
      {
       "seat": "Dress Circle",
-      "price": "₹30"
+      "price": "₹5.00"
      },
      {
       "seat": "Balcony",
-      "price": "₹50"
+      "price": "₹8.00"
      },
      {
       "seat": "Box",
-      "price": "₹80"
+      "price": "₹12.00"
      }
     ],
     "strip": "",
     "hall": "Deep Cinema",
     "town": "Mour Road, Rampura Phul",
-    "hallNote": "Deep Cinema is a real hall. The source does not give all its dates, so 2010 is not confirmed.",
+    "hallNote": "Deep Cinema is a real hall. The source does not give all its dates, so 1992 is not confirmed.",
     "hallSrc": {
      "title": "The Tribune, 18 Dec 2007",
      "uri": "https://www.tribuneindia.com/2007/20071218/bathinda.htm"
     },
     "poster": {
-     "src": "https://upload.wikimedia.org/wikipedia/en/f/f6/Tera_Mera_Ki_Rishta_-_Movie_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "w": 274,
-     "h": 365
+     "src": "https://upload.wikimedia.org/wikipedia/en/a/ae/Jo_Jeeta_Wohi_Sikandar_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "w": 228,
+     "h": 300
     },
-    "filmUri": "https://en.wikipedia.org/wiki/Tera_Mera_Ki_Rishta"
+    "filmUri": "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar"
    },
    "dark": {
-    "title": "Shingar Cinema Bombing Still Discussed in Punjab",
-    "iso": "2007-10-14",
-    "date": "14 October 2007",
-    "where": "Ludhiana",
-    "story": "Locals in the region still remember the tragic blast at Shingar cinema in Ludhiana which occurred during a screening. Security remains a frequent topic of conversation among residents travelling across neighboring towns by train and bus.",
-    "why": "People remained deeply concerned about public safety in crowded cinema halls."
+    "title": "Train Massacres Shock Punjab",
+    "iso": "1991-06-15",
+    "date": "15 June 1991",
+    "where": "Ludhiana district",
+    "story": "In 1991, tragic train massacres occurred in the Ludhiana district of Punjab. Allegedly Khalistani militants killed 125 Punjabi Hindu passengers in these incidents on 15 June 1991 and later in December. People in Rampura Phul still speak in hushed tones about the safety of railway travel and the sorrow of the families affected by these violent attacks.",
+    "why": "Fear for traveler safety and immense loss of innocent lives."
    },
    "life": {
-    "name": "Harpreet Singh",
-    "age": 61,
+    "name": "Ashok Kumar",
+    "age": 45,
     "work": "Electrician",
-    "home": "A modest brick house near Bank Bazaar in Rampura Phul.",
-    "earns": "₹400 per day",
-    "title": "A Day in the Life of a Local Electrician",
-    "intro": "Harpreet wakes up before dawn to check his tools for the day. He walks through the familiar morning streets of his hometown.",
+    "home": "A small rented room near the railway lines in Rampura Phul.",
+    "earns": "₹60 per day",
+    "title": "A Hard Day's Work in Rampura Phul",
+    "intro": "Ashok Kumar wakes up before dawn to begin another demanding day as a wireman and repairman. Despite working tirelessly under the June heat, his earnings barely cover basic necessities.",
     "cur": "₹",
     "day": [
      {
-      "time": "6:00 AM",
-      "text": "Harpreet wakes up, puts on his warm woolen kurta and trousers, and steps out of his house to begin his morning walk towards the railway station area.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Rampura Phul railway station",
-        "addr": "Railway Road, Rampura Phul",
-        "sure": true,
-        "src": {
-         "title": "FIBIS, Rajpura-Bhatinda Railway",
-         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "7:30 AM",
-      "text": "He enjoys a quiet stroll, taking in the morning fresh air and chatting briefly with acquaintances near the tracks.",
+      "time": "5:30 AM",
+      "text": "Ashok wakes up on his string cot, washes his face with cool water from the handpump, and puts on a faded cotton shirt and trousers before heading out into the early morning air.",
       "buy": "",
       "price": "",
       "amt": 0,
@@ -778,46 +332,79 @@
       ]
      },
      {
-      "time": "9:00 AM",
-      "text": "Feeling hungry, he stops for a warm breakfast of stuffed parathas and hot tea at a popular local eatery.",
-      "buy": "Aloo paratha and tea",
-      "price": "₹25",
-      "amt": 25,
+      "time": "7:00 AM",
+      "text": "He walks briskly past Guru Nanak Park, near the railway station, Rampura Phul, where morning walkers are finishing their laps while stray dogs wander quietly on the dusty paths.",
+      "buy": "Chai and rusk",
+      "price": "₹1.50",
+      "amt": 1.5,
       "places": [
        {
-        "name": "Ram Bikaner Misthan Bhandar",
-        "addr": "Bank Bazaar Road, Rampura Phul",
-        "sure": false,
-        "src": {
-         "title": "Justdial",
-         "uri": "https://www.justdial.com/Rampura-Phul/Sweet-Shops-in-Pitho/nct-10465567"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Ram%20Bikaner%20Misthan%20Bhandar%2C%20Bank%20Bazaar%20Road%2C%20Rampura%20Phul"
-       }
-      ]
-     },
-     {
-      "time": "11:00 AM",
-      "text": "Harpreet walks over to the bustling commercial hub to purchase spare electrical wiring and switches required for his daytime repair jobs.",
-      "buy": "Copper wire and switches",
-      "price": "₹150",
-      "amt": 150,
-      "places": [
-       {
-        "name": "Bank Bazaar",
-        "addr": "Bank Bazaar Street, Rampura Phul",
+        "name": "Rampura Phul Bus Stand",
+        "addr": "Bus Stand Road, Rampura Phul",
         "sure": false,
         "src": {
          "title": "OpenStreetMap",
          "uri": "https://www.openstreetmap.org/"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=Bank%20Bazaar%2C%20Bank%20Bazaar%20Street%2C%20Rampura%20Phul"
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20Bus%20Stand%2C%20Bus%20Stand%20Road%2C%20Rampura%20Phul"
        }
       ]
      },
      {
-      "time": "1:30 PM",
-      "text": "He visits the central square to meet a client and check out new notices posted near the town landmark.",
+      "time": "9:30 AM",
+      "text": "Arriving at Kachery Bazar, off Main Chowk, Rampura Phul, he sets up his simple tin toolbox near a cycle repair shop, waiting for someone needing switchboard repairs or ceiling fan rewiring.",
+      "buy": "Insulation tape roll",
+      "price": "₹3.00",
+      "amt": 3,
+      "places": [
+       {
+        "name": "Kachery Bazar",
+        "addr": "off Main Chowk, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Kachery%20Bazar%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "1:00 PM",
+      "text": "He takes a break for a modest lunch of two parathas with pickle bought from a small roadside cart near the bustling center of town, wiping sweat from his brow with a rough towel.",
+      "buy": "Lunch parathas",
+      "price": "₹4.00",
+      "amt": 4
+     },
+     {
+      "time": "3:30 PM",
+      "text": "To buy spare copper wire and fuses at wholesale rates, he boards a crowded diesel bus from Rampura Phul Bus Stand, Bus Stand Road, Rampura Phul for Bathinda, paying the cheap local fare.",
+      "buy": "Bus ticket to Bathinda",
+      "price": "₹5.00",
+      "amt": 5
+     },
+     {
+      "time": "5:00 PM",
+      "text": "After purchasing his electrical supplies, he rests briefly on a stone bench inside Grain Market Park, Grain Market, Rampura Phul, watching children play cricket as the evening breeze picks up.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Grain Market Park",
+        "addr": "Grain Market, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Grain%20Market%20Park%2C%20Grain%20Market%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "7:30 PM",
+      "text": "He catches the evening local train back, stepping down onto the platform and heading toward Public Library, Main Chowk, Rampura Phul to check the newspaper headlines posted on the outdoor board.",
       "buy": "",
       "price": "",
       "amt": 0,
@@ -835,30 +422,229 @@
       ]
      },
      {
-      "time": "4:00 PM",
-      "text": "After completing his wiring work, he decides to unwind by catching an afternoon show at the local theater.",
-      "buy": "Dress Circle ticket",
-      "price": "₹30",
-      "amt": 30,
+      "time": "9:00 PM",
+      "text": "Ashok returns to his quiet room, counts his day's earnings by the dim yellow glow of a single incandescent bulb, and eats a simple dinner of dal and roti before sleeping.",
+      "buy": "Dinner meal",
+      "price": "₹8.00",
+      "amt": 8
+     }
+    ],
+    "close": "Ashok turns off his light, ready to face another cycle of hard labor when tomorrow's sun rises over Punjab."
+   },
+   "refs": [
+    {
+     "title": "1991 Punjab killings",
+     "uri": "https://en.wikipedia.org/wiki/1991_Punjab_killings"
+    },
+    {
+     "title": "Jo Jeeta Wohi Sikandar",
+     "uri": "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar"
+    }
+   ]
+  }
+ ],
+ "same second (15, 8, 1981, 2)": [
+  8.5,
+  200,
+  "gemini-3.5-flash-lite 7479ms",
+  "2",
+  {
+   "cinema": null,
+   "life": {
+    "name": "Sohan Lal",
+    "age": 56,
+    "work": "Postman",
+    "home": "A sturdy brick house near the railway tracks in Rampura Phul",
+    "earns": "₹450 a month",
+    "title": "Independence Day in the Heart of Rampura Phul",
+    "intro": "On this brisk morning of August 15, 1981, postman Sohan Lal wakes up before dawn to serve his town. Dressed in his starched khaki uniform, he steps out to embrace another day of duty on India's thirty-fourth Independence Day.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Sohan Lal starts his day with a cup of hot milky tea and a fresh rusks from his kitchen, listening to the morning news broadcast on his transistor radio.",
+      "buy": "loose tea leaves",
+      "price": "₹4 for 250 grams",
+      "amt": 4
+     },
+     {
+      "time": "7:00 AM",
+      "text": "Walking down to start his rounds, he collects the morning mail bag and sorts letters at Rampura Phul railway station, Railway Road, Rampura Phul, chatting briefly with the station master.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
       "places": [
        {
-        "name": "Deep Cinema",
-        "addr": "Mour Road, Rampura Phul",
-        "sure": false,
+        "name": "Rampura Phul railway station",
+        "addr": "Railway Road, Rampura Phul",
+        "sure": true,
         "src": {
-         "title": "The Tribune, 18 Dec 2007",
-         "uri": "https://www.tribuneindia.com/2007/20071218/bathinda.htm"
+         "title": "FIBIS, Rajpura-Bhatinda Railway",
+         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=Deep%20Cinema%2C%20Mour%20Road%2C%20Rampura%20Phul"
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
        }
       ]
      },
      {
-      "time": "7:00 PM",
-      "text": "He boards the local train for a brief journey to Bathinda to procure specialized electrical components from the old wholesale market.",
-      "buy": "Train ticket",
-      "price": "₹15",
-      "amt": 15,
+      "time": "9:30 AM",
+      "text": "He delivers letters and official notices around Main Chowk, Rampura Phul, tipping his khaki cap to familiar shopkeepers hoisting the Tricolor for Independence Day.",
+      "buy": "roasted chana",
+      "price": "50 paise",
+      "amt": 0.5,
+      "places": [
+       {
+        "name": "Main Chowk",
+        "addr": "Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "1:00 PM",
+      "text": "Taking a midday break from the summer humidity, he sits quietly in the green shade of Grain Market Park, Grain Market, Rampura Phul, eating parathas packed from home.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Grain Market Park",
+        "addr": "Grain Market, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Grain%20Market%20Park%2C%20Grain%20Market%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "3:30 PM",
+      "text": "Finishing his postal beat, he walks past the Public Library, Main Chowk, Rampura Phul, where children are gathering to read Urdu and Punjabi newspapers about national leaders.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Public Library",
+        "addr": "Main Chowk, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Public%20Library%2C%20Main%20Chowk%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "5:00 PM",
+      "text": "To celebrate the national holiday, he takes a local bus to Bathinda, paying the standard fare for the twenty-seven kilometer journey.",
+      "buy": "bus ticket to Bathinda",
+      "price": "₹3.50",
+      "amt": 3.5
+     },
+     {
+      "time": "6:30 PM",
+      "text": "Arriving in the neighboring city, he strolls through the fragrant pathways of Rose Garden, near the thermal plant, Bathinda, enjoying the evening breeze with fellow citizens.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Rose Garden",
+        "addr": "near the thermal plant, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Bathinda Online",
+         "uri": "https://www.bathindaonline.in/guide/the-nightingale-rose-garden-in-bathinda"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rose%20Garden%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "9:00 PM",
+      "text": "Returning home by bus, Sohan Lal unwinds on his wooden cot under the courtyard stars, listening to crickets and reflecting on a peaceful August day well spent.",
+      "buy": "evening milk",
+      "price": "₹2.00",
+      "amt": 2
+     }
+    ],
+    "close": "As the distant whistle of the night mail train echoes through Punjab, Sohan Lal closes his eyes, ready to resume his post when the sun rises again."
+   },
+   "refs": []
+  }
+ ],
+ "same second (23, 3, 1902, 2)": [
+  8.0,
+  200,
+  "gemini-3.5-flash-lite 7593ms",
+  "2",
+  {
+   "cinema": null,
+   "life": {
+    "name": "Kartar Singh",
+    "age": 22,
+    "work": "Shopkeeper",
+    "home": "A small mud-brick room near the market",
+    "earns": "About 3 annas a day",
+    "title": "A Poor Shopkeeper's Day in Princely Nabha",
+    "intro": "Kartar Singh wakes before dawn to prepare his tiny dry goods stall in Rampura Phul. Prices remain steep for staples, testing his meager patience under Maharaja Hira Singh's rule.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Kartar rises from his rough jute cot and drinks a warm cup of spiced milk, paying a single pie to the neighborhood milkman for the modest morning share.",
+      "buy": "Spiced milk",
+      "price": "1 pie",
+      "amt": 0.0052
+     },
+     {
+      "time": "7:15 AM",
+      "text": "He walks briskly down Railway Road to reach Rampura Phul railway station, where he collects a small sack of jaggery sent from a cousin in a neighboring village.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Rampura Phul railway station",
+        "addr": "Railway Road, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "FIBIS, Rajpura-Bhatinda Railway",
+         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "10:00 AM",
+      "text": "Back at his narrow wooden counter, he sells a handful of chickpeas to a passing farmer, earning two annas for the modest transaction before the midday heat settles.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "1:30 PM",
+      "text": "For lunch, Kartar eats a dry chapati with onion and coarse salt bought from a vendor for half an anna, saving every remaining pie for rent and taxes.",
+      "buy": "Chapati and onion",
+      "price": "6 pies",
+      "amt": 0.03125
+     },
+     {
+      "time": "3:00 PM",
+      "text": "Needing extra iron weights for his scale, he boards the afternoon steam train to Bathinda Junction railway station, paying two annas for the dusty third-class ticket.",
+      "buy": "Train ticket to Bathinda",
+      "price": "2 annas",
+      "amt": 0.125,
       "places": [
        {
         "name": "Bathinda Junction railway station",
@@ -873,256 +659,543 @@
       ]
      },
      {
-      "time": "9:30 PM",
-      "text": "Harpreet returns home to Rampura Phul, enjoys a simple dinner, and prepares his toolkit for the next day's work.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     }
-    ],
-    "close": "Harpreet rests well, content with a hard day's honest earnings in his pocket."
-   },
-   "refs": [
-    {
-     "title": "2010 in India",
-     "uri": "https://en.wikipedia.org/wiki/2010_in_India"
-    },
-    {
-     "title": "Tera Mera Ki Rishta",
-     "uri": "https://en.wikipedia.org/wiki/Tera_Mera_Ki_Rishta"
-    }
-   ]
-  }
- ],
- "life v2 1981": [
-  24.1,
-  200,
-  "gemini-3.5-flash-lite 6447ms",
-  "4",
-  {
-   "hits": [
-    {
-     "label": "Popular Punjabi song",
-     "title": "Mirza Sahiban",
-     "by": "Traditional folk bards",
-     "note": "Sung at village gatherings across the Malwa region."
-    },
-    {
-     "label": "Popular live show",
-     "title": "Puran Bhagat",
-     "by": "Parsi theatrical companies",
-     "note": "Enacted by traveling drama troupes in temporary tent theatres."
-    },
-    {
-     "label": "Newspaper or wall ad of the time",
-     "title": "Singer Sewing Machine",
-     "by": "Singer Manufacturing Company",
-     "note": "Advertised in regional gazettes and local mercantile depots."
-    }
-   ],
-   "cinema": {
-    "film": "The Life of King Edward VII",
-    "lang": "silent",
-    "stars": [
-     "Royal family footage"
-    ],
-    "maker": "Bioscope traveling exhibition",
-    "strip": "Limited engagement today",
-    "hall": "Railway Station Grain Market Tent",
-    "town": "Rampura Phul",
-    "sure": false,
-    "shows": [
-     "4:00 PM",
-     "8:00 PM"
-    ],
-    "tickets": [
-     {
-      "seat": "Third Class",
-      "price": "1 anna"
-     },
-     {
-      "seat": "Second Class",
-      "price": "2 annas"
-     },
-     {
-      "seat": "First Class",
-      "price": "4 annas"
-     }
-    ]
-   },
-   "dark": {
-    "title": "The Great Plague Epidemic Still Remembered in Villages",
-    "iso": "1901-01-01",
-    "date": "1901-1902",
-    "where": "Villages of Punjab",
-    "story": "The severe plague epidemic of 1901-02 swept through the villages of Punjab, leaving a profound impact on the rural populace. As part of the third plague pandemic originating in Yunnan in 1855, the contagion spread extensively across British Raj India, causing millions of deaths. Elders in Rampura Phul still speak in hushed tones of the sudden fevers and the measures taken to escape the infection.",
-    "why": "The immense loss of life left rural communities deeply shaken and cautious."
-   },
-   "life": {
-    "name": "Kartar Singh",
-    "age": 22,
-    "work": "Small provision shop assistant",
-    "home": "Mud-brick room near the grain market",
-    "earns": "2 rupees per week",
-    "title": "A Day in the Life of a Poor Shopkeeper",
-    "intro": "Kartar Singh wakes before dawn in the chilly February air of Rampura Phul. He faces another long day of meager earnings in the princely state of Nabha.",
-    "cur": "₹",
-    "day": [
-     {
-      "time": "5:30 AM",
-      "text": "Waking up wrapped in a thin cotton blanket on a wooden charpoy, Kartar shivers in the cold morning draft. He steps outside to wash his face with cold water from the earthen pitcher.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     },
-     {
-      "time": "6:30 AM",
-      "text": "He walks to a small roadside stall for his morning meal, eating a simple wheat roti with a pinch of salt and hot spiced tea to warm himself.",
-      "buy": "Chai and roti",
-      "price": "1 paisa",
-      "amt": 0.005
-     },
-     {
-      "time": "8:00 AM",
-      "text": "Arriving at the small grain shop where he works, Kartar removes the wooden shutters and sweeps the dust off the floor before the morning customers arrive.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     },
-     {
-      "time": "11:00 AM",
-      "text": "He spends hours weighing out lentils and unrefined sugar for local farmers, noting down the credit accounts in a dog-eared ledger with a dipping ink pen.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     },
-     {
-      "time": "2:00 PM",
-      "text": "For midday nourishment, he eats a portion of leftover dal and a dry flatbread brought from home wrapped in a dirty cotton cloth.",
-      "buy": "Roasted gram",
-      "price": "6 pies",
-      "amt": 0.031
-     },
-     {
-      "time": "5:00 PM",
-      "text": "The afternoon brings a brief respite as trade slows down. Kartar chats briefly with a passing cart driver about the high price of cotton and local grain taxes.",
-      "buy": "",
-      "price": "",
-      "amt": 0
-     },
-     {
-      "time": "7:30 PM",
-      "text": "Closing the shop as dusk settles over the dusty bazaar, he buys a small portion of lamp oil to light his dark room for the night.",
-      "buy": "Lamp oil",
+      "time": "4:15 PM",
+      "text": "He walks quickly to the ancient brick walls of Qila Mubarak in Old City, Bathinda, meeting a blacksmith who sells him a used brass weight for one anna.",
+      "buy": "Used brass weight",
       "price": "1 anna",
-      "amt": 0.0625
+      "amt": 0.0625,
+      "places": [
+       {
+        "name": "Qila Mubarak",
+        "addr": "Old City, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Wikipedia",
+         "uri": "https://en.wikipedia.org/wiki/Qila_Mubarak,_Bathinda"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Qila%20Mubarak%2C%20Old%20City%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "6:30 PM",
+      "text": "Kartar boards the return evening train home to Rampura Phul, paying another two annas for the journey while watching the flat Punjabi fields darken under the dusk.",
+      "buy": "Return train ticket",
+      "price": "2 annas",
+      "amt": 0.125
      },
      {
       "time": "9:00 PM",
-      "text": "Returning to his quiet room by the dim glow of his clay oil lamp, Kartar lies down on his bed, exhausted and thinking of his meager savings.",
+      "text": "He counts his small copper coins by the faint light of a mustard-oil lamp, closes his wooden shutters, and falls into a deep, exhausted sleep.",
       "buy": "",
       "price": "",
       "amt": 0
      }
     ],
-    "close": "Kartar falls asleep under the winter stars, hoping tomorrow brings better fortune. The quiet night envelops the small town of Rampura Phul."
+    "close": "Kartar dreams of a better harvest, hoping tomorrow brings enough profit to buy a full measure of wheat for his evening meal."
    },
-   "refs": [
-    {
-     "title": "Third plague pandemic",
-     "uri": "https://en.wikipedia.org/wiki/Third_plague_pandemic"
-    },
-    {
-     "title": "1905 in India",
-     "uri": "https://en.wikipedia.org/wiki/1905_in_India"
-    }
-   ]
+   "refs": []
   }
  ],
- "Chandigarh 2023": [
-  9.5,
+ "same second (1, 1, 1950, 1)": [
+  4.0,
   200,
-  "gemini-3.1-flash-lite 5001ms",
+  "gemini-3.5-flash-lite 2956ms",
   "2",
   {
    "cinema": null,
    "life": {
-    "name": "Karanbir Singh",
-    "age": 31,
-    "work": "Small-scale wheat and vegetable farmer",
-    "home": "Village near the city periphery",
-    "earns": "₹25,000 per month on average",
-    "title": "A Day in the Life of a City Supplier",
-    "intro": "Karanbir balances the quiet toil of his fields with the bustling rhythm of Chandigarh. Today, he navigates the city to deliver his harvest and settle his accounts.",
-    "cur": "INR",
+    "name": "Mukhtiar Singh",
+    "age": 21,
+    "work": "bullock-cart driver",
+    "home": "A sturdy mud-brick house near the tracks in Rampura Phul",
+    "earns": "3 rupees per day",
+    "title": "A Winter Day in the Life of Mukhtiar Singh",
+    "intro": "As the crisp dawn of New Year's Day blankets PEPSU, twenty-one-year-old Mukhtiar Singh prepares for a demanding day of hauling grain. With his steady bullocks and trusted cart, he navigates the bustling markets of his homeland.",
+    "cur": "₹",
     "day": [
      {
       "time": "5:30 AM",
-      "text": "The sun is already bleaching the horizon. I load crates of fresh coriander onto my beat-up motorcycle, worrying about the rising fuel costs. The morning air feels heavy with impending summer heat.",
+      "text": "Mukhtiar wakes before sunrise, wrapping a handwoven woolen blanket tightly against the January chill. He feeds his two strong bullocks a hearty mix of chopped straw and oilcake in the courtyard of his home.",
       "buy": "",
       "price": "",
       "amt": 0
      },
      {
-      "time": "8:00 AM",
-      "text": "I reach the city outskirts and head straight for a quick breakfast. A hot cup of tea and a samosa at A Block Canteen gives me the energy to face the morning traffic.",
-      "buy": "Tea and samosa",
-      "price": "₹35",
-      "amt": 35,
+      "time": "7:00 AM",
+      "text": "He loads sacks of locally harvested wheat onto his wooden cart and drives through the dusty lanes to reach Main Chowk, Rampura Phul, where merchants are already opening their wooden shutters for the morning trade.",
+      "buy": "Morning chai and jalebi",
+      "price": "2 annas",
+      "amt": 0.125,
       "places": [
        {
-        "name": "A Block Canteen",
-        "addr": "Chandi Path, Sector 32, Chandigarh",
-        "sure": true,
+        "name": "Main Chowk",
+        "addr": "Rampura Phul",
+        "sure": false,
         "src": {
          "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/way/1209680546"
+         "uri": "https://www.openstreetmap.org/"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=A%20Block%20Canteen%2C%20Chandi%20Path%2C%20Sector%2032%2C%20Chandigarh"
+        "map": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Rampura%20Phul"
        }
       ]
      },
      {
-      "time": "10:30 AM",
-      "text": "The produce market is chaotic today. I spend hours selling my vegetables at Shastri Market, haggling over rates with the shopkeepers. The humidity makes my cotton shirt cling to my back.",
-      "buy": "Bottled water",
-      "price": "₹20",
-      "amt": 20,
+      "time": "9:30 AM",
+      "text": "Leaving his cart in the care of a fellow carter, Mukhtiar walks down to Kachery Bazar, off Main Chowk, Rampura Phul, to purchase a sturdy new iron axle pin for his wooden cart from a village blacksmith.",
+      "buy": "Iron axle pin",
+      "price": "10 annas",
+      "amt": 0.625,
       "places": [
        {
-        "name": "Shastri Market",
-        "addr": "Himalaya Marg, Sector 22, Chandigarh",
-        "sure": true,
+        "name": "Kachery Bazar",
+        "addr": "off Main Chowk, Rampura Phul",
+        "sure": false,
         "src": {
          "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/way/1059051246"
+         "uri": "https://www.openstreetmap.org/"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=Shastri%20Market%2C%20Himalaya%20Marg%2C%20Sector%2022%2C%20Chandigarh"
+        "map": "https://www.google.com/maps/search/?api=1&query=Kachery%20Bazar%2C%20Rampura%20Phul"
        }
       ]
      },
      {
-      "time": "1:00 PM",
-      "text": "I take a moment to rest under the shade at Sector 29 Park. Many office workers are eating their packed lunches here, while I check messages on my phone about the wheat procurement prices.",
-      "buy": "",
+      "time": "12:00 PM",
+      "text": "He guides his bullocks northward, stopping to sell a portion of his grain load along Phul Bazaar Road, north of Main Chowk, Rampura Phul, negotiating prices firmly with a wholesale grain merchant.",
+      "buy": "Stuffed paratha with white butter",
+      "price": "4 annas",
+      "amt": 0.25,
+      "places": [
+       {
+        "name": "Phul Bazaar Road",
+        "addr": "north of Main Chowk, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Phul%20Bazaar%20Road%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "2:30 PM",
+      "text": "To deliver a special consignment of iron agricultural implements ordered from Bathinda, Mukhtiar boards the third-class passenger carriage at Rampura Phul railway station, Railway Road, Rampura Phul.",
+      "bus": "",
       "price": "",
       "amt": 0,
       "places": [
        {
-        "name": "Park",
-        "addr": "Sector 29, Chandigarh",
+        "name": "Rampura Phul railway station",
+        "addr": "Railway Road, Rampura Phul",
         "sure": true,
         "src": {
-         "title": "OpenStreetMap",
-         "uri": "https://www.openstreetmap.org/way/815810901"
+         "title": "FIBIS, Rajpura-Bhatinda Railway",
+         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=Park%2C%20Sector%2029%2C%20Chandigarh"
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
        }
       ]
      },
      {
       "time": "3:30 PM",
-      "text": "I pass the iconic structure on my way to deliver to a wholesaler nearby. The Open Hand Monument stands stoic against the cloudless, pale blue sky, a reminder of the city's architectural pride.",
+      "text": "Arriving after a short journey, he steps out at Bathinda Junction railway station, Railway Road, Bathinda, pays his ticket fare, and loads the heavy crates onto a rented handcart for quick delivery into town.",
+      "buy": "Railway ticket fare",
+      "price": "6 annas",
+      "amt": 0.375,
+      "places": [
+       {
+        "name": "Bathinda Junction railway station",
+        "addr": "Railway Road, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Wikipedia",
+         "uri": "https://en.wikipedia.org/wiki/Bathinda_Junction_railway_station"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Bathinda%20Junction%20railway%20station%2C%20Railway%20Road%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "5:00 PM",
+      "text": "After delivering the goods, he takes a quiet moment to admire the massive brick walls and ancient history of Qila Mubarak (landmark), Old City, Bathinda, watching the winter sun set behind the ramparts.",
+      "buy": "Roasted peanuts",
+      "price": "1 anna",
+      "amt": 0.0625,
+      "places": [
+       {
+        "name": "Qila Mubarak",
+        "addr": "Old City, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Wikipedia",
+         "uri": "https://en.wikipedia.org/wiki/Qila_Mubarak,_Bathinda"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Qila%20Mubarak%2C%20Old%20City%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "7:30 PM",
+      "text": "Mukhtiar returns home on the evening train, paying his return fare, unyokes his tired bullocks for a well-deserved rest, and enjoys a warm evening meal of sarson ka saag with thick maize rotis.",
+      "buy": "Return train ticket",
+      "price": "6 annas",
+      "amt": 0.375
+     }
+    ],
+    "close": "As the stars shine bright over PEPSU, Mukhtiar falls fast asleep, content with a hard day's honest labor."
+   },
+   "refs": [
+    {
+     "title": "Phulkari",
+     "uri": "https://en.wikipedia.org/wiki/Phulkari"
+    }
+   ]
+  }
+ ],
+ "same second (9, 9, 2015, 1)": [
+  3.8,
+  200,
+  "gemini-3.5-flash-lite 2825ms",
+  "2",
+  {
+   "cinema": null,
+   "life": {
+    "name": "Sukhdev Singh",
+    "age": 65,
+    "work": "day labourer at the grain market",
+    "home": "A small brick house near the railway line in Rampura Phul",
+    "earns": "₹400 per day",
+    "title": "A Day in the Life of Sukhdev Singh",
+    "intro": "Sukhdev Singh wakes before dawn to begin his daily routine in the heart of Rampura Phul. At sixty-five, his hands are calloused from decades of hard labour at the grain market.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Sukhdev wakes up on his string cot in the courtyard. He slips on his worn rubber chappals and a fresh cotton Kurta pajama, sipping a glass of warm water before stepping out into the cool morning air.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     },
+     {
+      "time": "7:00 AM",
+      "text": "Walking down Bank Bazaar Street, he stops briefly to pick up a morning newspaper and exchanges pleasantries with fellow traders opening their iron shutters for the day.",
+      "buy": "newspaper",
+      "price": "₹5",
+      "amt": 5,
+      "places": [
+       {
+        "name": "Bank Bazaar",
+        "addr": "Bank Bazaar Street, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Bank%20Bazaar%2C%20Bank%20Bazaar%20Street%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "9:30 AM",
+      "text": "Working hard at the bustling grain market requires a heavy breakfast, so he walks over to Garg Sweets, Kachery Bazar, Rampura Phul, where he enjoys hot parathas dripping with fresh white butter.",
+      "buy": "two aloo parathas with curd",
+      "price": "₹40",
+      "amt": 40,
+      "places": [
+       {
+        "name": "Garg Sweets",
+        "addr": "Kachery Bazar, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "Justdial",
+         "uri": "https://www.justdial.com/Rampura-Phul/Sweet-Shops-in-Pitho/nct-10465567"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Garg%20Sweets%2C%20Kachery%20Bazar%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "1:00 PM",
+      "text": "After a long morning of lifting heavy jute sacks, he takes a break in the shade, listening to the rustle of leaves and watching children play cricket on the lawns.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Guru Nanak Park",
+        "addr": "near the railway station, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Guru%20Nanak%20Park%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "3:30 PM",
+      "text": "He visits the Public Library, Main Chowk, Rampura Phul, to check the daily employment notices and read regional Punjabi newspapers posted on the public bulletin boards.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Public Library",
+        "addr": "Main Chowk, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Public%20Library%2C%20Main%20Chowk%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "5:00 PM",
+      "text": "Heading home, he pauses by the ticket counter to purchase his journey tokens for the upcoming weekend trip to visit his married daughter living near the district headquarters.",
+      "buy": "train ticket to Bathinda",
+      "price": "₹20",
+      "amt": 20,
+      "places": [
+       {
+        "name": "Rampura Phul railway station",
+        "addr": "Railway Road, Rampura Phul",
+        "sure": true,
+        "src": {
+         "title": "FIBIS, Rajpura-Bhatinda Railway",
+         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "7:30 PM",
+      "text": "He buys a packet of freshly roasted chickpeas from a street vendor near his lane, enjoying the crunchy snack as the streetlights flicker on across the neighborhood.",
+      "buy": "roasted chickpeas",
+      "price": "₹10",
+      "amt": 10
+     },
+     {
+      "time": "9:30 PM",
+      "text": "Sukhdev bolts his front wooden door, says his evening prayers, and lies down on his charpoy, resting his tired limbs for another honest day's work tomorrow.",
+      "buy": "",
+      "price": "",
+      "amt": 0
+     }
+    ],
+    "close": "With steady hands and a quiet mind, Sukhdev finds deep satisfaction in the rhythm of his daily labor."
+   },
+   "refs": []
+  }
+ ],
+ "life v2 1981": [
+  0.1,
+  200,
+  "gemini-3.5-flash-lite 7479ms",
+  "2",
+  {
+   "cinema": null,
+   "life": {
+    "name": "Sohan Lal",
+    "age": 56,
+    "work": "Postman",
+    "home": "A sturdy brick house near the railway tracks in Rampura Phul",
+    "earns": "₹450 a month",
+    "title": "Independence Day in the Heart of Rampura Phul",
+    "intro": "On this brisk morning of August 15, 1981, postman Sohan Lal wakes up before dawn to serve his town. Dressed in his starched khaki uniform, he steps out to embrace another day of duty on India's thirty-fourth Independence Day.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Sohan Lal starts his day with a cup of hot milky tea and a fresh rusks from his kitchen, listening to the morning news broadcast on his transistor radio.",
+      "buy": "loose tea leaves",
+      "price": "₹4 for 250 grams",
+      "amt": 4
+     },
+     {
+      "time": "7:00 AM",
+      "text": "Walking down to start his rounds, he collects the morning mail bag and sorts letters at Rampura Phul railway station, Railway Road, Rampura Phul, chatting briefly with the station master.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Rampura Phul railway station",
+        "addr": "Railway Road, Rampura Phul",
+        "sure": true,
+        "src": {
+         "title": "FIBIS, Rajpura-Bhatinda Railway",
+         "uri": "https://wiki.fibis.org/w/Rajpura-Bhatinda_Railway"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20railway%20station%2C%20Railway%20Road%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "9:30 AM",
+      "text": "He delivers letters and official notices around Main Chowk, Rampura Phul, tipping his khaki cap to familiar shopkeepers hoisting the Tricolor for Independence Day.",
+      "buy": "roasted chana",
+      "price": "50 paise",
+      "amt": 0.5,
+      "places": [
+       {
+        "name": "Main Chowk",
+        "addr": "Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "1:00 PM",
+      "text": "Taking a midday break from the summer humidity, he sits quietly in the green shade of Grain Market Park, Grain Market, Rampura Phul, eating parathas packed from home.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Grain Market Park",
+        "addr": "Grain Market, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Grain%20Market%20Park%2C%20Grain%20Market%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "3:30 PM",
+      "text": "Finishing his postal beat, he walks past the Public Library, Main Chowk, Rampura Phul, where children are gathering to read Urdu and Punjabi newspapers about national leaders.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Public Library",
+        "addr": "Main Chowk, Rampura Phul",
+        "sure": false,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Public%20Library%2C%20Main%20Chowk%2C%20Rampura%20Phul"
+       }
+      ]
+     },
+     {
+      "time": "5:00 PM",
+      "text": "To celebrate the national holiday, he takes a local bus to Bathinda, paying the standard fare for the twenty-seven kilometer journey.",
+      "buy": "bus ticket to Bathinda",
+      "price": "₹3.50",
+      "amt": 3.5
+     },
+     {
+      "time": "6:30 PM",
+      "text": "Arriving in the neighboring city, he strolls through the fragrant pathways of Rose Garden, near the thermal plant, Bathinda, enjoying the evening breeze with fellow citizens.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Rose Garden",
+        "addr": "near the thermal plant, Bathinda",
+        "sure": true,
+        "src": {
+         "title": "Bathinda Online",
+         "uri": "https://www.bathindaonline.in/guide/the-nightingale-rose-garden-in-bathinda"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rose%20Garden%2C%20Bathinda"
+       }
+      ]
+     },
+     {
+      "time": "9:00 PM",
+      "text": "Returning home by bus, Sohan Lal unwinds on his wooden cot under the courtyard stars, listening to crickets and reflecting on a peaceful August day well spent.",
+      "buy": "evening milk",
+      "price": "₹2.00",
+      "amt": 2
+     }
+    ],
+    "close": "As the distant whistle of the night mail train echoes through Punjab, Sohan Lal closes his eyes, ready to resume his post when the sun rises again."
+   },
+   "refs": []
+  }
+ ],
+ "Chandigarh 2023": [
+  10.9,
+  200,
+  "gemini-3.5-flash-lite 6474ms",
+  "2",
+  {
+   "cinema": null,
+   "life": {
+    "name": "Kuldeep Singh",
+    "age": 31,
+    "work": "Farmer",
+    "home": "A small brick house on the village fringe near Chandigarh",
+    "earns": "₹12,000 per month from wheat and vegetable harvest",
+    "title": "A Day in the Life of a Punjab Farmer",
+    "intro": "Kuldeep Singh wakes before dawn to tend his few acres of land on the edge of the city. His day is filled with manual labor, modest meals, and short trips into the bustling sectors of Chandigarh.",
+    "cur": "₹",
+    "day": [
+     {
+      "time": "5:30 AM",
+      "text": "Kuldeep wakes up in his modest room, pulls on a cotton kurta-pyjama and rubber slippers, and drinks a steaming cup of buffalo milk chai brewed by his mother.",
+      "buy": "loose tea leaves",
+      "price": "₹20",
+      "amt": 20
+     },
+     {
+      "time": "8:00 AM",
+      "text": "He loads harvested cauliflowers onto his old Hero bicycle and pedals toward Sector 19 D, Sarovar Path, Sector 19, Chandigarh to sell his produce to a wholesale vegetable vendor.",
+      "buy": "diesel for tractor pump",
+      "price": "₹96.48 per litre",
+      "amt": 100,
+      "places": [
+       {
+        "name": "Sector 19 D",
+        "addr": "Sarovar Path, Sector 19, Chandigarh",
+        "sure": true,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/way/129584358"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Sector%2019%20D%2C%20Sarovar%20Path%2C%20Sector%2019%2C%20Chandigarh"
+       }
+      ]
+     },
+     {
+      "time": "11:30 AM",
+      "text": "After finishing his morning trade in the market, Kuldeep cycles over to Sindhi Sweets, Himalaya Marg, Sector 17, Chandigarh where he spends a modest sum on a plate of samosas and tea.",
+      "buy": "two samosas and tea",
+      "price": "₹60",
+      "amt": 60,
+      "places": [
+       {
+        "name": "Sindhi Sweets",
+        "addr": "Himalaya Marg, Sector 17, Chandigarh",
+        "sure": true,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/way/129774086"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Sindhi%20Sweets%2C%20Himalaya%20Marg%2C%20Sector%2017%2C%20Chandigarh"
+       }
+      ]
+     },
+     {
+      "time": "1:30 PM",
+      "text": "He rests under the shade of a neem tree near the Open Hand Monument, Chandigarh, watching tourists photograph the giant rotating metal weather vane while wiping sweat from his brow.",
       "buy": "",
       "price": "",
       "amt": 0,
@@ -1140,11 +1213,30 @@
       ]
      },
      {
-      "time": "5:30 PM",
-      "text": "The coolness of the air conditioning is a luxury. I visit Nexus Elante Mall, not to shop, but to see what the affluent are buying. I buy a cheap iced coffee to blend in.",
-      "buy": "Iced coffee",
-      "price": "₹150",
-      "amt": 150,
+      "time": "3:30 PM",
+      "text": "Seeking a quiet place to sit away from the afternoon heat, he walks through the serene paths of the Japanese garden (park), Sector 31, Chandigarh, admiring the pagoda structures and ponds.",
+      "buy": "drinking water bottle",
+      "price": "₹20",
+      "amt": 20,
+      "places": [
+       {
+        "name": "Japanese garden",
+        "addr": "Sector 31, Chandigarh",
+        "sure": true,
+        "src": {
+         "title": "OpenStreetMap",
+         "uri": "https://www.openstreetmap.org/relation/17591395"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Japanese%20garden%2C%20Sector%2031%2C%20Chandigarh"
+       }
+      ]
+     },
+     {
+      "time": "6:00 PM",
+      "text": "Kuldeep visits Nexus Elante Mall, Purv Marg, Chandigarh just to browse the air-conditioned ground floor and look at electronic goods he cannot afford, enjoying the bright lights.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
       "places": [
        {
         "name": "Nexus Elante Mall",
@@ -1159,11 +1251,11 @@
       ]
      },
      {
-      "time": "7:30 PM",
-      "text": "I meet a fellow farmer for a late snack at Churi House. We discuss the upcoming monsoon and the struggle of getting fair prices for our yield. The conversation is heavy but grounding.",
-      "buy": "Aloo tikki chaat",
-      "price": "₹80",
-      "amt": 80,
+      "time": "8:00 PM",
+      "text": "Before heading home to the village, he stops at Churi House, Sector 34 Market Road, Sector 34, Chandigarh to buy a small paper bag of spiced roasted chana for his evening snack.",
+      "buy": "roasted chana",
+      "price": "₹40",
+      "amt": 40,
       "places": [
        {
         "name": "Churi House",
@@ -1178,14 +1270,14 @@
       ]
      },
      {
-      "time": "9:30 PM",
-      "text": "Finally, I reach home, my body aching from the long hours. I check the news headlines one last time on my phone before the exhaustion forces me into a deep, dreamless sleep.",
+      "time": "10:00 PM",
+      "text": "He checks his smartphone one last time for mandi prices, sets his alarm for the early morning milking, and falls deeply asleep on his string cot under the ceiling fan.",
       "buy": "",
       "price": "",
       "amt": 0
      }
     ],
-    "close": "Tomorrow will be another long day, but for now, the cycle pauses. The city sleeps, and so do I."
+    "close": "Kuldeep returns to his fields each day with tired arms and quiet resolve, riding the rhythm of a developing India."
    },
    "refs": [
     {
@@ -1200,9 +1292,9 @@
   }
  ],
  "London 1936": [
-  15.6,
+  16.3,
   200,
-  "gemini-3.1-flash-lite 8409ms",
+  "gemini-3.1-flash-lite 9283ms",
   "6 film",
   {
    "hits": [
@@ -1210,19 +1302,19 @@
      "label": "Popular local-language song",
      "title": "The Music Goes 'Round and Around",
      "by": "Ambrose and his Orchestra",
-     "note": "A massive novelty hit across London dance halls and gramophones in early 1936."
+     "note": "A massive novelty hit that dominated the dance halls throughout the spring of 1936."
     },
     {
      "label": "Popular radio programme",
      "title": "In Town Tonight",
      "by": "BBC Home Service",
-     "note": "Saturday night staple featuring interviews with interesting people passing through London."
+     "note": "A weekly magazine programme featuring interviews with interesting people passing through London."
     },
     {
      "label": "Radio ad everyone knew",
      "title": "Guinness is Good for You",
      "by": "Guinness",
-     "note": "Ubiquitous marketing slogan seen in newspapers and heard via radio sponsorships."
+     "note": "The iconic slogan plastered on billboards and heard across the airwaves constantly."
     }
    ],
    "cinema": {
@@ -1231,18 +1323,18 @@
     "stars": "William Powell, Luise Rainer, Myrna Loy",
     "maker": "Robert Z. Leonard",
     "shows": [
-     "2:15 PM",
+     "2:30 PM",
      "5:45 PM",
      "8:30 PM"
     ],
     "tickets": [
      {
       "seat": "Stalls",
-      "price": "1s 3d"
+      "price": "9d"
      },
      {
       "seat": "Circle",
-      "price": "2s 6d"
+      "price": "1s 6d"
      }
     ],
     "strip": "",
@@ -1261,175 +1353,83 @@
     "filmUri": "https://en.wikipedia.org/wiki/The_Great_Ziegfeld"
    },
    "dark": {
-    "title": "The Gresford Colliery Disaster",
-    "iso": "1934-09-22",
-    "date": "22 September 1934",
-    "where": "Wrexham, Wales",
-    "story": "A massive underground explosion and subsequent fire tore through the Gresford Colliery, trapping hundreds of miners. Rescue efforts were hampered by dangerous gas levels, and the site was eventually sealed. In total, 266 men and boys lost their lives. The tragedy deeply affected the nation, leading to a public inquiry and lasting questions about safety regulations in the coal industry that haunted public discourse well into 1936.",
-    "why": "It remains the worst mining disaster in British history, raising fears about industrial safety standards."
+    "title": "The R101 Airship Crash",
+    "iso": "1930-10-05",
+    "date": "5 October 1930",
+    "where": "Beauvais, France",
+    "story": "The crash of the British R101 airship remains a haunting shadow over the nation. Carrying prominent government officials to India, it plummeted into a French hillside shortly after takeoff, killing 48 of the 54 people on board. The tragedy effectively ended Britain's ambitions for airship travel, leaving a scar on the national consciousness that lingers years later. It remains the most infamous aviation disaster of the interwar period, widely mourned and discussed in every London pub.",
+    "why": "It signaled the catastrophic failure of British state-sponsored airship engineering and colonial ambition."
    },
    "life": {
     "name": "David Miller",
     "age": 54,
-    "work": "Odd-job laborer",
-    "home": "Tenement in Southwark",
-    "earns": "2 shillings per day",
-    "title": "A Hard Day's Walk Across The South Bank",
-    "intro": "David starts his morning as the grey London mist lifts off the Thames. He walks with a limp, a souvenir from the Great War, looking for work.",
-    "cur": "Shilling (s), Pence (d)",
+    "work": "Odd-job labourer",
+    "home": "Shared lodging house in Lambeth",
+    "earns": "Approximately 25 shillings per week",
+    "title": "A Weary Morning for an Old Soldier",
+    "intro": "David rises before the city wakes, feeling the damp chill of a London spring in his joints. Despite his age and past service, the struggle for work remains his constant, unrelenting master.",
+    "cur": "Shillings and Pence",
     "day": [
      {
-      "time": "6:30 AM",
-      "text": "The air is biting cold as I arrive at the station entrance, hoping to find casual work shifting parcels for the early commuters. It is a long wait.",
+      "time": "5:30 AM",
+      "text": "He wakes on a thin mattress, pulling on his rough wool trousers and his frayed army surplus coat. The room is cold, smelling of coal dust and damp plaster.",
       "buy": "",
       "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "King William Street tube station",
-        "addr": "London",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q1684782"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=King%20William%20Street%20tube%20station%2C%20London"
-       }
-      ]
+      "amt": 0
+     },
+     {
+      "time": "6:30 AM",
+      "text": "Walking past the docks, he stops at a makeshift stall for a cup of hot tea to warm his chest. It is thin, sugary, and vital for the start of the day.",
+      "buy": "Cup of tea",
+      "price": "1d",
+      "amt": 0.04
      },
      {
       "time": "9:00 AM",
-      "text": "I manage to secure a few hours sweeping the platform. My back aches, but I earn a small wage that will keep me fed until sunset.",
-      "buy": "Wages earned",
-      "price": "1s",
-      "amt": 1,
-      "places": [
-       {
-        "name": "Borough Road railway station",
-        "addr": "London",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q4946325"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Borough%20Road%20railway%20station%2C%20London"
-       }
-      ]
+      "text": "He secures two hours of work hauling crates at a nearby warehouse, sweating through his shirt despite the cool air. The foreman is stern, barking orders at the men.",
+      "buy": "Morning wage",
+      "price": "2s",
+      "amt": 2
      },
      {
-      "time": "11:30 AM",
-      "text": "I walk past this historic site, admiring the architecture while resting my legs. It is peaceful here, far removed from the bustle of the city traffic.",
+      "time": "12:30 PM",
+      "text": "Lunch is a simple affair purchased from a vendor near the river: a thick slice of bread, a scrap of cheese, and a bruised apple that tastes of nothing much.",
+      "buy": "Bread and cheese",
+      "price": "4d",
+      "amt": 0.16
+     },
+     {
+      "time": "2:30 PM",
+      "text": "He spends the afternoon walking between potential employers, checking notice boards for casual labour. He worries about the rumours of war and the cost of his weekly lodgings.",
       "buy": "",
       "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Lambeth Palace",
-        "addr": "London",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q1130266"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Lambeth%20Palace%2C%20London"
-       }
-      ]
+      "amt": 0
      },
      {
-      "time": "1:00 PM",
-      "text": "A quick lunch. I find a cheap spot for a meat pie and a cup of strong tea. It is a simple meal, but it warms the blood.",
-      "buy": "Meat pie and tea",
+      "time": "5:00 PM",
+      "text": "Stopping at a tobacconist, he treats himself to a small packet of cheap loose tobacco. It is the only luxury he allows himself, essential for his frayed nerves.",
+      "buy": "Tobacco",
       "price": "6d",
-      "amt": 0.5,
-      "places": [
-       {
-        "name": "Kings Head Public House",
-        "addr": "45-49 Borough High Street, London, SE1 1NA",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q26665410"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Kings%20Head%20Public%20House%2C%2045-49%20Borough%20High%20Street%2C%20London%2C%20SE1%201NA%2C%20London"
-       }
-      ]
+      "amt": 0.5
      },
      {
-      "time": "3:00 PM",
-      "text": "I spend the afternoon wandering near the river, watching the barges float by. The sound of the city is loud, but the river is a constant companion.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Beargarden",
-        "addr": "London",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q4876722"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Beargarden%2C%20London"
-       }
-      ]
-     },
-     {
-      "time": "5:30 PM",
-      "text": "Passing this grand building, I read the evening news on the placards. Everyone is talking about the King and the unstable situation in Europe again.",
-      "buy": "Evening newspaper",
-      "price": "1d",
-      "amt": 0.08,
-      "places": [
-       {
-        "name": "Lambeth Palace Library",
-        "addr": "Lambeth Palace Road, London, SE1 7JU",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q30264838"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Lambeth%20Palace%20Library%2C%20Lambeth%20Palace%20Road%2C%20London%2C%20SE1%207JU%2C%20London"
-       }
-      ]
-     },
-     {
-      "time": "7:00 PM",
-      "text": "I treat myself to a pint at the pub before heading home. The warmth inside is a welcome contrast to the damp evening air settling over the city.",
-      "buy": "Pint of bitter",
-      "price": "5d",
-      "amt": 0.42,
-      "places": [
-       {
-        "name": "The Black Friar, Blackfriars",
-        "addr": "174 Queen Victoria Street, London, EC4V 4EG",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q15979550"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=The%20Black%20Friar%2C%20Blackfriars%2C%20174%20Queen%20Victoria%20Street%2C%20London%2C%20EC4V%204EG%2C%20London"
-       }
-      ]
+      "time": "7:30 PM",
+      "text": "Dinner is a bowl of watery vegetable stew back at the lodging house. He talks briefly with other men about the price of coal and the state of the newspapers.",
+      "buy": "Lodging and meal",
+      "price": "1s",
+      "amt": 1
      },
      {
       "time": "9:30 PM",
-      "text": "Home at last. I climb the stairs to my room, exhausted. Tomorrow will bring the same routine, but for now, I sleep soundly in the dark.",
+      "text": "Exhausted, he collapses onto the bed. The sounds of the street filter through the glassless window, and he falls into a restless sleep, hoping for work tomorrow.",
       "buy": "",
       "price": "",
       "amt": 0
      }
     ],
-    "close": "The city sleeps, waiting for the bells of morning to ring again. It is a quiet existence, yet full of the resilience of a man who served his country."
+    "close": "He survives by the grace of habit and the resilience of his generation. Tomorrow will bring the same cycle, and he will face it with the same quiet endurance."
    },
    "refs": [
-    {
-     "title": "List of disasters in the United States by death toll",
-     "uri": "https://en.wikipedia.org/wiki/List_of_disasters_in_the_United_States_by_death_toll"
-    },
-    {
-     "title": "List of natural disasters by death toll",
-     "uri": "https://en.wikipedia.org/wiki/List_of_natural_disasters_by_death_toll"
-    },
     {
      "title": "The Great Ziegfeld",
      "uri": "https://en.wikipedia.org/wiki/The_Great_Ziegfeld"
@@ -1438,29 +1438,28 @@
   }
  ],
  "Kolkata 1970": [
-  19.0,
+  9.3,
   200,
-  "gemini-3.5-flash-lite 12506ms",
+  "gemini-3.5-flash-lite 6970ms",
   "7 film",
   {
    "hits": [
     {
      "label": "Popular Bengali song",
-     "title": "Ami Sundar Rupe Bhashiyechhi",
-     "by": "Manna Dey",
-     "note": "Classic melodious hit played often on the radio."
+     "title": "Amara Ekti Phula Kha Jababe Na",
+     "by": "Hemanta Mukherjee",
+     "note": "Released during the early liberation movement era."
     },
     {
      "label": "Popular radio programme",
-     "title": "Binaca Geetmala",
+     "title": "Bin Geeto Mala",
      "by": "Ameen Sayani",
-     "note": "Beloved weekly countdown show broadcast on Radio Ceylon."
+     "note": "Broadcast weekly on All India Radio."
     },
     {
      "label": "Radio ad everyone knew",
-     "title": "Dalda Vanaspati",
-     "by": "Hindustan Lever",
-     "note": "Household cooking medium advertised widely."
+     "by": "Dalda Vanaspati",
+     "note": "A popular cooking medium advertisement."
     }
    ],
    "cinema": {
@@ -1477,15 +1476,15 @@
     "tickets": [
      {
       "seat": "Dress Circle",
-      "price": "₹1.50"
+      "price": "1 rupee 25 paise"
      },
      {
       "seat": "Balcony",
-      "price": "₹2.50"
+      "price": "2 rupees 50 paise"
      },
      {
       "seat": "Box",
-      "price": "₹4.00"
+      "price": "4 rupees"
      }
     ],
     "strip": "",
@@ -1504,55 +1503,43 @@
     "filmUri": "https://en.wikipedia.org/wiki/Khilona_(1970_film)"
    },
    "dark": {
-    "title": "Naxalite Unrest and Clashes Across Kolkata",
-    "iso": "1970-04-20",
-    "date": "April-May 1970",
-    "where": "Kolkata and surrounding districts",
-    "story": "Tensions escalated sharply as radical Naxalite student factions clashed with police and political rivals across the city. Public transport was disrupted, properties were damaged, and emergency security measures were enforced by authorities to maintain order in various volatile neighbourhoods.",
-    "why": "Widespread civil unrest and student radicalism severely disrupted daily life and urban security."
+    "title": "Sainbari political killings shock West Bengal districts",
+    "iso": "1970-03-17",
+    "date": "17 March 1970",
+    "where": "Bardhaman, West Bengal",
+    "story": "Political violence erupted in Bardhaman town when activists belonging to a left-wing party attacked a household known for its opposition. Several members of the family and supporters were brutally murdered during the clashes, sending shockwaves across the entire state of West Bengal and dominating newspaper headlines throughout March and April as police launched massive manhunts.",
+    "why": "It marked a brutal escalation of violent political polarization across the state."
    },
    "life": {
-    "name": "Tapas",
+    "name": "Tapan Das",
     "age": 19,
-    "work": "Private tutor and local schoolteacher",
-    "home": "A small rented room in North Kolkata",
-    "earns": "₹75 per month",
-    "title": "A Young Teacher Navigates the City Streets",
-    "intro": "Tapas wakes before dawn to prepare his lessons for the day ahead. Walking through the crowded lanes, he manages his meager expenses carefully.",
+    "work": "Part-time school teacher",
+    "home": "A small rented room in Shyampukur",
+    "earns": "75 rupees per month",
+    "title": "A Young Teacher Struggles Through the Heat of May",
+    "intro": "Tapan wakes up before dawn in his cramped room, knowing another grueling day awaits him in the humid lanes of Kolkata. Earning barely enough to survive, he paces his expenses meticulously to afford his modest meals and tram fares.",
     "cur": "₹",
     "day": [
      {
       "time": "6:00 AM",
-      "text": "Tapas wakes up in his small room, washes his face, and drinks a simple cup of hot tea with a plain biscuit.",
-      "buy": "Tea and biscuit",
-      "price": "20 paise",
-      "amt": 0.2
+      "text": "Tapan wakes up on his thin jute mat, drinks a glass of tap water, and puts on his worn-out cotton kurta and trousers before walking out into the misty morning air.",
+      "buy": "",
+      "price": "",
+      "amt": 0
      },
      {
-      "time": "8:30 AM",
-      "text": "He catches the suburban local train from Belgharia railway station to travel towards the central part of the city for his tutoring jobs.",
-      "buy": "Train ticket",
-      "price": "30 paise",
-      "amt": 0.3,
-      "places": [
-       {
-        "name": "Belgharia railway station",
-        "addr": "Kolkata",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q25549258"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Belgharia%20railway%20station%2C%20Kolkata"
-       }
-      ]
+      "time": "8:00 AM",
+      "text": "He boards a crowded state transport bus to reach his morning coaching duties, clutching his canvas bag tightly while sweating profusely in the packed vehicle.",
+      "buy": "Bus ticket",
+      "price": "10 paise",
+      "amt": 0.1
      },
      {
-      "time": "11:00 AM",
-      "text": "After finishing a morning tutoring session, he stops by College Street Coffee House, Kolkata to meet an old college friend and read the daily newspaper.",
-      "buy": "Coffee",
-      "price": "45 paise",
-      "amt": 0.45,
+      "time": "11:30 AM",
+      "text": "After finishing his morning tutoring session, he walks down to College Street Coffee House, Kolkata, where he orders a plain cup of tea to sit quietly and read borrowed newspapers.",
+      "buy": "Tea",
+      "price": "25 paise",
+      "amt": 0.25,
       "places": [
        {
         "name": "College Street Coffee House",
@@ -1568,33 +1555,7 @@
      },
      {
       "time": "1:30 PM",
-      "text": "He eats a modest midday meal of rice and dal at a small inexpensive eatery near the academic district.",
-      "buy": "Lunch thali",
-      "price": "₹1.25",
-      "amt": 1.25
-     },
-     {
-      "time": "3:30 PM",
-      "text": "Tapas visits Rammohun Library and Free Reading Room to borrow a textbook and study quietly for his upcoming university examinations.",
-      "buy": "",
-      "price": "",
-      "amt": 0,
-      "places": [
-       {
-        "name": "Rammohun Library and Free Reading Room",
-        "addr": "Kolkata",
-        "sure": true,
-        "src": {
-         "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q68023417"
-        },
-        "map": "https://www.google.com/maps/search/?api=1&query=Rammohun%20Library%20and%20Free%20Reading%20Room%2C%20Kolkata"
-       }
-      ]
-     },
-     {
-      "time": "5:30 PM",
-      "text": "He takes a brief evening stroll near Shaheed Minar to catch some fresh air and observe the political gatherings and discussions.",
+      "text": "He walks over to Shaheed Minar, Kolkata, to rest under the shadow of the tall monument, watching political posters flutter in the hot afternoon breeze while thinking about his unpaid tuition fees.",
       "buy": "",
       "price": "",
       "amt": 0,
@@ -1612,38 +1573,80 @@
       ]
      },
      {
-      "time": "7:30 PM",
-      "text": "He boards another suburban train from Birati railway station to return home after a long and tiring day of teaching and travel.",
-      "buy": "Return train ticket",
-      "price": "30 paise",
-      "amt": 0.3,
+      "time": "3:30 PM",
+      "text": "Seeking quiet refuge from the blazing sun, he visits Asutosh Museum of Indian Art, Kolkata, admiring old terracotta sculptures and manuscripts while enjoying the shaded galleries.",
+      "buy": "Museum entry",
+      "price": "20 paise",
+      "amt": 0.2,
       "places": [
        {
-        "name": "Birati railway station",
+        "name": "Asutosh Museum of Indian Art",
         "addr": "Kolkata",
         "sure": true,
         "src": {
          "title": "Wikidata",
-         "uri": "https://www.wikidata.org/entity/Q25549495"
+         "uri": "https://www.wikidata.org/entity/Q4811954"
         },
-        "map": "https://www.google.com/maps/search/?api=1&query=Birati%20railway%20station%2C%20Kolkata"
+        "map": "https://www.google.com/maps/search/?api=1&query=Asutosh%20Museum%20of%20Indian%20Art%2C%20Kolkata"
        }
       ]
      },
      {
-      "time": "9:30 PM",
-      "text": "Back in his room, he eats a light dinner, checks his students' notebooks under the dim yellow light, and goes to sleep.",
-      "buy": "Loaf of bread",
-      "price": "40 paise",
-      "amt": 0.4
+      "time": "5:30 PM",
+      "text": "He heads to Rammohun Library and Free Reading Room, Kolkata, to borrow a textbook on history, spending an hour studying under a creaking ceiling fan.",
+      "buy": "",
+      "price": "",
+      "amt": 0,
+      "places": [
+       {
+        "name": "Rammohun Library and Free Reading Room",
+        "addr": "Kolkata",
+        "sure": true,
+        "src": {
+         "title": "Wikidata",
+         "uri": "https://www.wikidata.org/entity/Q68023417"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Rammohun%20Library%20and%20Free%20Reading%20Room%2C%20Kolkata"
+       }
+      ]
+     },
+     {
+      "time": "7:30 PM",
+      "text": "He buys a cheap plate of muri and aloo chop from a roadside vendor near Marble Palace, 46, Muktaram Babu St, Kolkata, eating his dinner on a concrete bench.",
+      "buy": "Muri and aloo chop",
+      "price": "30 paise",
+      "amt": 0.3,
+      "places": [
+       {
+        "name": "Marble Palace",
+        "addr": "46, Muktaram Babu St, Kolkata",
+        "sure": true,
+        "src": {
+         "title": "Wikidata",
+         "uri": "https://www.wikidata.org/entity/Q6755210"
+        },
+        "map": "https://www.google.com/maps/search/?api=1&query=Marble%20Palace%2C%2046%2C%20Muktaram%20Babu%20St%2C%20Kolkata"
+       }
+      ]
+     },
+     {
+      "time": "9:00 PM",
+      "text": "Tapan walks back home through the dimly lit lanes of North Kolkata, his legs aching, and lies down on his mat to prepare for another similar day tomorrow.",
+      "buy": "",
+      "price": "",
+      "amt": 0
      }
     ],
-    "close": "Tapas switches off his kerosene lamp, hoping for a quieter and more prosperous tomorrow. He rests before dawn breaks again."
+    "close": "Tapan blows out his kerosene lamp as midnight approaches. Tomorrow brings the same relentless pursuit of survival."
    },
    "refs": [
     {
      "title": "1970 in India",
      "uri": "https://en.wikipedia.org/wiki/1970_in_India"
+    },
+    {
+     "title": "History of West Bengal",
+     "uri": "https://en.wikipedia.org/wiki/History_of_West_Bengal"
     },
     {
      "title": "Khilona (1970 film)",
@@ -1653,20 +1656,19 @@
   }
  ],
  "pins": [
+  "Guru Nanak Park *\nnear the railway station, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Guru%20Nanak%20Park%2C%20Rampura%20Phul",
   "Phul Bazaar Road *\nnorth of Main Chowk, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Phul%20Bazaar%20Road%2C%20Rampura%20Phul",
-  "Rampura Phul Bus Stand *\nBus Stand Road, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20Bus%20Stand%2C%20Bus%20Stand%20Road%2C%20Rampura%20Phul",
-  "Sirki Bazar *\nOld City, Bathinda · open map => https://www.google.com/maps/search/?api=1&query=Sirki%20Bazar%2C%20Old%20City%2C%20Bathinda",
-  "Amrik Dhaba\nMain Road, near Shiv Mandir, Mehna Chowk, Bathinda · open map => https://www.google.com/maps/search/?api=1&query=Amrik%20Dhaba%2C%20Main%20Road%2C%20near%20Shiv%20Mandir%2C%20Mehna%20Chowk%2C%20Bathinda",
-  "Bathinda Junction railway station\nRailway Road, Bathinda · open map => https://www.google.com/maps/search/?api=1&query=Bathinda%20Junction%20railway%20station%2C%20Railway%20Road%2C%20Bathinda",
   "Public Library *\nMain Chowk, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Public%20Library%2C%20Main%20Chowk%2C%20Rampura%20Phul",
-  "Grain Market Park *\nGrain Market, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Grain%20Market%20Park%2C%20Grain%20Market%2C%20Rampura%20Phul"
+  "Rampura Phul Bus Stand *\nBus Stand Road, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Rampura%20Phul%20Bus%20Stand%2C%20Bus%20Stand%20Road%2C%20Rampura%20Phul",
+  "Amrik Dhaba\nMain Road, near Shiv Mandir, Mehna Chowk, Bathinda · open map => https://www.google.com/maps/search/?api=1&query=Amrik%20Dhaba%2C%20Main%20Road%2C%20near%20Shiv%20Mandir%2C%20Mehna%20Chowk%2C%20Bathinda",
+  "Deep Cinema *\nMour Road, Rampura Phul · open map => https://www.google.com/maps/search/?api=1&query=Deep%20Cinema%2C%20Mour%20Road%2C%20Rampura%20Phul"
  ],
  "browser 1981": [
   3.6,
-  7.9,
+  10.6,
   "ARRIVED · 15 AUG 1981",
   "",
-  "DEEP CINEMA\nMour Road, Rampura Phul\nNOW SHOWING\nEK DUUJE KE LIYE\nKamal Haasan, Rati Agnihotri, Madhavi\nK. Balachander · Hindi\nDaily: 12:00 PM · 3:30 PM · 6:30 PM\nDress Circle\n₹1.50\nBalcony\n₹2.50\nBox\n₹5.00\nDeep Cinema is a real hall. The source does not give all its dates, so 1981 is not confirmed. Source: The Tribune, 18 Dec 2007. Original film poster, from Wikipedia. The pairing of film and hall, show times and ticket rates are recreated.",
+  "DEEP CINEMA\nMour Road, Rampura Phul\nNOW SHOWING\nEK DUUJE KE LIYE\nKamal Haasan, Rati Agronihi, Madhavi\nK. Balachander · Hindi\nDaily: 12:00 PM · 3:15 PM · 6:30 PM · 9:30 PM\nDress Circle\n₹2.50\nBalcony\n₹4.00\nBox\n₹6.50\nDeep Cinema is a real hall. The source does not give all its dates, so 1981 is not confirmed. Source: The Tribune, 18 Dec 2007. Original film poster, from Wikipedia. The pairing of film and hall, show times and ticket rates are recreated.",
   261,
   []
  ]
