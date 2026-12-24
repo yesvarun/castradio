@@ -2,7 +2,7 @@ import hashlib,json,os,time,urllib.request,urllib.error,urllib.parse
 from playwright.sync_api import sync_playwright
 os.makedirs('out',exist_ok=True); R={}; U='https://machinet.netlify.app/'
 for i in range(20):
-    if 'tripKey' in urllib.request.urlopen(U).read().decode(): break
+    if 'priced=' in urllib.request.urlopen(U).read().decode(): break
     time.sleep(8)
 time.sleep(8)
 def more(d,m,y,part='more',v=1,**k):
@@ -11,7 +11,7 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page/'+hashlib.md5(q.encode()).hexdigest()+'?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((15,8,1981),(6,6,1992)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
+for a in ((21,4,1986),): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
 import concurrent.futures as cf
 with cf.ThreadPoolExecutor(4) as ex:   # four different trips in the same second must give four different men
     f={k:ex.submit(more,*k[:3],part='life',v=k[3],ll='30.3,75.2') for k in ((15,8,1981,2),(23,3,1902,2),(1,1,1950,1),(9,9,2015,1))}
