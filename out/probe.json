@@ -1,1888 +1,1063 @@
 {
-"wd Rampura": [
-1.5,
-[
-[
-"Government Middle School, Harnam Singh Wala",
-"coeducational school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Harnam Singh Wala",
-"middle school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Lehra Khana",
-"rural school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Lehra Khana",
-"coeducational school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Lehra Khana",
-"middle school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Lehra Soundha",
-"rural school",
-"1979-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Lehra Soundha",
-"coeducational school",
-"1979-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Lehra Soundha",
-"middle school",
-"1979-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Pipli Mehraj",
-"rural school",
-"2001-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Pipli Mehraj",
-"coeducational school",
-"2001-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Middle School, Pipli Mehraj",
-"middle school",
-"2001-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Ali Ke",
-"rural school",
-"1955-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Ali Ke",
-"coeducational school",
-"1955-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Ali Ke",
-"primary school",
-"1955-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Badiala",
-"rural school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Badiala",
-"coeducational school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Badiala",
-"primary school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Balianwali Basti Ssa",
-"rural school",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Balianwali Basti Ssa",
-"coeducational school",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Balianwali Basti Ssa",
-"primary school",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Balianwali Boys",
-"urban school",
-"1956-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Balianwali Boys",
-"coeducational school",
-"1956-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Balianwali Boys",
-"primary school",
-"1956-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Basti Mandi Kalan",
-"urban school",
-"1977-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Basti Mandi Kalan",
-"coeducational school",
-"1977-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Basti Mandi Kalan",
-"primary school",
-"1977-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bath",
-"rural school",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bath",
-"coeducational school",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bath",
-"primary school",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bhaini",
-"rural school",
-"1949-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bhaini",
-"coeducational school",
-"1949-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bhaini",
-"primary school",
-"1949-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bhundar",
-"rural school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bhundar",
-"coeducational school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bhundar",
-"primary school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Br Pitho",
-"rural school",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Br Pitho",
-"coeducational school",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Br Pitho",
-"primary school",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bugran",
-"rural school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bugran",
-"coeducational school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Bugran",
-"primary school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Burj Manshaian",
-"rural school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Burj Manshaian",
-"coeducational school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Burj Manshaian",
-"primary school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhadde",
-"rural school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhadde",
-"coeducational school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhadde",
-"primary school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhappali",
-"rural school",
-"1935-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhappali",
-"coeducational school",
-"1935-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhappali",
-"primary school",
-"1935-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhinger",
-"rural school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhinger",
-"coeducational school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Dhinger",
-"primary school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gharaili",
-"rural school",
-"1951-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gharaili",
-"coeducational school",
-"1951-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gharaili",
-"primary school",
-"1951-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gill Kalan",
-"rural school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gill Kalan",
-"coeducational school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gill Kalan",
-"primary school",
-"1953-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government Primary School, Gurusar Mehraj",
-"rural school",
-"1972-01-01T00:00:00Z",
-"",
-""
-]
-]
-],
-"wp Rampura": [
-1.0,
-[
-[
-"Rampura Phul",
-"City in Punjab, India",
-"Rampura Phul is a city in the Bathinda district in the Indian state of Punjab. Phul Town serves as a Tehsil for villages in nearby area."
-],
-[
-"Guru Hargobind Thermal Plant",
-"Thermal plant in India",
-"Guru Hargobind Thermal Plant (GHTP Lehra Mohabbat) is located on National Highway No. 7 (earlier NH 64) which runs from Bathinda to Chandigarh.\nThe Generators used are cylindrical rotor type, that were manufactured in India by BHEL.\nSource of water is from Bhatinda Branch of Sirhind Canal."
-],
-[
-"Rampura Phul Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-"Rampura Phul Assembly constituency is one of the 117 Legislative Assembly constituencies of Punjab state in India.\nIt is part of Bathinda district."
-],
-[
-"Phul, Punjab",
-"Village in Punjab, India",
-"Phul (Gurmukhi: ਫੂਲ) is a village in the Rampura Phul tehsil of Bathinda district in Punjab, India."
-]
-]
-],
-"osm Rampura": [
-0.6,
-"HTTP Error 504: Gateway Time-out"
-],
 "wd Bathinda": [
-1.5,
+0.5,
 [
 [
 "Qila Mubarak",
 "fort",
-"1763-01-01T00:00:00Z",
-"",
-""
-],
-[
-"All India Institute of Medical Sciences, Bathinda",
-"Institute of National Importance",
-"2019-01-01T00:00:00Z",
-"",
-""
-],
-[
-"All India Institute of Medical Sciences, Bathinda",
-"medical college in India",
-"2019-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Bathinda Lok Sabha constituency",
-"Lok Sabha constituency",
-"1952-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Bathinda Rural Vidhan Sabha constituency",
-"constituency of the Punjab Legislative Assembly",
-"2012-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Maharaja Ranjit Singh Punjab Technical University",
-"state public university",
-"2015-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Maharaja Ranjit Singh Punjab Technical University",
-"state public university",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Adesh Institute of Medical Sciences & Research",
-"medical college in India",
-"2006-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Adesh University",
-"state private university",
-"2012-01-01T00:00:00Z",
-"",
-""
-],
-[
-"St Xaviers School, Bathinda",
-"higher secondary school",
-"1983-01-01T00:00:00Z",
-"",
-""
-],
-[
-"St Xaviers School, Bathinda",
-"coeducational school",
-"1983-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Delhi Public School, Bhokhra",
-"higher secondary school",
-"2003-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Delhi Public School, Bhokhra",
-"rural school",
-"2003-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Delhi Public School, Bhokhra",
-"coeducational school",
-"2003-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Mahant Gurbanta Dass School For Deaf and Dumb, Bathinda",
-"urban school",
-"1999-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Mahant Gurbanta Dass School For Deaf and Dumb, Bathinda",
-"coeducational school",
-"1999-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Mahant Gurbanta Dass School For Deaf and Dumb, Bathinda",
-"high school",
-"1999-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dashmesh Public School, Kot Shamir",
-"high school",
-"1995-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dashmesh Senior Secondary Public School, Civil Station Bathinda",
-"urban school",
-"1983-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dashmesh Senior Secondary Public School, Civil Station Bathinda",
-"higher secondary school",
-"1983-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dashmesh Senior Secondary Public School, Civil Station Bathinda",
-"coeducational school",
-"1983-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dasmesh Public High School, Tungwali",
-"rural school",
-"1997-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dasmesh Public High School, Tungwali",
-"coeducational school",
-"1997-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Dasmesh Public High School, Tungwali",
-"high school",
-"1997-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Deep Public School, Kheta Singh Basti",
-"urban school",
-"2013-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Deep Public School, Kheta Singh Basti",
-"coeducational school",
-"2013-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Deep Public School, Kheta Singh Basti",
-"middle school",
-"2013-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Deepak Public School, Bathinda",
-"urban school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Deepak Public School, Bathinda",
-"coeducational school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Deepak Public School, Bathinda",
-"high school",
-"1994-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Des Raj Memorial Government Senior Secondary School, Bathinda Boys",
-"urban school",
-"1962-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Des Raj Memorial Government Senior Secondary School, Bathinda Boys",
-"higher secondary school",
-"1962-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Des Raj Memorial Government Senior Secondary School, Bathinda Boys",
-"Boys Only",
-"1962-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Gems Public School, Bathinda",
-"urban school",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Gems Public School, Bathinda",
-"coeducational school",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Gems Public School, Bathinda",
-"high school",
-"2014-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Bhagu",
-"rural school",
-"1996-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Bhagu",
-"coeducational school",
-"1996-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Bhagu",
-"high school",
-"1996-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Bibiwala",
-"rural school",
-"1942-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Bibiwala",
-"coeducational school",
-"1942-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Bibiwala",
-"high school",
-"1942-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Chandsar Basti Bathinda",
-"urban school",
-"1973-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Chandsar Basti Bathinda",
-"coeducational school",
-"1973-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Chandsar Basti Bathinda",
-"high school",
-"1973-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Ghaniya Nagar Bathinda",
-"urban school",
-"1996-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Ghaniya Nagar Bathinda",
-"coeducational school",
-"1996-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Ghaniya Nagar Bathinda",
-"high school",
-"1996-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Gill Patti",
-"rural school",
-"1960-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Gill Patti",
-"coeducational school",
-"1960-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Gill Patti",
-"high school",
-"1960-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Gurunanakpura Bathinda",
-"urban school",
-"1980-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Gurunanakpura Bathinda",
-"coeducational school",
-"1980-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Gurunanakpura Bathinda",
-"high school",
-"1980-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Janta Nagar Bathinda",
-"urban school",
-"1995-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Janta Nagar Bathinda",
-"coeducational school",
-"1995-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Janta Nagar Bathinda",
-"high school",
-"1995-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Katar Singh Wala",
-"rural school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Katar Singh Wala",
-"coeducational school",
-"1954-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Government High School, Katar Singh Wala",
-"high school",
-"1954-01-01T00:00:00Z",
+"1763",
 "",
 ""
 ]
 ]
 ],
-"wp Bathinda": [
-0.9,
+"wd Ludhiana": [
+0.5,
 [
 [
-"Bathinda",
-"City in Punjab, India",
-"Bathinda (Punjabi pronunciation: [bəʈʰɪ˩˥ɳɖä]) is a city and municipal corporation in Punjab, India. The city is the administrative headquarters of Bathinda district. It is located in northwestern India in the Malwa region, 227 km (141 mi) west of the capital city of Chandigarh and is the fifth larg"
-],
-[
-"Bathinda district",
-"District in Punjab, India",
-"Bathinda district is in Malwa region of  Punjab, India. The district encompasses an area of 3,385 square kilometers. By area, Bathinda district is the second-largest in Punjab, after Ludhiana district. It is bounded by Faridkot district and Moga district on the north, Muktsar district on the west, B"
-],
-[
-"Qila Mubarak, Bathinda",
-"Fort in Bathinda",
-"Qila Mubarak, also known as Gobindgarh or Bathinda Fort, is a historical monument in the heart of the city of Bathinda in Punjab, India. It is recognised as monument of national importance and maintained by Archaeological Survey of India. It has been in existence from 1100 to 1200 AD in its current "
-],
-[
-"Bathinda Lok Sabha constituency",
-"Lok Sabha constituency in Punjab, India",
-"Bathinda Lok Sabha constituency is one of the 13 Lok Sabha (parliamentary) constituencies of Punjab state in northern India. In 18th Lokh Sabha, it is represented by Harsimart Kaur Badal. She has been representing Bathinda Lok Sabha Constituency in Lok Sabha since 2009. In general election of 2009, "
-],
-[
-"Guru Nanak Dev Thermal Plant",
+"Ludhiana Junction railway station",
+"railway station",
+"1864",
 "",
-"The Guru Nanak Dev Thermal Plant at Bathinda was one of the three coal-fired thermal power stations in Punjab (the other being at Lehra Mohabat and Ropar). \nIt was a medium-sized power station with four units that were begun to be built in the early 1970s and completed in 1982. All total generate up"
-],
-[
-"Gill Patti",
-"Village in Punjab, India",
-"Gill Patti is a village in the tehsil and district Bathinda of Punjab, India. It is located on the Bathinda-Kotkapura road between Goniana and Bathinda.Sarpanch of village is Akbar Singh"
-],
-[
-"Bathinda Junction railway station",
-"Junction train station in Punjab, India",
-"Bathinda Junction railway station is located in Bathinda in the Indian state of Punjab."
-],
-[
-"Maharaja Ranjit Singh Punjab Technical University",
-"",
-"Maharaja Ranjit Singh Punjab Technical University (MRSPTU), formerly Maharaja Ranjit Singh State Technical University, is a State technical university of Punjab located in Bathinda, Punjab, India. It was established in 2015 and has jurisdiction over 11 districts namely Bathinda, Ferozepur, Moga, Far"
-],
-[
-"Bathinda Cantonment railway station",
-"Railway station in Bathinda, Punjab",
-"Bathinda Cantt Railway Station is a small railway station in Bathinda, Punjab, serving Bathinda city. Its code is BTIC. It has 2 platforms, which are not well sheltered, and lacks water and sanitation facilities."
-],
-[
-"Bathinda Urban Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-"Bathinda Urban Assembly constituency (Sl. No.: 92) is a Punjab Legislative Assembly constituency in Bathinda district, Punjab state, India."
-],
-[
-"All India Institute of Medical Sciences, Bathinda",
-"Medical College and Hospital in Bathinda, Punjab",
-"All India Institute of Medical Sciences, Bathinda (AIIMS Bathinda) is a medical college and medical research public university based in Bathinda, Punjab,  India. As one of the All India Institutes of Medical Sciences, it operates autonomously under the Ministry of Health and Family Welfare. AIIMS Ba"
+""
 ]
+]
+],
+"wd Amritsar": [
+0.7,
+[
+[
+"Amritsar railway station",
+"railway station",
+"1862",
+"",
+""
+],
+[
+"Partition Museum",
+"museum",
+"2017",
+"",
+"Town Hall, Amritsar, 143001"
+],
+[
+"Ramgarhia bunga",
+"monument",
+"1803",
+"",
+""
+],
+[
+"Summer Palace of Maharaja Ranjit Singh",
+"palace",
+"1819",
+"",
+""
+],
+[
+"Kesar Da Dhaba",
+"restaurant",
+"1916",
+"",
+""
+],
+[
+"Central Sikh Museum",
+"museum",
+"1958",
+"",
+""
+]
+]
+],
+"wd Patiala": [
+0.4,
+[]
+],
+"wd London": [
+33.7,
+[
+[
+"British Museum",
+"national museum",
+"1753",
+"",
+"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
+],
+[
+"British Museum",
+"art museum",
+"1753",
+"",
+"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
+],
+[
+"British Museum",
+"museum",
+"1753",
+"",
+"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
+],
+[
+"Tower of London",
+"archaeological site",
+"1066",
+"",
+"Tower Hill, London EC3N 4AB"
+],
+[
+"Tower of London",
+"museum",
+"1066",
+"",
+"Tower Hill, London EC3N 4AB"
+],
+[
+"London Eye",
+"tourist attraction",
+"1999",
+"",
+""
+],
+[
+"Trafalgar Square",
+"square",
+"1840",
+"",
+""
+],
+[
+"National Gallery",
+"national museum",
+"1824",
+"",
+"Trafalgar Square, London WC2N 5DN"
+],
+[
+"Royal Observatory",
+"museum",
+"1675",
+"",
+""
+],
+[
+"Tate Modern",
+"national museum",
+"1992",
+"",
+"Bankside, London, SE1 9TG"
+],
+[
+"Tate Modern",
+"art museum",
+"1992",
+"",
+"Bankside, London, SE1 9TG"
+],
+[
+"Victoria and Albert Museum",
+"national museum",
+"1852",
+"",
+"Cromwell Gardens"
+],
+[
+"Royal Opera House",
+"opera house",
+"1732",
+"",
+"7 Bow Street, London, WC2E 9DD, England"
+],
+[
+"Royal Opera House",
+"theatre building",
+"1732",
+"",
+"7 Bow Street, London, WC2E 9DD, England"
+],
+[
+"Natural History Museum",
+"national museum",
+"1881",
+"",
+"Cromwell Road, London, SW7 5BD"
+],
+[
+"Kensington Palace",
+"palace",
+"1605",
+"",
+"Kensington Palace, Kensington Gardens, London, W8 4PX"
+],
+[
+"Royal Albert Hall",
+"concert hall",
+"1871",
+"",
+""
+],
+[
+"Royal Albert Hall",
+"theatre building",
+"1871",
+"",
+""
+],
+[
+"National Portrait Gallery",
+"national museum",
+"1856",
+"",
+"St. Martin's Place, WC2H 0HE"
+],
+[
+"National Portrait Gallery",
+"art museum",
+"1856",
+"",
+"St. Martin's Place, WC2H 0HE"
+],
+[
+"Science Museum",
+"national museum",
+"1857",
+"",
+"Exhibition Road, South Kensington, London, SW7 2DD"
+],
+[
+"Science Museum",
+"museum",
+"1857",
+"",
+"Exhibition Road, South Kensington, London, SW7 2DD"
+],
+[
+"London King's Cross railway station",
+"railway station",
+"1852",
+"",
+""
+],
+[
+"Harrods",
+"shopping center",
+"1834",
+"",
+""
+],
+[
+"Harrods",
+"department store",
+"1834",
+"",
+""
+],
+[
+"Globe Theatre",
+"theatre building",
+"1599",
+"1642",
+""
+],
+[
+"Palace of Whitehall",
+"palace",
+"1530",
+"1698",
+""
+],
+[
+"London Paddington station",
+"railway station",
+"1838",
+"",
+""
+],
+[
+"St James's Park",
+"park",
+"1532",
+"",
+""
+],
+[
+"London Zoo",
+"zoo",
+"1828",
+"",
+""
+],
+[
+"St Pancras railway station",
+"railway station",
+"1868",
+"",
+""
+],
+[
+"Royal Academy of Arts",
+"art museum",
+"1768",
+"",
+"Burlington House, London W1J 0BD"
+],
+[
+"Leicester Square",
+"square",
+"1670",
+"",
+""
+],
+[
+"London Waterloo station",
+"central station",
+"1848",
+"",
+""
+],
+[
+"The O2 Arena",
+"stadium",
+"2007",
+"",
+""
+],
+[
+"Imperial War Museum London",
+"national museum",
+"1917",
+"",
+"Lambeth Road"
+],
+[
+"London Victoria station",
+"railway station",
+"1860",
+"",
+""
+],
+[
+"St Martin-in-the-Fields",
+"church building",
+"1722",
+"",
+""
+],
+[
+"Tate Britain",
+"national museum",
+"1897",
+"",
+"Millbank, London SW1P 4RG"
+],
+[
+"Tate Britain",
+"art museum",
+"1897",
+"",
+"Millbank, London SW1P 4RG"
+],
+[
+"Barbican Centre",
+"concert hall",
+"1982",
+"",
+"Silk Street, London, City of London, EC2Y 8BQ, England"
+],
+[
+"Barbican Centre",
+"art museum",
+"1982",
+"",
+"Silk Street, London, City of London, EC2Y 8BQ, England"
+],
+[
+"Barbican Centre",
+"theatre building",
+"1982",
+"",
+"Silk Street, London, City of London, EC2Y 8BQ, England"
+],
+[
+"Lambeth Palace",
+"church building",
+"1435",
+"",
+""
+],
+[
+"Lambeth Palace",
+"palace",
+"1435",
+"",
+""
+],
+[
+"National Maritime Museum",
+"national museum",
+"1937",
+"",
+"Romney Road, London SE10 9NF"
+],
+[
+"Liverpool Street station",
+"railway station",
+"1874",
+"",
+""
+],
+[
+"White City Stadium",
+"stadium",
+"1908",
+"1985",
+""
+],
+[
+"Royal National Theatre",
+"concert hall",
+"1963",
+"",
+"Upper Ground, South Bank, London, Lambeth, SE1 9PX, England"
+],
+[
+"Queen's House",
+"palace",
+"1616",
+"",
+"Park Row, London SE10 9NF"
+],
+[
+"The Den",
+"stadium",
+"1992",
+"",
+""
+],
+[
+"Albert Memorial",
+"monument",
+"1872",
+"",
+""
+],
+[
+"Charing Cross railway station",
+"railway station",
+"1864",
+"",
+""
+],
+[
+"The Old Vic",
+"theatre building",
+"1818",
+"",
+"103 The Cut, London, Lambeth, SE1 8NB, England"
+],
+[
+"Euston Station",
+"railway station",
+"1837",
+"",
+""
+],
+[
+"Temple Church, London",
+"church building",
+"1185",
+"1540",
+""
+],
+[
+"Alexandra Palace",
+"theatre building",
+"1873",
+"",
+"Alexandra Palace, Alexandra Palace Way, Wood Green, London, Haringey, N22 7AY, England"
+],
+[
+"London Bridge station",
+"railway station",
+"1836",
+"",
+""
+],
+[
+"Banqueting House",
+"theatre building",
+"1622",
+"",
+"Whitehall, London, Westminster, SW1, England"
+],
+[
+"Cannon Street station",
+"railway station",
+"1866",
+"",
+""
+],
+[
+"Farringdon station",
+"railway station",
+"1863",
+"",
+""
+],
+[
+"Stratford railway station",
+"railway station",
+"1839",
+"",
+""
+],
+[
+"Sherlock Holmes Museum",
+"museum",
+"1990",
+"",
+"221b Baker Street, London NW1 6XE"
+],
+[
+"Wallace Collection",
+"national museum",
+"1900",
+"",
+"Hertford House, Manchester Square, Westminster W1U 3BN"
+],
+[
+"Wallace Collection",
+"art museum",
+"1900",
+"",
+"Hertford House, Manchester Square, Westminster W1U 3BN"
+],
+[
+"The Theatre Royal",
+"theatre building",
+"1663",
+"",
+"Catherine Street, London, WC2B 5JF"
+],
+[
+"Blackfriars station",
+"railway station",
+"1886",
+"",
+""
+],
+[
+"His Majesty's Theatre",
+"theatre building",
+"1705",
+"",
+"57 Haymarket, London, SW1Y 4QL, England"
+],
+[
+"Victoria Memorial",
+"monument",
+"1901",
+"",
+""
+],
+[
+"The Ritz London",
+"hotel",
+"1906",
+"",
+"150 Piccadilly, London W1J 9BR"
+],
+[
+"Riverbank Arena",
+"stadium",
+"2012",
+"",
+""
+],
+[
+"Marylebone station",
+"railway station",
+"1899",
+"",
+""
+],
+[
+"London Palladium",
+"theatre building",
+"1910",
+"",
+"Argyll Street, London, Westminster, W1A 3AB, England"
+],
+[
+"Clapham Junction railway station",
+"railway station",
+"1863",
+"",
+""
+],
+[
+"London Central Mosque",
+"mosque",
+"1977",
+"",
+"146 Park Road, London, NW8 7RG"
+],
+[
+"Serpentine Galleries",
+"art museum",
+"1970",
+"",
+"Serpentine North Gallery, West Carriage Drive, London W2 2AR"
+],
+[
+"Kenwood House",
+"art museum",
+"1929",
+"",
+"Hampstead Lane, London NW3 7JR"
+],
+[
+"Kenwood House",
+"museum",
+"1929",
+"",
+"Hampstead Lane, London NW3 7JR"
+],
+[
+"Tottenham Hale station",
+"railway station",
+"1840",
+"",
+""
+],
+[
+"Dulwich Picture Gallery",
+"art museum",
+"1811",
+"",
+"College Road, London SE21 7AD"
+]
+]
+],
+"wd Mumbai": [
+0.8,
+[
+[
+"Taj Mahal Palace Hotel",
+"hotel",
+"1903",
+"",
+""
+],
+[
+"Leopold Cafe",
+"pub",
+"1871",
+"",
+""
+],
+[
+"Leopold Cafe",
+"restaurant",
+"1871",
+"",
+""
+],
+[
+"Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+"museum",
+"1922",
+"",
+"159-161, Mahatma Gandhi Road, Fort, Mumbai - 400023"
+],
+[
+"Oberoi Trident",
+"hotel",
+"1986",
+"",
+""
+],
+[
+"Mumbai Central railway station",
+"railway station",
+"1930",
+"",
+""
+],
+[
+"Cathedral of the Holy Name",
+"church building",
+"1902",
+"",
+"19, Nathalal Parekh Marg, Mumbai"
+],
+[
+"Four Seasons Hotel Mumbai",
+"hotel",
+"2008",
+"",
+""
+],
+[
+"Royal Opera House",
+"opera house",
+"1912",
+"",
+"Mama Permanand Marg, Malabar Hill, Mumbai"
+],
+[
+"Royal Opera House",
+"theatre building",
+"1912",
+"",
+"Mama Permanand Marg, Malabar Hill, Mumbai"
+],
+[
+"Asiatic Society of Mumbai",
+"museum",
+"1804",
+"",
+""
+],
+[
+"Churchgate railway station",
+"railway station",
+"1855",
+"",
+""
+],
+[
+"Worli Fort",
+"fort",
+"1675",
+"",
+""
+],
+[
+"Jijamata Udyaan",
+"zoo",
+"1861",
+"",
+""
+],
+[
+"Jijamata Udyaan",
+"urban park",
+"1861",
+"",
+""
+],
+[
+"Charni Road railway station",
+"railway station",
+"1867",
+"",
+""
+],
+[
+"Fort George",
+"fort",
+"1769",
+"",
+""
+],
+[
+"Byculla railway station",
+"railway station",
+"1853",
+"",
+""
+],
+[
+"Dadar railway station",
+"railway station",
+"1868",
+"",
+""
+],
+[
+"Sandhurst Road railway station",
+"railway station",
+"1921",
+"",
+""
+],
+[
+"Dr. Bhau Daji Lad Museum",
+"museum",
+"1872",
+"",
+"Veermata Jijabai Bhosale Botanical Udyan and Zoo (Rani Baug), 91/A, Dr Babasaheb Ambedkar Road, Byculla East, Mumbai, Maharashtra 400027"
+],
+[
+"Prabhadevi railway station",
+"railway station",
+"1867",
+"",
+""
+],
+[
+"Watson's Hotel",
+"hotel",
+"1869",
+"",
+""
+],
+[
+"Masjid railway station",
+"railway station",
+"1877",
+"",
+""
+],
+[
+"Reay Road railway station",
+"railway station",
+"1910",
+"",
+""
+],
+[
+"Trident Nariman Point",
+"hotel",
+"1973",
+"",
+""
+],
+[
+"Chinchpokli railway station",
+"railway station",
+"1877",
+"",
+""
+],
+[
+"Lower Parel railway station",
+"railway station",
+"1867",
+"",
+""
+],
+[
+"Mahalaxmi railway station",
+"railway station",
+"1867",
+"",
+""
+],
+[
+"Marine Lines railway station",
+"railway station",
+"1867",
+"",
+""
+],
+[
+"Matunga railway station",
+"railway station",
+"1865",
+"",
+""
+],
+[
+"Matunga Road railway station",
+"railway station",
+"1900",
+"",
+""
+],
+[
+"Joseph Baptista Gardens",
+"park",
+"1884",
+"",
+""
+],
+[
+"Ballard Pier Mole",
+"railway station",
+"1910",
+"",
+""
+],
+[
+"Colaba railway station",
+"railway station",
+"1872",
+"1930",
+""
+],
+[
+"Khada Parsi",
+"monument",
+"1865",
+"",
+""
+],
+[
+"Experimental Theater",
+"theatre building",
+"1986",
+"",
+""
+],
+[
+"Chemould Prescott Road",
+"art museum",
+"1963",
+"",
+""
+],
+[
+"The Table",
+"restaurant",
+"2011",
+"",
+""
+],
+[
+"Colaba Woods",
+"garden",
+"1980",
+"",
+""
+],
+[
+"Bowen Memorial Methodist Church",
+"church building",
+"1889",
+"",
+""
+]
+]
+],
+"nom Rampura": [
+0,
+[
+"[\"bazar\", \"Bank Bazaar Street\", \"highway=tertiary\", \"Bank Bazaar Street\", \"\", \"30.2698\", \"75.2377\"]",
+"[\"bazar\", \"Kachery Bazar\", \"highway=tertiary\", \"Kachery Bazar\", \"\", \"30.2707\", \"75.2362\"]",
+"[\"bazar\", \"Phul Bazaar Road\", \"highway=tertiary\", \"Phul Bazaar Road\", \"\", \"30.2740\", \"75.2352\"]",
+"[\"bus station\", \"\", \"amenity=bus_station\", \"Bathinda Patiala Road\", \"\", \"30.2619\", \"75.2356\"]",
+"[\"bus station\", \"\", \"amenity=bus_station\", \"NH7;NH254\", \"\", \"30.2642\", \"75.2256\"]",
+"[\"bus station\", \"\", \"amenity=bus_station\", \"Rampura - Phul Road\", \"\", \"30.2774\", \"75.2363\"]",
+"[\"bus station\", \"Bus Stand\", \"amenity=bus_station\", \"Bus Stand Road\", \"\", \"30.2643\", \"75.2351\"]",
+"[\"chowk\", \"Main Chowk\", \"highway=tertiary\", \"Main Chowk\", \"\", \"30.2713\", \"75.2375\"]",
+"[\"college\", \"Shaheed Smarak Girls College\", \"amenity=college\", \"Phul Bazaar Road\", \"\", \"30.2737\", \"75.2336\"]",
+"[\"library\", \"Public Library\", \"amenity=library\", \"Main Chowk\", \"\", \"30.2710\", \"75.2376\"]",
+"[\"marketplace\", \"\", \"amenity=marketplace\", \"Rampura Pind Road\", \"\", \"30.2670\", \"75.2371\"]",
+"[\"park\", \"Grain market Park\", \"leisure=park\", \"\", \"\", \"30.2669\", \"75.2372\"]",
+"[\"park\", \"Guru Nanak Park\", \"leisure=park\", \"\", \"\", \"30.2695\", \"75.2390\"]",
+"[\"railway station\", \"Rampura Phul\", \"railway=station\", \"Inter Mandi OverPass\", \"\", \"30.2684\", \"75.2361\"]"
+]
+],
+"osm Rampura": [
+0.6,
+"HTTP Error 406: Not Acceptable"
+],
+"nom Bathinda": [
+0,
+[
+"[\"bakery\", \"National Bakery\", \"shop=bakery\", \"100' Road\", \"Model Town\", \"30.2171\", \"74.9532\"]",
+"[\"bazar\", \"Bank Bazar\", \"highway=unclassified\", \"Bank Bazar\", \"Paras Ram Nagar\", \"30.2106\", \"74.9370\"]",
+"[\"bazar\", \"Desraj School To Kikar Bazar Street\", \"highway=living_street\", \"Desraj School To Kikar Bazar Street\", \"Paras Ram Nagar\", \"30.2095\", \"74.9354\"]",
+"[\"bazar\", \"Dr.Radha Krishan Marg (Dhobi Bazaar)\", \"highway=unclassified\", \"Dr.Radha Krishan Marg (Dhobi Bazaar)\", \"Paras Ram Nagar\", \"30.2113\", \"74.9367\"]",
+"[\"bazar\", \"Kikar Bazar\", \"highway=unclassified\", \"Kikar Bazar\", \"Hazi Ratan Nagar\", \"30.2099\", \"74.9369\"]",
+"[\"bazar\", \"Post Office Bazar\", \"highway=unclassified\", \"Post Office Bazar\", \"Paras Ram Nagar\", \"30.2115\", \"74.9344\"]",
+"[\"bazar\", \"Sirki Bazar Bathinda\", \"highway=tertiary\", \"Sirki Bazar Bathinda\", \"Paras Ram Nagar\", \"30.2084\", \"74.9339\"]",
+"[\"bazar\", \"Sirki Bazar\", \"highway=tertiary\", \"Sirki Bazar\", \"Sanjay Nagar\", \"30.2076\", \"74.9349\"]",
+"[\"bus station\", \"Bus Stand\", \"amenity=bus_station\", \"Bathinda Patiala Road\", \"Hazi Ratan Nagar\", \"30.2056\", \"74.9448\"]",
+"[\"cafe\", \"Chai Sutta Bar Bathinda\", \"amenity=cafe\", \"100' Road\", \"Model Town\", \"30.2155\", \"74.9532\"]",
+"[\"cafe\", \"Dollar café\", \"amenity=cafe\", \"Ajit Road\", \"Model Town\", \"30.2113\", \"74.9515\"]",
+"[\"chowk\", \"Arya Samaj Chowk\", \"junction=yes\", \"Bank Bazar\", \"Paras Ram Nagar\", \"30.2106\", \"74.9388\"]",
+"[\"chowk\", \"Barnala Road Chowk\", \"highway=tertiary\", \"Barnala Road Chowk\", \"Baba Farid Nagar\", \"30.2255\", \"74.9616\"]",
+"[\"chowk\", \"Bhai Ghanhiya Chowk\", \"highway=trunk\", \"Bhai Ghanhiya Chowk\", \"Janta Nagar\", \"30.2372\", \"74.9337\"]",
+"[\"chowk\", \"Bibi Wala Chowk\", \"highway=bus_stop\", \"NH54\", \"Baba Farid Nagar\", \"30.2253\", \"74.9614\"]",
+"[\"chowk\", \"Bibiwala Chowk\", \"highway=bus_stop\", \"Bathinda Patiala Road Flyover\", \"Baba Farid Nagar\", \"30.2257\", \"74.9620\"]",
+"[\"chowk\", \"Dev Samaj Chowk\", \"junction=yes\", \"Dr.Radha Krishan Marg (Dhobi Bazaar)\", \"Paras Ram Nagar\", \"30.2112\", \"74.9382\"]",
+"[\"chowk\", \"Focal Point - 1 ITI Chowk\", \"landuse=industrial\", \"\", \"Model Town\", \"30.1916\", \"74.9622\"]",
+"[\"chowk\", \"Fort to Mehna Chowk Road\", \"highway=residential\", \"Fort to Mehna Chowk Road\", \"Hazi Ratan Nagar\", \"30.2079\", \"74.9402\"]",
+"[\"chowk\", \"Fouji Chowk\", \"highway=trunk\", \"Fouji Chowk\", \"Hazi Ratan Nagar\", \"30.2109\", \"74.9454\"]",
+"[\"chowk\", \"Ganesha Basti Chowk\", \"highway=unclassified\", \"Ganesha Basti Chowk\", \"Janta Nagar\", \"30.2205\", \"74.9418\"]",
+"[\"chowk\", \"Ghora Chowk\", \"place=square\", \"\", \"Model Town\", \"30.2123\", \"74.9533\"]",
+"[\"chowk\", \"Hanuman Chowk\", \"tourism=artwork\", \"Goniana Road\", \"Janta Nagar\", \"30.2123\", \"74.9448\"]",
+"[\"chowk\", \"Hazi Rattan Chowk\", \"highway=traffic_signals\", \"\", \"Hazi Ratan Nagar\", \"30.1973\", \"74.9476\"]",
+"[\"chowk\", \"ITI Chowk Flyover\", \"highway=trunk\", \"ITI Chowk Flyover\", \"Hazi Ratan Nagar\", \"30.1897\", \"74.9564\"]",
+"[\"chowk\", \"Liberty Chowk\", \"junction=yes\", \"NH54\", \"Hazi Ratan Nagar\", \"30.1991\", \"74.9468\"]",
+"[\"chowk\", \"Mehna Chowk Main\", \"junction=yes\", \"\", \"Hazi Ratan Nagar\", \"30.2081\", \"74.9418\"]",
+"[\"chowk\", \"Mehna Chowk to Fouji Chowk\", \"highway=tertiary_link\", \"Mehna Chowk to Fouji Chowk\", \"Hazi Ratan Nagar\", \"30.2094\", \"74.9436\"]",
+"[\"chowk\", \"Mini Mehna Chowk\", \"junction=yes\", \"\", \"Hazi Ratan Nagar\", \"30.2081\", \"74.9414\"]",
+"[\"chowk\", \"Parasram Nagar Chowk\", \"junction=yes\", \"\", \"Paras Ram Nagar\", \"30.2150\", \"74.9277\"]",
+"[\"chowk\", \"Sadbhawna Chowk\", \"junction=yes\", \"Sirki Bazar\", \"Sanjay Nagar\", \"30.2115\", \"74.9352\"]",
+"[\"cinema\", \"Harchand Palace\", \"amenity=cinema\", \"Goniana Road\", \"Janta Nagar\", \"30.2275\", \"74.9373\"]",
+"[\"cinema\", \"Kanwal Cinema Street\", \"highway=living_street\", \"Kanwal Cinema Street\", \"Janta Nagar\", \"30.2159\", \"74.9339\"]",
+"[\"cinema\", \"Pukhraj Theatre\", \"amenity=cinema\", \"Goniana Road\", \"Janta Nagar\", \"30.2151\", \"74.9429\"]",
+"[\"cinema\", \"Q Cinemas\", \"amenity=cinema\", \"NH54\", \"Janta Nagar\", \"30.2467\", \"74.9343\"]",
+"[\"cinema\", \"Urang Palace\", \"amenity=cinema\", \"Amrik Singh Road\", \"Janta Nagar\", \"30.2202\", \"74.9355\"]",
+"[\"cinema\", \"Veer Colony Udaang Cinema Road\", \"highway=residential\", \"Veer Colony Udaang Cinema Road\", \"Janta Nagar\", \"30.2205\", \"74.9346\"]",
+"[\"college\", \"DAV College\", \"amenity=college\", \"Bibi Wala Road\", \"Baba Farid Nagar\", \"30.2178\", \"74.9508\"]",
+"[\"college\", \"Giani Zail Singh Campus College of Engineering & Technology\", \"amenity=college\", \"NH54\", \"Sanjay Nagar\", \"30.1746\", \"74.9223\"]",
+"[\"college\", \"Government Rajindra College\", \"amenity=college\", \"Bathinda Patiala Road\", \"Hazi Ratan Nagar\", \"30.2012\", \"74.9451\"]",
+"[\"college\", \"ITI Institute\", \"amenity=college\", \"Bathinda Mansa Road Flyover\", \"Hazi Ratan Nagar\", \"30.1877\", \"74.9593\"]",
+"[\"college\", \"Institute of Hotel Managment\", \"amenity=college\", \"NH148B\", \"\", \"30.1692\", \"74.9655\"]",
+"[\"fast food\", \"Baskin Robbins\", \"amenity=fast_food\", \"GT Road\", \"Janta Nagar\", \"30.2303\", \"74.9357\"]",
+"[\"fast food\", \"Domino's\", \"amenity=fast_food\", \"GT Road\", \"Janta Nagar\", \"30.2303\", \"74.9354\"]",
+"[\"fast food\", \"Jeetu Juice Stand\", \"amenity=fast_food\", \"100' Road\", \"Model Town\", \"30.2081\", \"74.9538\"]",
+"[\"fast food\", \"Lick n Chicken\", \"amenity=fast_food\", \"Goniana Road\", \"Janta Nagar\", \"30.2280\", \"74.9369\"]",
+"[\"fast food\", \"Subway\", \"amenity=fast_food\", \"Civil Lines Area\", \"Hazi Ratan Nagar\", \"30.2047\", \"74.9499\"]",
+"[\"hotel\", \"Bahia Fort\", \"tourism=hotel\", \"Mall Road\", \"Paras Ram Nagar\", \"30.2117\", \"74.9410\"]",
+"[\"hotel\", \"Comfort Inn Tulip Heights\", \"tourism=hotel\", \"GT Road\", \"Janta Nagar\", \"30.2306\", \"74.9357\"]",
+"[\"hotel\", \"Hotel Amsun Pride\", \"tourism=hotel\", \"Amrik Singh Road\", \"Janta Nagar\", \"30.2193\", \"74.9353\"]",
+"[\"hotel\", \"Hotel BR Inn\", \"tourism=hotel\", \"NH54\", \"Baba Farid Nagar\", \"30.2262\", \"74.9535\"]",
+"[\"hotel\", \"Hotel Cassa Inn\", \"tourism=hotel\", \"National Highway 7 (Earlier 64)\", \"National Colony\", \"30.2264\", \"74.9494\"]",
+"[\"hotel\", \"Hotel Relax Inn\", \"tourism=hotel\", \"Mall Road\", \"Paras Ram Nagar\", \"30.2131\", \"74.9360\"]",
+"[\"hotel\", \"Hotel Sapphire\", \"tourism=hotel\", \"National Highway 7\", \"National Colony\", \"30.2259\", \"74.9507\"]",
+"[\"hotel\", \"Hotel Sepal\", \"tourism=hotel\", \"Hotel Sepal Road\", \"Janta Nagar\", \"30.2236\", \"74.9390\"]",
+"[\"hotel\", \"Hotel Stella\", \"tourism=hotel\", \"National Highway 7 (Earlier 64)\", \"National Colony\", \"30.2268\", \"74.9424\"]",
+"[\"hotel\", \"Hotel Sunbeam\", \"tourism=hotel\", \"NH54\", \"Baba Farid Nagar\", \"30.2261\", \"74.9555\"]",
+"[\"hotel\", \"duggal palace\", \"tourism=hotel\", \"Gurukul Main Road\", \"Janta Nagar\", \"30.2227\", \"74.9250\"]",
+"[\"library\", \"The Youth Library\", \"amenity=library\", \"Civil Lines Area\", \"Hazi Ratan Nagar\", \"30.2037\", \"74.9503\"]",
+"[\"mall\", \"City Centre\", \"shop=mall\", \"Civil Lines Area\", \"Hazi Ratan Nagar\", \"30.2048\", \"74.9500\"]",
+"[\"mall\", \"Mittal City Mall\", \"shop=mall\", \"GT Road\", \"Janta Nagar\", \"30.2305\", \"74.9357\"]",
+"[\"mall\", \"Peninsula Mall\", \"shop=mall\", \"Goniana Road\", \"Janta Nagar\", \"30.2467\", \"74.9342\"]",
+"[\"mandir\", \"Durga Mandir, Model Town, Phase-I\", \"amenity=place_of_worship\", \"Model Town Road\", \"Hazi Ratan Nagar\", \"30.1954\", \"74.9616\"]",
+"[\"marketplace\", \"Bhagat Singh Sports Market\", \"amenity=marketplace\", \"Bank Bazar\", \"Paras Ram Nagar\", \"30.2108\", \"74.9390\"]",
+"[\"marketplace\", \"Gandhi Cloth Market- 1\", \"amenity=marketplace\", \"Mall Road\", \"Hazi Ratan Nagar\", \"30.2116\", \"74.9430\"]",
+"[\"marketplace\", \"Gole Diggi\", \"amenity=marketplace\", \"Mall Road\", \"Paras Ram Nagar\", \"30.2132\", \"74.9364\"]",
+"[\"marketplace\", \"Grain Market\", \"amenity=marketplace\", \"Naruana Road\", \"Hazi Ratan Nagar\", \"30.1976\", \"74.9426\"]",
+"[\"marketplace\", \"Lottery Market\", \"amenity=marketplace\", \"Amrik Singh link to Railway Road\", \"Janta Nagar\", \"30.2152\", \"74.9343\"]",
+"[\"marketplace\", \"Main Vegetable Market\", \"amenity=marketplace\", \"Naruana Road\", \"Hazi Ratan Nagar\", \"30.1990\", \"74.9444\"]",
+"[\"marketplace\", \"kamla nehru market\", \"amenity=marketplace\", \"kamla nehru road\", \"Baba Farid Nagar\", \"30.2243\", \"74.9592\"]",
+"[\"park\", \"\", \"leisure=park\", \"\", \"\", \"30.1724\", \"74.9615\"]",
+"[\"park\", \"\", \"leisure=park\", \"\", \"Baba Farid Nagar\", \"30.2455\", \"74.9675\"]",
+"[\"park\", \"\", \"leisure=park\", \"\", \"Hazi Ratan Nagar\", \"30.2084\", \"74.9373\"]",
+"[\"park\", \"\", \"leisure=park\", \"\", \"Model Town\", \"30.1937\", \"74.9599\"]",
+"[\"park\", \"\", \"leisure=park\", \"\", \"National Colony\", \"30.2430\", \"74.9602\"]",
+"[\"park\", \"Children's Park\", \"leisure=park\", \"\", \"Hazi Ratan Nagar\", \"30.2044\", \"74.9506\"]",
+"[\"park\", \"HIG Park Model Town Phase-I\", \"leisure=park\", \"\", \"Model Town\", \"30.1937\", \"74.9636\"]",
+"[\"park\", \"Rajiv Gandhi Nagar centre Park\", \"leisure=park\", \"\", \"Janta Nagar\", \"30.2269\", \"74.9243\"]",
+"[\"park\", \"Rose Garden\", \"leisure=park\", \"\", \"National Colony\", \"30.2320\", \"74.9392\"]",
+"[\"park\", \"guru nanak school playground\", \"leisure=park\", \"\", \"Baba Farid Nagar\", \"30.2236\", \"74.9576\"]",
+"[\"railway station\", \"Bathinda Junction\", \"railway=station\", \"Railway Road\", \"Paras Ram Nagar\", \"30.2127\", \"74.9330\"]",
+"[\"restaurant\", \"Amritsari Kulcha\", \"amenity=restaurant\", \"Mall Road\", \"Paras Ram Nagar\", \"30.2123\", \"74.9442\"]",
+"[\"restaurant\", \"Handi Restaurant\", \"amenity=restaurant\", \"Goniana Road\", \"Janta Nagar\", \"30.2455\", \"74.9340\"]",
+"[\"restaurant\", \"Holiday Home\", \"amenity=restaurant\", \"Mall Road\", \"Paras Ram Nagar\", \"30.2128\", \"74.9403\"]",
+"[\"restaurant\", \"Pizzano\", \"amenity=restaurant\", \"Mall Road\", \"Paras Ram Nagar\", \"30.2128\", \"74.9404\"]",
+"[\"restaurant\", \"Rotiwala Restaurant\", \"amenity=restaurant\", \"GT Road\", \"Janta Nagar\", \"30.2301\", \"74.9362\"]",
+"[\"restaurant\", \"Shyam Dhaba\", \"amenity=restaurant\", \"GT Road\", \"Janta Nagar\", \"30.2287\", \"74.9365\"]",
+"[\"restaurant\", \"The Signet Royale\", \"amenity=restaurant\", \"National Highway 7 (Earlier 64)\", \"National Colony\", \"30.2265\", \"74.9471\"]",
+"[\"restaurant\", \"bhatura junction\", \"amenity=restaurant\", \"Gurukul Main Road\", \"Janta Nagar\", \"30.2222\", \"74.9261\"]",
+"[\"restaurant\", \"food factory\", \"amenity=restaurant\", \"Dr Bhatti Road\", \"National Colony\", \"30.2188\", \"74.9441\"]",
+"[\"restaurant\", \"hotel sapphire\", \"amenity=restaurant\", \"Dr Bhatti Road\", \"National Colony\", \"30.2236\", \"74.9463\"]",
+"[\"restaurant\", \"oyo hotel fridays\", \"amenity=restaurant\", \"Goniana Road\", \"Janta Nagar\", \"30.2221\", \"74.9384\"]",
+"[\"restaurant\", \"sardar ji amritsari kulcha\", \"amenity=restaurant\", \"Amrik Singh Road\", \"Janta Nagar\", \"30.2218\", \"74.9363\"]",
+"[\"restaurant\", \"stella\", \"amenity=restaurant\", \"Yog Aashram Wali Street\", \"National Colony\", \"30.2244\", \"74.9443\"]",
+"[\"stadium\", \"GNDTP Stadium\", \"leisure=stadium\", \"NH7;NH54\", \"Janta Nagar\", \"30.2368\", \"74.9359\"]",
+"[\"stadium\", \"Hockey Stadium\", \"leisure=stadium\", \"Mini Secretariat Road\", \"Hazi Ratan Nagar\", \"30.2026\", \"74.9450\"]",
+"[\"stadium\", \"Multi-Purpose Sports Stadium\", \"leisure=stadium\", \"Bibi Wala Road\", \"Baba Farid Nagar\", \"30.2148\", \"74.9464\"]"
 ]
 ],
 "osm Bathinda": [
-0.3,
-"HTTP Error 504: Gateway Time-out"
-],
-"wd Ludhiana": [
-3.2,
-"HTTP Error 502: Bad Gateway"
-],
-"wp Ludhiana": [
-0.3,
-[
-[
-"Ludhiana",
-"Metropolis in Punjab, India",
-"Ludhiana (Panjabi: Ludhiāṇā, pronounced [lʊ́d̪͜tɪ̀ɪˈäːɳäː]) is the most populous city in the Indian state of Punjab. The city has an estimated population of 1,618,879 as of the 2011 census and distributed over 310 km2 (120 sq mi), making Ludhiana the most densely populated urban centre in the state."
-],
-[
-"Ludhiana district",
-"District of Punjab in India",
-"Ludhiana district is one of the 23 districts in the Indian state of Punjab. It is Punjab's largest district by both area and population. Ludhiana, the largest city in Punjab, is the district headquarters. The district falls in the Malwa region of Punjab, specifically the Tihara sub-region of Malwa. "
-],
-[
-"Punjab Agricultural University",
-"State Agricultural University in Punjab, India",
-"Punjab Agricultural University (PAU) is a public funded agricultural university located in Ludhiana, Punjab, India. It is a central agricultural university in India established under Harayana and Punjab Agricultural Universities Act 1970 enacted by Parliament in the Twenty first Year of the Republic"
-],
-[
-"Christian Medical College, Ludhiana",
-"Medical institution in Ludhiana, Punjab",
-"Christian Medical College Ludhiana, widely known as CMC Ludhiana, is a private, Christian minority-run teaching hospital and medical school in Ludhiana, India.\nFounded in 1894, it was then the first medical school for women in Asia. In 1994, the world's first total face replant surgery was performed"
-],
-[
-"Guru Nanak Dev Engineering College, Ludhiana",
-"Autonomous college in Ludhiana, Punjab",
-"Guru Nanak Dev Engineering College (GNDEC or GNE Ludhiana) is one of the oldest engineering institutions of the northern region situated at Gill Park, Ludhiana, Punjab, India. The foundation stone of the college was laid on 8 April 1956 by Hon'ble Dr. Rajendra Prasad, the first President of India. T"
-],
-[
-"1991 Punjab killings",
-"Killing of passengers on two trains in Punjab",
-"The 1991 Punjab killings were a series of train massacres that occurred on 15 June 1991 and 26 December 1991 in the Ludhiana district of the Indian State of Punjab. Allegedly Khalistani militants killed 125 Punjabi Hindu passengers in these incidents."
-],
-[
-"Ludhiana Lok Sabha constituency",
-"Lok Sabha Constituency in Punjab",
-"Ludhiana Lok Sabha constituency (S. No. 7) is one of the 13 Lok Sabha (parliamentary) constituencies in Punjab, India. This Lok Sabha constituency is composed of 9 Punjab Legislative Assembly Constituencies from Ludhiana district, which are given further in the table. The incumbent MP is Amrinder Si"
-],
-[
-"Gill, Ludhiana",
-"Village in Punjab, India",
-"Gill Pind is a large village in Ludhiana district in the Indian state of Punjab. The population was 15,062 at the 1999 Indian census.\n\n"
-],
-[
-"Pandher Kheri",
-"Village in Punjab, India",
-"Pandher Kheri is a small village located in the Indian state of Punjab in Ludhiana district.\nIt was created about 200 years ago and is situated near a small town of Maloudh near Malerkotla. Its residents are mostly Pandher jats and it is the birthplace of freedom fighter Chanan Singh Warola, also kn"
-],
-[
-"Ludhiana City Centre",
-"",
-"Ludhiana City Centre is a multi-crore proposed project (now abandoned) which was launched in year 2003 in Shaheed Bhagat Singh Nagar, near Pakhowal road, Ludhiana, India. The proposed project would have five major constituents — The Mall, The Heights, The Forum, The Podium and Five-star hotel. The C"
-],
-[
-"Jattinder GH Hospital, Ludhiana",
-"Hospital in Punjab, India",
-"Jatinder GH Hospital is a modern 50 bed hospital situated in Pakowal Road, Ludhiana, Punjab, India.\nThe hospital is equipped with scanning equipment which includes a CT Scan, Mammography, Bone Mineral Density and Color Doppler. It has an ICU and a NICU for neonatal care. Other facilities available a"
-],
-[
-"Jassian",
-"Village in Punjab, India",
-"Jassian is a  village in the Ludhiana district of the state of Punjab, India. It is located on the Northwest side of Jassian road and new elected sarpanch Harjeet Singh Cheema. The closest city to Jassian is the city of Ludhiana. It currently has a population of about 2748."
-],
-[
-"Ludhiana Junction railway station",
-"Railway station in Punjab, India",
-"Ludhiana Junction railway station (station code: LDH) is a railway station located in Ludhiana district in the Indian state of Punjab and serves Ludhiana. It is located in about the centre of the city and is among the busiest railway stations of Punjab. It is also among the cleanest of railway stati"
-],
-[
-"Hyatt Regency Ludhiana",
-"Hotel in Ludhiana, India",
-"The Hyatt Regency Ludhiana is a Hyatt Hotel located in Ludhiana, Punjab, India. It is on the Chandigarh-Ferozepur road, off to National Highway 95 in Ludhiana’s commercial corridor, adjacent to the Wave Mall. It is also in close proximity to the Railway Station and Inter State Bus Terminal (ISBT)."
-],
-[
-"Dayanand Medical College & Hospital",
-"Private Medical School in Ludhiana, Punjab, India",
-"Dayanand Medical College is a private medical college and hospital located in Ludhiana, Punjab, India. The medical college is affiliated to Baba Farid University of Health Sciences."
-],
-[
-"List of villages in Ludhiana West tehsil",
-"Tehsil in Punjab, India",
-"Ludhiana West tehsil has 125 villages and is in the Ludhiana district, Punjab, India."
-],
-[
-"Bounker Dogran",
-"Village in Punjab, India",
-"Bounker Dogran is a village located in the Ludhiana West tehsil, of Ludhiana district, Punjab."
-],
-[
-"Brahman Majra",
-"Village in Punjab, India",
-"Brahman Majra is a village located in the Ludhiana West tehsil, of Ludhiana district, Punjab."
-],
-[
-"Bulara",
-"Village in Punjab, India",
-"Bulara is a village located in the Ludhiana West tehsil, of Ludhiana district, Punjab."
-],
-[
-"Chark",
-"Village in Punjab, India",
-"Chark is a village located in the Ludhiana West tehsil, of Ludhiana district, Punjab."
-],
-[
-"Dhandra",
-"Village in Punjab, India",
-""
-],
-[
-"Doleh (Ludhiana West)",
-"Village in Punjab, India",
-""
-],
-[
-"Himayunpura",
-"Village in Punjab, India",
-""
-],
-[
-"Ludhiana East Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-""
-],
-[
-"Ludhiana South Assembly constituency",
-"Constituency of the Punjab legislative assembly in India",
-""
-],
-[
-"Atam Nagar Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-""
-],
-[
-"Ludhiana Central Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-""
-],
-[
-"Ludhiana West Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-""
-],
-[
-"Gill Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-""
-],
-[
-"Ludhiana North Assembly constituency",
-"Legislative Assembly constituency in Punjab State, India",
-""
-],
-[
-"Jhanda (Ludhiana West)",
-"Village in Punjab, India",
-""
-],
-[
-"Karimpur, Ludhiana",
-"Village in Punjab, India",
-""
-],
-[
-"Majara Kalan",
-"Village in Punjab, India",
-""
-],
-[
-"Phullanwal",
-"Neighborhood of Ludhiana in Punjab, India",
-""
-],
-[
-"Qutabewal Araian",
-"Village in Punjab, India",
-""
-],
-[
-"Rajpura Urf Hussainpura",
-"Village in Punjab, India",
-""
-],
-[
-"Ranguwala",
-"Village in Punjab, India",
-""
-],
-[
-"List of villages in Ludhiana East tehsil",
-"Tehsil in Punjab, India",
-""
-],
-[
-"Bahadurpur (Ludhiana East)",
-"Village in Punjab, India",
-""
-],
-[
-"Bajra (Ludhiana East)",
-"Village in Punjab, India",
-""
-],
-[
-"Balliawal (Ludhiana East)",
-"Village in Punjab, India",
-""
-],
-[
-"Baura, Ludhiana",
-"Village in Punjab, India",
-""
-],
-[
-"Bilga (Ludhiana East)",
-"Village in Punjab, India",
-""
-],
-[
-"Boont (Ludhiana East)",
-"Village in Punjab, India",
-""
-],
-[
-"Dheri (Ludhiana East)",
-"Village in Punjab, India",
-""
-],
-[
-"Bhamian Khurd",
-"Urban Area in Punjab, India",
-""
-],
-[
-"Rama Sofat Hospital",
-"Hospital in Punjab, India",
-""
-],
-[
-"Electric Loco Shed, Ludhiana",
-"Loco shed in Punjab, India",
-""
-],
-[
-"Dhandari Kalan railway station",
-"Railway station in Punjab, India",
-""
-],
-[
-"Diesel Loco Shed, Ludhiana",
-"Loco shed in Punjab, India",
-""
-]
-]
-],
-"osm Ludhiana": [
-32.3,
-"HTTP Error 504: Gateway Timeout"
-],
-"wd London": [
-10.1,
-[
-[
-"London",
-"national capital",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"largest city",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"financial center",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"political territorial entity",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"global city",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"metropolis",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"megacity",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"London",
-"city",
-"0047-01-01T00:00:00Z",
-"",
-""
-],
-[
-"British Empire",
-"colonial empire",
-"1583-01-01T00:00:00Z",
-"1997-01-01T00:00:00Z",
-""
-],
-[
-"British Empire",
-"historical region",
-"1583-01-01T00:00:00Z",
-"1997-01-01T00:00:00Z",
-""
-],
-[
-"Commonwealth of Nations",
-"language-based geopolitical organization",
-"1931-12-11T00:00:00Z",
-"",
-"Marlborough House, Pall Mall, London SW1Y 5HX"
-],
-[
-"Commonwealth of Nations",
-"commonwealth",
-"1931-12-11T00:00:00Z",
-"",
-"Marlborough House, Pall Mall, London SW1Y 5HX"
-],
-[
-"BBC",
-"online newspaper without paywall",
-"1927-01-01T00:00:00Z",
-"",
-"Broadcasting House, Portland Place, London W1A 1AA"
-],
-[
-"BBC",
-"public broadcaster",
-"1927-01-01T00:00:00Z",
-"",
-"Broadcasting House, Portland Place, London W1A 1AA"
-],
-[
-"British Museum",
-"national museum",
-"1759-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"non-departmental public body",
-"1759-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"charitable organization",
-"1759-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"art museum",
-"1759-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"museum",
-"1759-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"national museum",
-"1753-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"non-departmental public body",
-"1753-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"charitable organization",
-"1753-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"art museum",
-"1753-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"British Museum",
-"museum",
-"1753-01-01T00:00:00Z",
-"",
-"Great Russell St, Bloomsbury, London WC1B 3DG, UK"
-],
-[
-"Greater London",
-"ceremonial county of England",
-"1965-04-01T00:00:00Z",
-"",
-""
-],
-[
-"Greater London",
-"urban agglomeration",
-"1965-04-01T00:00:00Z",
-"",
-""
-],
-[
-"Buckingham Palace",
-"Residence of the British Royal Family",
-"1703-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"royal palace",
-"1703-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"country house",
-"1703-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"art collection",
-"1703-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"historic house museum",
-"1703-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"Residence of the British Royal Family",
-"1849-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"royal palace",
-"1849-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"country house",
-"1849-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"art collection",
-"1849-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"Buckingham Palace",
-"historic house museum",
-"1849-01-01T00:00:00Z",
-"",
-"London SW1A 1AA"
-],
-[
-"City of Westminster",
-"district with city status",
-"1965-04-01T00:00:00Z",
-"",
-""
-],
-[
-"City of Westminster",
-"unparished area",
-"1965-04-01T00:00:00Z",
-"",
-""
-],
-[
-"City of Westminster",
-"London borough",
-"1965-04-01T00:00:00Z",
-"",
-""
-],
-[
-"City of Westminster",
-"city",
-"1965-04-01T00:00:00Z",
-"",
-""
-],
-[
-"Royal Society of London",
-"open-access publisher",
-"1660-11-01T00:00:00Z",
-"",
-""
-],
-[
-"Royal Society of London",
-"publishing house",
-"1660-11-01T00:00:00Z",
-"",
-""
-],
-[
-"Royal Society of London",
-"national academy",
-"1660-11-01T00:00:00Z",
-"",
-""
-],
-[
-"Royal Society of London",
-"learned society",
-"1660-11-01T00:00:00Z",
-"",
-""
-],
-[
-"Royal Society of London",
-"academy of sciences",
-"1660-11-01T00:00:00Z",
-"",
-""
-],
-[
-"Royal Society of London",
-"organization",
-"1660-11-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"Anglican or Episcopal cathedral",
-"1540-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"Anglican or Episcopal cathedral",
-"0901-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"Anglican church building",
-"1540-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"Anglican church building",
-"0901-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"Royal Peculiar",
-"1540-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"Royal Peculiar",
-"0901-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"collegiate church",
-"1540-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"collegiate church",
-"0901-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"abbey church",
-"1540-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Westminster Abbey",
-"abbey church",
-"0901-01-01T00:00:00Z",
-"",
-""
-],
-[
-"Kingdom of Great Britain",
-"sovereign state",
-"1707-05-12T00:00:00Z",
-"1801-01-01T00:00:00Z",
-""
-],
-[
-"Kingdom of Great Britain",
-"historical country",
-"1707-05-12T00:00:00Z",
-"1801-01-01T00:00:00Z",
-""
-],
-[
-"Kingdom of Great Britain",
-"kingdom",
-"1707-05-12T00:00:00Z",
-"1801-01-01T00:00:00Z",
-""
-],
-[
-"Big Ben",
-"clock bell",
-"1858-04-10T00:00:00Z",
-"",
-""
-]
-]
-],
-"wp London": [
-1.1,
-[
-[
-"Savoy Theatre",
-"West End theatre in London",
-"The Savoy Theatre is a West End theatre in the Strand in the City of Westminster, London, England. The theatre was designed by C. J. Phipps for Richard D'Oyly Carte and  opened on 10 October 1881 on a site previously occupied by the Savoy Palace. Its intended purpose was to showcase the popular seri"
-],
-[
-"Savoy Palace",
-"Noble townhouse in London, destroyed during the Peasant's Revolt of 1381",
-"The Savoy Palace, considered the grandest nobleman's townhouse of medieval London, was a residence of prince John of Gaunt until it was destroyed during rioting in the Peasants' Revolt of 1381. The palace was on the site of an estate given to Peter II, Count of Savoy, in the mid-13th century, which "
-],
-[
-"Strand, London",
-"Major thoroughfare in the City of Westminster, London, England",
-"The Strand (commonly referred to with a leading \"The\", but formally without) is a major street in the City of Westminster, Central London. The street, which is part of London's West End theatreland, runs just over 3⁄4 mile (1.2 km) from Trafalgar Square eastwards to Temple Bar, where it becomes Flee"
-],
-[
-"Savoy Hotel",
-"Historic luxury hotel in London, England",
-"The Savoy Hotel is a luxury hotel located in the Strand in the City of Westminster in central London, England. Built by the impresario Richard D'Oyly Carte with profits from his Gilbert and Sullivan opera productions, it opened on 6 August 1889. It was the first in the Savoy group of hotels and rest"
-],
-[
-"Somerset House",
-"Building on the Strand, London",
-"Somerset House is a large neoclassical building complex situated on the south side of the Strand in central London, overlooking the River Thames, just east of Waterloo Bridge. The Georgian era quadrangle is built on the site of a Tudor palace (\"Old Somerset House\") originally belonging to Edward Sey"
-],
-[
-"Simpson's-in-the-Strand",
-"London restaurant",
-"Simpson's-in-the-Strand is a restaurant in the Strand, London, serving traditional English cuisine. It is part of the Savoy Buildings, which also contain the Savoy Hotel. The restaurant closed in March 2020, due to the COVID-19 pandemic, and reopened under restaurateur Jeremy King in March 2026.\nAft"
-],
-[
-"Live! (Bob Marley and the Wailers album)",
-"1975 live album by Bob Marley and the Wailers",
-"Live! is a 1975 album by Bob Marley and the Wailers which was recorded live in concert during July 1975 at the Lyceum Theatre, London. \"No Woman, No Cry (Live '75)\" was released as a single. A two-disc deluxe edition was released in 2016 containing both the concerts that were used to compile the ori"
-],
-[
-"Vaudeville Theatre",
-"West End theatre in London",
-"The Vaudeville Theatre is a West End theatre on the Strand in the City of Westminster. Opening in 1870, the theatre staged mostly vaudeville shows and musical revues in its early days. The theatre was rebuilt twice, although each new building retained elements of the previous structure. The current "
-],
-[
-"Eighty Strand",
-"Grade II listed building in London",
-"Eighty Strand, formerly Shell Mex House, is a grade II listed building located at 80 Strand, London, England. The building was opened in 1932 on the site of the Hotel Cecil and stands behind the original façade of the hotel, between the Adelphi building and the Savoy Hotel. Broadly Art Deco in style"
-],
-[
-"Lyceum Theatre, London",
-"West End theatre in London",
-"The Lyceum Theatre ( ly-SEE-əm) is a West End theatre located in the City of Westminster, on Wellington Street, just off the Strand in central London. It has a seating capacity of 2,100. The origins of the theatre date to 1765. Managed by Samuel Arnold, from 1794 to 1809 the building hosted a variet"
-],
-[
-"Savoy Pier",
-"Former pier in London, England",
-"The Savoy Pier was a river pier located just to the south of the Savoy Hotel on the river Thames, close to the site of the old Savoy Wharf. The pier was the first central London base of Woods River Cruises Ltd, and was designed by Beckett Rankine in 1998 as a temporary structure. It is an unusual de"
-],
-[
-"Exeter Hall",
-"Building used as a public meeting place in London, demolished 1907",
-"Exeter Hall was a large public meeting place on the north side of the Strand in central London, opposite where the Savoy Hotel now stands. From 1831 until 1907 Exeter Hall was the venue for many great gatherings of activists for various causes, most notably the anti-slavery movement and the meeting "
-],
-[
-"Strand Palace Hotel",
-"Hotel in London (opened 1909)",
-"The Strand Palace Hotel is a large hotel on the north side of the Strand, London, England, positioned close to Covent Garden, Aldwych, Trafalgar Square and the River Thames."
-],
-[
-"Precinct of the Savoy",
-"",
-"The Precinct of the Savoy, also known as Savoy St John the Baptist, was a component of the Liberty of the Savoy in the county of Middlesex, England, located between the Strand and the River Thames. Formerly extra-parochial, it was a civil parish between 1866 and 1922. It now forms part of the City o"
-],
-[
-"Liberty of the Savoy",
-"Area within London",
-"The Savoy was a manor and liberty located between the Liberty of Westminster, on two sides, the Inner and Middle Temple part of the City of London and the River Thames. It was in the county of Middlesex. Named for the Savoy Palace, it came to be held by the Duchy of Lancaster, and was also known as "
-],
-[
-"Exeter Exchange",
-"Former building in London",
-"The Exeter Exchange (signed and popularly known as Exeter 'Change) was a building on the north side of the Strand in London, with an arcade extending partway across the carriageway.  It is most famous for the menagerie that occupied its upper floors for over fifty years, from 1773 until the building"
-],
-[
-"Lancaster Place",
-"Street in the City of Westminster, London",
-"Lancaster Place is a short section of road in central London, which connects Waterloo Bridge to the major junction with the Aldwych and Strand. It assumed its current name in 1818, shortly after Waterloo Bridge was opened, replacing an earlier road called Wellington Street. Lancaster Place is bisect"
-],
-[
-"Cecil House",
-"Two historical mansions on The Strand, London",
-"Cecil House refers to two historical mansions on the Strand, London, in the vicinity of the Savoy. The first was a 16th-century house on the north side, where the Strand Palace Hotel now stands. The second was built in the early 17th century on the south side nearly opposite, where Shell Mex House s"
-],
-[
-"Durham House, London",
-"Historic London town house of the Bishop of Durham in the Strand",
-"Durham House, also known as Durham Inn, was the historic  town house of the Bishop of Durham in the Strand, City of Westminster. Its gardens descended to the River Thames."
-],
-[
-"Adelphi, London",
-"District of London in the City of Westminster",
-"Adelphi (; from the Greek ἀδελφοί adelphoi, meaning \"brothers\") is a district of the City of Westminster in Greater London. It includes what remains of the streets of Adelphi Terrace, Robert Street and John Adam Street.\nThe district is named after Adelphi Terrace, which was a block of 24 unified neo"
-],
-[
-"System Simulation",
-"",
-""
-],
-[
-"Savoy Chapel",
-"Anglican church in London",
-""
-],
-[
-"Tower Lifeboat Station",
-"Lifeboat pier on the River Thames in London",
-""
-],
-[
-"Savoy Place",
-"Building in the City of Westminster",
-""
-],
-[
-"Green Room Club",
-"Club in London",
-""
-],
-[
-"Terry's Theatre",
-"",
-""
-],
-[
-"Humanitarian Futures Programme",
-"English research programme",
-""
-],
-[
-"One Aldwych",
-"Hotel in London",
-""
-],
-[
-"Hotel Cecil, London",
-"Former grand hotel and RAF headquarters",
-""
-],
-[
-"Southampton Street, London",
-"Street in the City of Westminster, London",
-""
-],
-[
-"Tivoli Theatre of Varieties",
-"",
-""
-],
-[
-"Coal Hole, Strand",
-"Pub on Strand, London",
-""
-],
-[
-"The Old Bell, Covent Garden",
-"Pub in Covent Garden, London, England",
-""
-],
-[
-"Nell Gwynne Tavern",
-"Pub in Covent Garden, London",
-""
-],
-[
-"Cheylesmore Memorial",
-"Memorial in London",
-""
-],
-[
-"Anglo-Belgian Memorial, London",
-"War memorial in London",
-""
-],
-[
-"Civil Service Rifles War Memorial",
-"War memorial in Somerset House, London",
-""
-],
-[
-"Statue of Robert Raikes, London",
-"Public sculpture by Thomas Brock",
-""
-],
-[
-"Henry Fawcett Memorial",
-"Memorial in London",
-""
-],
-[
-"Statue of Wilfrid Lawson, London",
-"Statue by David McGill",
-""
-],
-[
-"Burleigh House, Westminster",
-"Historic building in England",
-""
-],
-[
-"Cleopatra's Needle, London",
-"Ancient Egyptian obelisk in London",
-""
-],
-[
-"India Club, London",
-"Social club in London, England",
-""
-],
-[
-"Arthur Sullivan Memorial",
-"Memorial in London",
-""
-],
-[
-"Bedford House, Strand",
-"Former London aristocratic townhouse",
-""
-],
-[
-"Walter Besant Memorial",
-"Memorial on the Victoria Embankment, London",
-""
-],
-[
-"1890 by Gordon Ramsay",
-"French restaurant in London, England",
-""
-],
-[
-"Carting Lane",
-"Street in London",
-""
-],
-[
-"Worcester House, London",
-"Demolished mansion in London",
-""
-],
-[
-"The Adelphi, London",
-"Office building in London",
-""
-]
-]
+0.5,
+"HTTP Error 406: Not Acceptable"
 ]
 }
