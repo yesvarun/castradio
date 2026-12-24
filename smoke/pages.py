@@ -11,12 +11,11 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((15,8,1988),(10,3,1935),(5,7,2005),(27,10,1955)): R['-'.join(map(str,a))]=more(*a); time.sleep(6)
-R['Kochi 1990']=more(1,6,1990,n='Kochi',t='Ernakulam',s='Kerala')
+for a in ((15,8,1975),(1,11,1955),(5,3,1938),(15,8,1995),(2,2,1905),(10,12,2026)): R['-'.join(map(str,a))]=more(*a); time.sleep(4)
 with sync_playwright() as p:
     b=p.chromium.launch(channel='chrome'); c=b.new_context(viewport={'width':390,'height':844},device_scale_factor=2); g=c.new_page(); e=[]; g.on('pageerror',lambda x:e.append(str(x)))
-    g.goto(U); g.wait_for_timeout(1500); g.evaluate("dials.d_yr.set(1996)"); t=time.time(); g.click('#go'); g.wait_for_function("!document.getElementById('go').disabled",timeout=90000); a=round(time.time()-t,1)
+    g.goto(U); g.wait_for_timeout(1500); g.evaluate("dials.d_yr.set(1981)"); t=time.time(); g.click('#go'); g.wait_for_function("!document.getElementById('go').disabled",timeout=90000); a=round(time.time()-t,1)
     try: g.wait_for_function("!document.getElementById('moreBox').hidden",timeout=80000)
     except Exception: pass
-    R['browser 1996']=[a,round(time.time()-t,1),g.inner_text('#status'),g.inner_text('#moreWait'),g.inner_text('#lifeBox')[:200],e]; g.wait_for_timeout(1000); g.locator('#paper').screenshot(path='out/p.png') if g.is_visible('#paper') else g.screenshot(path='out/p.png')
+    R['browser 1981']=[a,round(time.time()-t,1),g.inner_text('#status'),g.inner_text('#moreWait'),g.inner_text('#lifeBox')[:200],e]; g.wait_for_timeout(1000); (g.locator('.cine').screenshot(path='out/c.png') if g.query_selector('.cine') else 0, g.locator('#paper').screenshot(path='out/p.png')) if g.is_visible('#paper') else g.screenshot(path='out/p.png')
 json.dump(R,open('out/r.json','w'),indent=1,ensure_ascii=False)
