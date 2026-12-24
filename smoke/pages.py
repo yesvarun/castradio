@@ -11,7 +11,7 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((15,8,1955),(15,8,1981),(9,9,1999),(12,12,2024)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
+for a in ((15,8,1955),(15,8,1981),(20,3,1930),(7,2,2010)): R['-'.join(map(str,a))]=more(*a,ll='30.3,75.2'); time.sleep(5)
 R['life v2 1981']=more(15,8,1981,part='life',v=2,ll='30.3,75.2'); time.sleep(5)
 R['Chandigarh 2023']=more(5,5,2023,n='Chandigarh',t='',s='Chandigarh',c='India',cc='in',ll='30.7,76.8',part='life'); time.sleep(5)
 R['London 1936']=more(5,5,1936,n='London',t='',s='England',c='United Kingdom',cc='gb',ll='51.5,-0.1'); time.sleep(5)
