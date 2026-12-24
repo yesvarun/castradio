@@ -10,12 +10,13 @@ def more(d,m,y,part='more',v=1,**k):
     try:
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
-for a in ((15,8,1988),(10,3,1935),(20,10,1919),(5,7,2005)): R['-'.join(map(str,a))]=more(*a); time.sleep(6)
-R['another 1988']=more(15,8,1988,'life',2)
+time.sleep(45)
+for a in ((15,8,1988),(10,3,1935),(5,7,2005),(27,10,1955)): R['-'.join(map(str,a))]=more(*a); time.sleep(6)
+R['Kochi 1990']=more(1,6,1990,n='Kochi',t='Ernakulam',s='Kerala')
 with sync_playwright() as p:
     b=p.chromium.launch(channel='chrome'); c=b.new_context(viewport={'width':390,'height':844},device_scale_factor=2); g=c.new_page(); e=[]; g.on('pageerror',lambda x:e.append(str(x)))
-    g.goto(U); g.wait_for_timeout(1500); g.evaluate("dials.d_yr.set(1978)"); t=time.time(); g.click('#go'); g.wait_for_function("!document.getElementById('go').disabled",timeout=90000); a=round(time.time()-t,1)
+    g.goto(U); g.wait_for_timeout(1500); g.evaluate("dials.d_yr.set(1996)"); t=time.time(); g.click('#go'); g.wait_for_function("!document.getElementById('go').disabled",timeout=90000); a=round(time.time()-t,1)
     try: g.wait_for_function("!document.getElementById('moreBox').hidden",timeout=80000)
     except Exception: pass
-    R['browser 1978']=[a,round(time.time()-t,1),g.inner_text('#status'),g.inner_text('#moreWait'),g.inner_text('#lifeBox')[:200],e]; g.wait_for_timeout(1000); g.locator('#paper').screenshot(path='out/p.png') if g.is_visible('#paper') else g.screenshot(path='out/p.png')
+    R['browser 1996']=[a,round(time.time()-t,1),g.inner_text('#status'),g.inner_text('#moreWait'),g.inner_text('#lifeBox')[:200],e]; g.wait_for_timeout(1000); g.locator('#paper').screenshot(path='out/p.png') if g.is_visible('#paper') else g.screenshot(path='out/p.png')
 json.dump(R,open('out/r.json','w'),indent=1,ensure_ascii=False)
