@@ -11,7 +11,7 @@ def more(d,m,y,part='more',v=1,**k):
         r=urllib.request.urlopen(U+'api/page?'+q,timeout=70); return [round(time.time()-t0,1),r.status,r.headers.get('x-page-by'),r.headers.get('x-notes'),json.loads(r.read())]
     except urllib.error.HTTPError as e: return [round(time.time()-t0,1),e.code,'','',e.read().decode()[:200]]
 time.sleep(45)
-for a in ((15,8,1975),(1,11,1955),(5,3,1938),(15,8,1995),(2,2,1905),(10,12,2026)): R['-'.join(map(str,a))]=more(*a); time.sleep(4)
+for a in ((15,8,1975),(1,11,1955),(5,3,1938),(15,8,1995),(20,6,1927),(10,12,2026)): R['-'.join(map(str,a))]=more(*a); time.sleep(4)
 with sync_playwright() as p:
     b=p.chromium.launch(channel='chrome'); c=b.new_context(viewport={'width':390,'height':844},device_scale_factor=2); g=c.new_page(); e=[]; g.on('pageerror',lambda x:e.append(str(x)))
     g.goto(U); g.wait_for_timeout(1500); g.evaluate("dials.d_yr.set(1981)"); t=time.time(); g.click('#go'); g.wait_for_function("!document.getElementById('go').disabled",timeout=90000); a=round(time.time()-t,1)
