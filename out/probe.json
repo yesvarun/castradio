@@ -1,104 +1,70 @@
 [
  [
-  {
-   "d": 15,
-   "m": 8,
-   "y": 1981,
-   "v": 2
-  },
-  3.6,
-  "\"Netlify Durable\"; fwd=stale; ttl=2591409; stored",
-  "3",
-  "gemini-3.5-flash-lite 3043ms",
-  "query=d|m|y|n|t|s|c|cc|ll|part|v",
-  "Sohan Lal",
-  56,
-  "Postman",
-  "2 rupees per litre"
+  "London",
+  1936,
+  11.4,
+  "gemini-3.5-flash-lite 3466ms",
+  "David Evans",
+  [
+   "Menier Chocolate Factory",
+   "The Old Vic"
+  ]
  ],
  [
-  {
-   "d": 15,
-   "m": 8,
-   "y": 1981,
-   "v": 2
-  },
-  0.2,
-  "\"Netlify Durable\"; hit; ttl=2591993",
-  "6",
-  "gemini-3.5-flash-lite 3043ms",
-  "query=d|m|y|n|t|s|c|cc|ll|part|v",
-  "Sohan Lal",
-  56,
-  "Postman",
-  "2 rupees per litre"
+  "London",
+  1978,
+  24.3,
+  "vague",
+  "John Miller",
+  [
+   "The Old Vic",
+   "Young Vic",
+   "Menier Chocolate Factory"
+  ]
  ],
  [
-  {
-   "d": 15,
-   "m": 8,
-   "y": 1981,
-   "v": 3
-  },
-  3.3,
-  "\"Netlify Durable\"; fwd=vary-miss; stored",
-  "3",
-  "gemini-3.5-flash-lite 2770ms",
-  "query=d|m|y|n|t|s|c|cc|ll|part|v",
-  "Om Prakash",
-  46,
-  "tailor",
-  "1 rupee 50 paise"
+  "London",
+  2010,
+  11.8,
+  "gemini-3.5-flash-lite 11133ms",
+  "Robert Davies",
+  [
+   "Golden Square",
+   "Battersea Park",
+   "Strand Palace Hotel",
+   "Science Museum"
+  ]
  ],
  [
-  {
-   "d": 4,
-   "m": 1,
-   "y": 1902,
-   "v": 1
-  },
-  8.4,
-  "\"Netlify Durable\"; fwd=vary-miss; stored",
-  "16",
-  "gemini-3.5-flash-lite 7988ms",
-  "query=d|m|y|n|t|s|c|cc|ll|part|v",
-  "Allah Ditta",
-  64,
-  "Bullock-cart driver",
-  ""
+  "New York",
+  1955,
+  13.2,
+  "gemini-3.5-flash-lite 5938ms",
+  "Arthur Miller",
+  []
  ],
  [
-  {
-   "d": 15,
-   "m": 8,
-   "y": 1981,
-   "v": 2
-  },
-  0.2,
-  "\"Netlify Durable\"; hit; ttl=2591975",
-  "24",
-  "gemini-3.5-flash-lite 3043ms",
-  "query=d|m|y|n|t|s|c|cc|ll|part|v",
-  "Sohan Lal",
-  56,
-  "Postman",
-  "2 rupees per litre"
+  "Amritsar",
+  1965,
+  3.2,
+  "gemini-3.5-flash-lite 2732ms",
+  "Gurmail Singh",
+  [
+   "Amritsar railway station",
+   "Bharawan Da Dhaba",
+   "Jallianwala Bagh"
+  ]
  ],
  [
-  {
-   "d": 6,
-   "m": 9,
-   "y": 1981,
-   "v": 2
-  },
-  3.4,
-  "\"Netlify Durable\"; fwd=vary-miss; stored",
-  "8",
-  "gemini-3.5-flash-lite 2985ms",
-  "query=d|m|y|n|t|s|c|cc|ll|part|v",
-  "Sohan Lal",
-  35,
-  "Bus Conductor",
-  "1 rupee 50 paise"
+  "Barnala",
+  1990,
+  9.1,
+  "gemini-3.1-flash-lite 8399ms",
+  "Balwinder Singh",
+  [
+   "Rampura Phul Bus Stand",
+   "Kachery Bazar",
+   "Grain Market Park"
+  ]
  ]
 ]
